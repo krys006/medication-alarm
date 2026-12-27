@@ -32,6 +32,9 @@ class Format(val zone: ZoneId, val h24: Boolean) {
         }
     }
 
+    /** "today at 7:45 PM" or "on Tue, Dec 29 at 7:45 PM". */
+    fun moment(at: Long, now: Long): String = day(at, now).let { if (", " in it) "on $it" else it } + " at " + time(at)
+
     fun longDate(d: LocalDate): String = d.format(DateTimeFormatter.ofPattern("EEEE, MMMM d", Locale.US))
 
     companion object {

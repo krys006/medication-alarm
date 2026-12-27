@@ -86,3 +86,41 @@ jobs:
           rm -rf files/reports && cd files && git init -q -b test-results && git add -A
           git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Results for ${{ github.sha }}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" test-results
+
+  # On main: publishes a new version when the number in version.properties has no release yet.
+  release:
+    if: github.ref == 'refs/heads/main'
+    needs: [build, phone]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      KEY: ${{ secrets.SIGNING_KEY }}
+      SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: |
+          V=$(grep '^version=' version.properties | cut -d= -f2)
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "v$V is already published."
+          elif [ -z "$KEY" ] || [ -z "$SIGNING_PASSWORD" ]; then echo "::warning::Add the SIGNING_KEY and SIGNING_PASSWORD secrets to publish v$V. See README.md."
+          else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.plan.outputs.go == 'yes'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - if: steps.plan.outputs.go == 'yes'
+        uses: gradle/actions/setup-gradle@v4
+      - if: steps.plan.outputs.go == 'yes'
+        env:
+          V: ${{ steps.plan.outputs.version }}
+          SIGNING_KEY_FILE: ${{ runner.temp }}/release.keystore
+        run: |
+          echo "$KEY" | base64 -d > "$SIGNING_KEY_FILE"
+          ./gradlew assembleRelease
+          APK="medication-alarm-$V.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$APK"
+          CERT=$("$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs "$APK" | grep -m1 'SHA-256 digest' | awk '{print $NF}')
+          [ "$CERT" = "$(cat signing-certificate.txt)" ] || { echo "::error::Wrong signing key. Phones would refuse this update."; exit 1; }
+          gh release create "v$V" "$APK" --target "$GITHUB_SHA" --title "Medication Alarm $V" --generate-notes

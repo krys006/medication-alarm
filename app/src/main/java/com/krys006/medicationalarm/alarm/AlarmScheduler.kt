@@ -42,7 +42,9 @@ object AlarmScheduler {
     private fun manager(context: Context) = context.getSystemService(AlarmManager::class.java)
 
     private fun pending(context: Context, action: String) = PendingIntent.getBroadcast(
-        context, 0, Intent(context, AlarmReceiver::class.java).setAction(action),
+        context, 0,
+        // Goes ahead of other apps' work, so the alarm is on time even while the phone is busy starting up.
+        Intent(context, AlarmReceiver::class.java).setAction(action).addFlags(Intent.FLAG_RECEIVER_FOREGROUND),
         PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
     )
 }

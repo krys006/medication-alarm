@@ -133,7 +133,7 @@ fun AlarmPage(data: AppData, f: Format, change: Change, close: () -> Unit) {
                     Spacer(Modifier.height(8.dp))
                     Heading(m.name, 32, color = Color.White)
                     if (m.dose.isNotBlank()) Txt(m.dose, 18, color = Pale)
-                    if (last != null) Txt("Last taken ${f.day(last, now)} at ${f.time(last)}", 15, color = Pale, align = TextAlign.Center)
+                    if (last != null) Txt("Last taken ${f.moment(last, now)}", 15, color = Pale, align = TextAlign.Center)
                     if (m.note.isNotBlank()) Box(
                         Modifier.padding(top = 6.dp).clip(RoundedCornerShape(14.dp)).background(Mint).padding(16.dp, 8.dp),
                     ) { Txt(m.note, 17, 500, Night, align = TextAlign.Center) }

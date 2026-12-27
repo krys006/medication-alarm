@@ -21,6 +21,11 @@ class FormatTest {
         assertEquals("Tue, Dec 29", f.day(at("2026-12-29T08:00"), now))
     }
 
+    @Test fun moments() {
+        assertEquals("today at 11:45 AM", f.moment(at("2026-12-27T11:45"), now))
+        assertEquals("on Mon, Dec 7 at 11:58 PM", f.moment(at("2026-12-07T23:58"), now))
+    }
+
     @Test fun countdown() {
         assertEquals("in 7 hours 55 minutes", Format.countdown(7 * HOUR + 55 * MINUTE))
         assertEquals("in 1 hour", Format.countdown(HOUR))

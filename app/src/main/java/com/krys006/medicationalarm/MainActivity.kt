@@ -228,7 +228,7 @@ private fun DoseSheet(
 ) {
     val due = f.time(d.dose.dueAt)
     val last = Engine.lastTaken(data, d.dose.medicineId)?.takenAt
-    val lastText = last?.let { "You last took ${d.name} ${f.day(it, now)} at ${f.time(it)}. " }.orEmpty()
+    val lastText = last?.let { "You last took ${d.name} ${f.moment(it, now)}. " }.orEmpty()
     when {
         d.status == DoseStatus.TAKEN -> Sheet(
             "Already marked as taken",

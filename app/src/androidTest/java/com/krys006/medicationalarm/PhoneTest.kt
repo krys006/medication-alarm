@@ -84,7 +84,7 @@ class PhoneTest {
         shell("input text Amoxicillin")
         phone.pressBack()
         find("Every 8 hours"); shot("02-add")
-        tap("Weekdays"); shot("03-add-weekdays")
+        tap("Weekdays"); find("Pick the days it should ring"); tapLabel("Monday"); find("Your alarms will ring at"); shot("03-add-weekdays")
         tap("Hours")
         tap("Save and set alarms")
         find("Amoxicillin"); find("All doses today")
@@ -227,6 +227,29 @@ class PhoneTest {
         tapLabel("Add medicine")
         find("Save and set alarms")
         tapLabel("Back")
+    }
+
+    @Test fun backupFileCanBeSavedAndRestored() {
+        dueIn(3600)
+        val before = data.medicines
+        openApp()
+        tap("Settings"); tap("Save backup")
+        val save = phone.wait(Until.findObject(By.text(java.util.regex.Pattern.compile("(?i)save")).clickable(true)), 20_000)
+        if (save == null) { shot("failed-save"); fail("No save button") }
+        save.click()
+        waitFor("backup saved") { data.settings.lastBackupAt != null }
+        phone.wait(Until.findObject(By.textStartsWith("Last backup: today")), 10_000) ?: fail("Backup time not shown")
+
+        reset(AppData(settings = AppSettings(setupDone = true)))
+        assertNull(nextClock())
+        tap("Restore"); find("Restore a backup?"); tap("Choose file")
+        val file = phone.wait(Until.findObject(By.textStartsWith("medication-alarm-backup")), 20_000)
+        if (file == null) { shot("failed-restore"); fail("Backup not listed") }
+        file.click()
+        waitFor("restored") { data.medicines.isNotEmpty() }
+        assertEquals(before.map { it.name to it.repeat }, data.medicines.map { it.name to it.repeat })
+        find("Restored. Your alarms are set.")
+        assertNotNull("alarms are set again", nextClock())
     }
 
     @Test fun testAlarmRings() {

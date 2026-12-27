@@ -116,7 +116,7 @@ fun EditPage(old: Medicine?, f: Format, onBack: () -> Unit, onSave: (Draft) -> U
                     }
                 }
 
-                Preview(Engine.preview(draft, now, f.zone), now, f)
+                Preview(Engine.preview(draft, now, f.zone), now, f, needsDays = kind == RepeatKind.WEEKDAYS && weekdays.isEmpty())
 
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(p.card).padding(start = 16.dp, end = 6.dp, top = 4.dp, bottom = 4.dp),
@@ -173,12 +173,17 @@ private fun Weekdays(selected: List<Int>, onChange: (List<Int>) -> Unit) {
 
 /** Shows the real alarm times before saving. */
 @Composable
-private fun Preview(times: List<Long>, now: Long, f: Format) {
+private fun Preview(times: List<Long>, now: Long, f: Format, needsDays: Boolean) {
     val p = LocalPalette.current
     Column(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(p.hero).padding(16.dp), Arrangement.spacedBy(14.dp),
     ) {
-        Txt(if (times.size > 1) "Your alarms will ring at" else "No more alarms on this schedule", 15, 500, Color.White)
+        val title = when {
+            needsDays -> "Pick the days it should ring"
+            times.size > 1 -> "Your alarms will ring at"
+            else -> "No more alarms on this schedule"
+        }
+        Txt(title, 15, 500, Color.White)
         Row(Modifier.fillMaxWidth()) {
             times.forEachIndexed { i, t ->
                 val day = if (i == 0) "First dose" else f.day(t, now).replaceFirstChar { it.uppercase() }.substringAfter(", ")
