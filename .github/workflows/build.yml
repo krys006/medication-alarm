@@ -64,7 +64,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
-          script: bash scripts/phone-tests.sh
+          script: REPEAT=${{ github.ref == 'refs/heads/main' && '0' || '10' }} bash scripts/phone-tests.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -72,9 +72,9 @@ jobs:
           path: phone-out
           retention-days: 7
 
-  # Test results and screenshots on a branch of their own, for development builds only.
+  # Test results and screenshots on a branch of their own.
   results:
-    if: always() && github.ref != 'refs/heads/main'
+    if: always()
     needs: [build, phone]
     runs-on: ubuntu-latest
     permissions:

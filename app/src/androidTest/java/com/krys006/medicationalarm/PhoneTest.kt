@@ -82,6 +82,7 @@ class PhoneTest {
         find("Type the name of the medicine.")
         tapLabel("Name")
         shell("input text Amoxicillin")
+        find("Amoxicillin"); shot("02-typed")
         phone.pressBack()
         find("Every 8 hours"); shot("02-add")
         tap("Weekdays"); find("Pick the days it should ring"); tapLabel("Monday"); find("Your alarms will ring at"); shot("03-add-weekdays")

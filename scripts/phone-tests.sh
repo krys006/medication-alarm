@@ -2,6 +2,9 @@
 # Runs the app on a virtual phone, then restarts it and updates the app for real.
 APP=com.krys006.medicationalarm
 RUN="$APP.test/androidx.test.runner.AndroidJUnitRunner"
+# A virtual phone is slow for a while after it starts. Let it finish first.
+timeout 120 adb shell am wait-for-broadcast-idle > /dev/null 2>&1 || true
+sleep 20
 adb logcat -c
 ./gradlew connectedDebugAndroidTest
 result=$?
@@ -25,6 +28,14 @@ open_app() { adb shell am start -W -n $APP/.MainActivity; sleep 4; adb shell inp
 
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+# Repeats the tests that type and tap, when REPEAT is set, to find problems that only show sometimes.
+for i in $(seq 1 "${REPEAT:-0}"); do
+  adb shell pm clear $APP > /dev/null
+  adb shell am instrument -w -e class "$APP.PhoneTest#firstRunThenAddingAMedicineSetsARealAlarm,$APP.PhoneTest#testAlarmRings" "$RUN" > phone-out/repeat-$i.txt
+  if grep -q '^OK (' phone-out/repeat-$i.txt; then echo "repeat $i ok" | tee -a phone-out/repeat.txt; else
+    echo "repeat $i FAILED: $(grep -m1 AssertionError phone-out/repeat-$i.txt)" | tee -a phone-out/repeat.txt; result=1; mkdir -p phone-out/repeat-$i
+    adb pull /data/local/tmp/shots phone-out/repeat-$i/ > /dev/null; adb logcat -d -t 3000 > phone-out/repeat-$i/logcat.txt; fi
+done
 step before
 # The test tool force-stops the app. Opening it is what a person would do.
 open_app
