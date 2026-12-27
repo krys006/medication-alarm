@@ -66,7 +66,8 @@ class Format(val zone: ZoneId, val h24: Boolean) {
 object Versions {
     /** True when [found], such as "v1.2.0", is newer than [current]. */
     fun isNewer(found: String, current: String): Boolean {
-        fun parts(v: String) = v.trim().removePrefix("v").split(".").map { it.toIntOrNull() ?: return null }
+        fun parts(v: String): List<Int>? =
+            v.trim().removePrefix("v").split(".").map { it.toIntOrNull() }.takeIf { null !in it }?.filterNotNull()
         val a = parts(found) ?: return false
         val b = parts(current) ?: return false
         for (i in 0 until maxOf(a.size, b.size)) {
