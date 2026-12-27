@@ -54,7 +54,12 @@ alarm_is_set "restarting the phone, before unlocking it"
 adb shell input keyevent WAKEUP; adb shell wm dismiss-keyguard; sleep 3
 adb shell input text 1234; adb shell input keyevent ENTER; sleep 8
 adb shell locksettings clear --old 1234
+adb logcat -c
 adb install -r app/build/outputs/apk/debug/app-debug.apk
+# "Success" comes before Android has closed the old app and dropped its alarm. Wait for that,
+# or this would find the old alarm and the data check would be cut off.
+for i in $(seq 1 30); do adb logcat -d | grep -q "Force stopping $APP .*installPackageLI" && break; sleep 1; done
+sleep 20
 alarm_is_set "updating the app"
 step after
 [ "$(grep -c '^OK (' phone-out/restart.txt)" = 2 ] || { echo "FAILED: data check" | tee -a phone-out/restart.txt; result=1; }
