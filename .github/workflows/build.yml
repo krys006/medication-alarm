@@ -2,7 +2,7 @@ name: Build and test
 
 on:
   push:
-    branches: ["**"]
+    branches-ignore: [test-results]
   workflow_dispatch:
 
 permissions:
@@ -71,3 +71,18 @@ jobs:
           name: phone-${{ matrix.android }}
           path: phone-out
           retention-days: 7
+
+  # Test results and screenshots on a branch of their own, for development builds only.
+  results:
+    if: always() && github.ref != 'refs/heads/main'
+    needs: [build, phone]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: files }
+      - run: |
+          rm -rf files/reports && cd files && git init -q -b test-results && git add -A
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Results for ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" test-results

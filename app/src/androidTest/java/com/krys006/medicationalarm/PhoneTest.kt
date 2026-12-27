@@ -53,9 +53,9 @@ class PhoneTest {
     private fun reset(d: AppData) = inst.runOnMainSync { app.change { _, _, _ -> d } }
     private fun waitFor(what: String, seconds: Int = 30, ok: () -> Boolean) {
         val end = System.currentTimeMillis() + seconds * 1000
-        while (!ok()) { assertTrue("Timed out waiting for: $what", System.currentTimeMillis() < end); Thread.sleep(200) }
+        while (!ok()) { if (System.currentTimeMillis() > end) { shot("timeout-${what.filter { it.isLetter() }}"); fail("Timed out waiting for: $what") }; Thread.sleep(200) }
     }
-    private fun find(text: String) = phone.wait(Until.findObject(By.text(text)), 15_000)
+    private fun find(text: String) = phone.wait(Until.findObject(By.pkg(context.packageName).text(text)), 15_000)
         ?: run { shot("failed-looking-for-${text.filter { it.isLetter() }}"); throw AssertionError("Not on screen: $text") }
     private fun tap(text: String) = find(text).click()
     private fun tapLabel(label: String) =
@@ -132,7 +132,7 @@ class PhoneTest {
 
     /** With the phone unlocked Android shows a notification first; this opens the alarm from it. */
     private fun openAlarm() {
-        if (phone.wait(Until.hasObject(By.text("Time for your medicine")), 4_000)) return
+        if (phone.wait(Until.hasObject(By.pkg(context.packageName).text("I took it earlier")), 4_000)) return
         context.startActivity(com.krys006.medicationalarm.alarm.AlarmActivity.intent(context))
     }
 

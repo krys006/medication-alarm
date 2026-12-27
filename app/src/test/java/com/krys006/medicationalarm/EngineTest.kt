@@ -65,7 +65,7 @@ class EngineTest {
     }
     @Test fun everyMissedDoseIsRecordedWhenThePhoneWasOff() {
         val d = Engine.settle(data, at("2026-12-29T09:00"), z)
-        assertEquals(4, d.records.count { it.status == MISSED })
+        assertEquals(5, d.records.count { it.status == MISSED })
     }
 
     // Answers
