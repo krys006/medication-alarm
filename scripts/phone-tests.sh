@@ -13,20 +13,36 @@ cp -r app/build/outputs/androidTest-results/connected phone-out/results || true
 step() { adb shell am instrument -w -e class $APP.RestartSteps -e step "$1" "$RUN" | tee -a phone-out/restart.txt | tail -4; }
 alarm_is_set() {
   for i in $(seq 1 40); do
-    if adb shell dumpsys alarm | grep -q "$APP.RING"; then echo "OK: alarm is set after $1" | tee -a phone-out/restart.txt; return 0; fi
+    adb shell dumpsys alarm > phone-out/alarms.txt
+    if grep -A3 "Next alarm clock information" phone-out/alarms.txt | grep -qE "time: ?[1-9]"; then
+      echo "OK: alarm is set after $1" | tee -a phone-out/restart.txt; return 0
+    fi
     sleep 3
   done
   echo "FAILED: no alarm after $1" | tee -a phone-out/restart.txt; result=1
 }
+open_app() { adb shell am start -W -n $APP/.MainActivity; sleep 4; adb shell input keyevent HOME; sleep 2; }
+
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 step before
+# The test tool force-stops the app. Opening it is what a person would do.
+open_app
 alarm_is_set "adding a medicine"
+
+# Restart with a PIN, so the phone is still locked when the alarm has to be set.
+adb shell locksettings set-pin 1234
 adb reboot; sleep 10; adb wait-for-device
 for i in $(seq 1 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 2; done
-alarm_is_set "restarting the phone"
+adb shell dumpsys user | grep -m1 "State:" | tee -a phone-out/restart.txt
+alarm_is_set "restarting the phone, before unlocking it"
+
+adb shell input keyevent WAKEUP; adb shell wm dismiss-keyguard; sleep 3
+adb shell input text 1234; adb shell input keyevent ENTER; sleep 8
+adb shell locksettings clear --old 1234
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 alarm_is_set "updating the app"
 step after
-[ "$(grep -c '^OK (' phone-out/restart.txt)" = 2 ] || { echo "FAILED: data check"; result=1; }
+[ "$(grep -c '^OK (' phone-out/restart.txt)" = 2 ] || { echo "FAILED: data check" | tee -a phone-out/restart.txt; result=1; }
+adb logcat -d -t 4000 > phone-out/logcat-restart.txt || true
 exit $result

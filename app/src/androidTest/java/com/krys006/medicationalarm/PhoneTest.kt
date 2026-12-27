@@ -237,7 +237,12 @@ class PhoneTest {
         val save = phone.wait(Until.findObject(By.text(java.util.regex.Pattern.compile("(?i)save")).clickable(true)), 20_000)
         if (save == null) { shot("failed-save"); fail("No save button") }
         save.click()
-        waitFor("backup saved") { data.settings.lastBackupAt != null }
+        waitFor("backup saved") {
+            // The phone's file window ignores taps while it is still loading.
+            Thread.sleep(1500)
+            if (data.settings.lastBackupAt == null) runCatching { save.click() }
+            data.settings.lastBackupAt != null
+        }
         phone.wait(Until.findObject(By.textStartsWith("Last backup: today")), 10_000) ?: fail("Backup time not shown")
 
         reset(AppData(settings = AppSettings(setupDone = true)))
