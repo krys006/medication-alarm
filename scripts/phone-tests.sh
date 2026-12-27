@@ -3,6 +3,9 @@
 APP=com.krys006.medicationalarm
 RUN="$APP.test/androidx.test.runner.AndroidJUnitRunner"
 # A virtual phone is slow for a while after it starts. Let it finish first.
+# Its home screen sometimes freezes, and the "isn't responding" pop-up would cover the app.
+# If our own app crashed or froze, the tests would still fail.
+adb shell settings put global hide_error_dialogs 1
 timeout 120 adb shell am wait-for-broadcast-idle > /dev/null 2>&1 || true
 sleep 20
 adb logcat -c
