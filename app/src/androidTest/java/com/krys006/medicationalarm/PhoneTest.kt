@@ -146,7 +146,8 @@ class PhoneTest {
         val original = Schedule.firstDoseAt(data.medicines.single(), zone) + 16 * HOUR
         openApp()
         find("Due now")
-        phone.findObjects(By.descStartsWith("Amoxicillin at")).last().click()
+        val due = Engine.open(data, System.currentTimeMillis(), zone).single().dueAt
+        tapLabel("Amoxicillin at " + Format(zone, android.text.format.DateFormat.is24HourFormat(context)).time(due))
         find("Did you take this dose?"); tap("Yes, I took it")
         find("When did you take it?"); tap("Save this time")
         phone.wait(Until.findObject(By.textStartsWith("Next alarm")), 10_000) ?: fail("The new time wasn't shown")
@@ -273,7 +274,7 @@ class PhoneTest {
             find("Already marked as taken")
             tap("Keep it")
             tap("Calendar"); find("Sun"); shot("12-calendar-$tag")
-            tap("History"); find("Late"); shot("17-history-$tag"); tap("Month"); find("Sun")
+            tap("History"); phone.wait(Until.findObject(By.descStartsWith("Late, ")), 10_000) ?: fail("No history"); shot("17-history-$tag"); tap("Month"); find("Sun")
             tapLabel("Next month"); Thread.sleep(500); shot("13-next-month-$tag")
             tap("Medicines"); find("Paused, no alarms"); shot("14-medicines-$tag")
             tapLabel("Edit Amoxicillin"); find("Save changes"); shot("15-edit-$tag"); tapLabel("Back")

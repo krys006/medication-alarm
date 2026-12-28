@@ -88,7 +88,7 @@ class EngineTest {
         val dose = Engine.nextDose(data, start, z)!!
         val d = Engine.mark(data, dose, TAKEN, start)
         assertTrue(d.ringingAt(due).isEmpty())
-        assertEquals(at("2026-12-28T03:45"), Engine.nextAlarm(d, start, z))
+        assertEquals("8 hours after it was taken", at("2026-12-27T19:50"), Engine.nextAlarm(d, start, z))
     }
     @Test fun undoWithinTheHourBringsTheAlarmBack() {
         val dose = data.ringingAt(due).single()
