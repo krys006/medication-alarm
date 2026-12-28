@@ -22,7 +22,7 @@ import com.krys006.medicationalarm.R
 import com.krys006.medicationalarm.domain.*
 
 /** A warning at the top of Today, with the button that fixes it. */
-class Notice(val text: String, val button: String, val fix: () -> Unit)
+class Notice(val text: String, val button: String, val dismiss: (() -> Unit)? = null, val fix: () -> Unit)
 
 @Composable
 fun TodayPage(data: AppData, now: Long, f: Format, notice: Notice?, onAdd: () -> Unit, onAnswer: () -> Unit, onDose: (DayDose) -> Unit) {
@@ -37,6 +37,7 @@ fun TodayPage(data: AppData, now: Long, f: Format, notice: Notice?, onAdd: () ->
             Column(Modifier.padding(16.dp), Arrangement.spacedBy(12.dp)) {
                 Txt(notice.text, 15, 500, p.onSoft)
                 BigButton(notice.button, Modifier.fillMaxWidth(), height = 48.dp, onClick = notice.fix)
+                notice.dismiss?.let { BigButton("No, thanks", Modifier.fillMaxWidth(), main = false, height = 48.dp, onClick = it) }
             }
         }
         if (data.medicines.isEmpty()) Card {

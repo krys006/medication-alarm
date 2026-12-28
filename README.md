@@ -35,6 +35,7 @@ The key itself must never be committed.
 
 ## Good to know
 
+- **Show over other apps** is used for one thing: opening the full-screen alarm while another app is in use. Without it, Android shows a pop-up instead.
 - Saved data is kept in storage that can be read after a restart before the phone is unlocked. That is what lets an alarm ring then.
 - An unanswered dose rings again for up to an hour, then counts as missed. It can still be marked as taken on Today.
 - For "every X hours", a dose taken more than 30 minutes off its time moves the later alarms, so they still come X hours after it was really taken. Skipped and missed doses don't move anything. A course keeps its number of doses. Each medicine can turn this off.

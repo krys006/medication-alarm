@@ -186,8 +186,15 @@ private fun Root(app: App, data: AppData) {
                     Tab.TODAY -> {
                         val notice = when {
                             damaged -> Notice("Your saved medicines couldn't be read. Restore a backup or add them again.", "Open Settings") { tab = Tab.SETTINGS }
-                            permissions.any { it.allowed == false } && data.medicines.isNotEmpty() ->
+                            data.medicines.isEmpty() -> null
+                            permissions.any { it.allowed == false && !it.fullScreen } ->
                                 Notice("Your alarms may not ring. A phone setting is blocking them.", "Fix it") { checking = true }
+                            permissions.any { it.allowed == false } && !data.settings.hideFullScreenTip ->
+                                Notice(
+                                    "While you're using your phone, alarms show as a small pop-up. Allow one more setting to make them full screen.",
+                                    "Make them full screen",
+                                    dismiss = { app.change { d, _, _ -> d.copy(settings = d.settings.copy(hideFullScreenTip = true)) } },
+                                ) { checking = true }
                             else -> null
                         }
                         TodayPage(
@@ -203,6 +210,7 @@ private fun Root(app: App, data: AppData) {
                         data.settings, now, f, message, update,
                         onDark = { v -> app.change { d, _, _ -> d.copy(settings = d.settings.copy(dark = v)) } },
                         onAgain = { v -> app.change { d, _, _ -> d.copy(settings = d.settings.copy(ringAgainMinutes = v)) } },
+                        onRemind = { v -> app.change { d, _, _ -> d.copy(settings = d.settings.copy(remindBefore = v)) } },
                         onPermissions = { checking = true },
                         onBackup = { save.launch("medication-alarm-backup-${f.date(now)}.json") },
                         onRestore = { restoring = true },

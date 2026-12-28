@@ -80,6 +80,9 @@ data class Snooze(val medicineId: Long, val key: String, val until: Long)
 data class AppSettings(
     val dark: Boolean = false,
     val ringAgainMinutes: Int = 5,
+    /** Minutes before an alarm to show a notification, or 0 for none. */
+    val remindBefore: Int = 10,
+    val hideFullScreenTip: Boolean = false,
     val lastBackupAt: Long? = null,
     val setupDone: Boolean = false,
 )

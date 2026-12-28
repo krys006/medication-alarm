@@ -23,6 +23,10 @@ class AlarmReceiver : BroadcastReceiver() {
                     startService(context, AlarmService.RING)
                 }
             }
+            REMIND -> {
+                app.change()
+                Notifier.comingUp(context, app.store.data.value)
+            }
             TEST -> startService(context, AlarmService.TEST)
             TAKE -> dose(intent)?.let { d -> app.change { data, now, z -> Engine.mark(data, d, DoseStatus.TAKEN, now, z) } }
             SNOOZE -> dose(intent)?.let { d -> app.change { data, now, _ -> Engine.snooze(data, d, now) } }
@@ -43,6 +47,7 @@ class AlarmReceiver : BroadcastReceiver() {
 
     companion object {
         const val RING = "com.krys006.medicationalarm.RING"
+        const val REMIND = "com.krys006.medicationalarm.REMIND"
         const val TEST = "com.krys006.medicationalarm.TEST"
         const val TAKE = "com.krys006.medicationalarm.TAKE"
         const val SNOOZE = "com.krys006.medicationalarm.SNOOZE"

@@ -2,6 +2,7 @@ package com.krys006.medicationalarm
 
 import android.Manifest
 import android.annotation.SuppressLint
+import android.app.AppOpsManager
 import android.app.NotificationManager
 import android.content.ComponentName
 import android.content.Context
@@ -10,6 +11,7 @@ import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
 import android.os.PowerManager
+import android.os.Process
 import android.provider.Settings
 import androidx.core.app.NotificationManagerCompat
 import com.krys006.medicationalarm.alarm.AlarmScheduler
@@ -17,11 +19,12 @@ import com.krys006.medicationalarm.alarm.AlarmScheduler
 /**
  * Something the phone must allow for alarms to ring.
  * @property allowed null when Android has no way to tell
+ * @property fullScreen true when alarms still ring without it, but may only show as a pop-up
  * @property request a runtime permission to ask for, before falling back to [screens]
  */
 class Permission(
     val name: String, val why: String, val allowed: Boolean?, val button: String = "Allow",
-    val request: String? = null, val screens: List<Intent>,
+    val request: String? = null, val screens: List<Intent>, val fullScreen: Boolean = false,
 )
 
 object Permissions {
@@ -61,10 +64,19 @@ object Permissions {
                 ),
             ),
         )
+        add(
+            Permission(
+                "Show over other apps",
+                "Opens the alarm full screen while you're using your phone" +
+                    if (Build.VERSION.SDK_INT >= 35) ". If it's blocked, open App info, tap the three dots, then Allow restricted settings" else "",
+                Settings.canDrawOverlays(c), fullScreen = true,
+                screens = listOf(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, self), Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION), details),
+            ),
+        )
         if (Build.MANUFACTURER.lowercase() in setOf("xiaomi", "redmi", "poco")) {
             add(
                 Permission(
-                    "Autostart", "Xiaomi phones need this on so alarms survive a restart", null, "Open",
+                    "Autostart", "Xiaomi phones need this on so alarms survive a restart", xiaomi(c, 10008).takeIf { it == true }, "Open",
                     screens = listOf(
                         Intent().setComponent(
                             ComponentName("com.miui.securitycenter", "com.miui.permcenter.autostart.AutoStartManagementActivity"),
@@ -75,7 +87,8 @@ object Permissions {
             )
             add(
                 Permission(
-                    "Show on Lock screen", "Under Other permissions, allow it and pop-ups in the background", null, "Open",
+                    "Lock screen and pop-ups", "Under Other permissions, allow Show on Lock screen and pop-up windows in the background",
+                    listOf(xiaomi(c, 10020), xiaomi(c, 10021)).let { if (null in it) null else false !in it }, "Open", fullScreen = true,
                     screens = listOf(
                         Intent("miui.intent.action.APP_PERM_EDITOR").putExtra("extra_pkgname", c.packageName), details,
                     ),
@@ -89,6 +102,13 @@ object Permissions {
             ),
         )
     }
+
+    /** Asks Xiaomi's own permission list. Null when the phone doesn't say. */
+    private fun xiaomi(c: Context, op: Int): Boolean? = runCatching {
+        val ops = c.getSystemService(AppOpsManager::class.java)
+        val check = AppOpsManager::class.java.getMethod("checkOpNoThrow", Integer.TYPE, Integer.TYPE, String::class.java)
+        check.invoke(ops, op, Process.myUid(), c.packageName) as Int == AppOpsManager.MODE_ALLOWED
+    }.getOrNull()
 
     fun open(c: Context, p: Permission) {
         for (i in p.screens) if (runCatching { c.startActivity(i) }.isSuccess) return

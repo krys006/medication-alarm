@@ -10,7 +10,7 @@ import com.krys006.medicationalarm.domain.AppData
 import com.krys006.medicationalarm.domain.Engine
 import java.time.ZoneId
 
-/** Hands the next ringing moment to Android. There is always at most one, plus a test alarm. */
+/** Hands the next ringing moment to Android. There is always at most one, plus one reminder and a test alarm. */
 object AlarmScheduler {
 
     fun sync(context: Context, data: AppData, now: Long, zone: ZoneId, ringSoon: Boolean) {
@@ -18,6 +18,15 @@ object AlarmScheduler {
         val next = if (waiting) now + 5_000 else Engine.nextAlarm(data, now, zone)
         val intent = pending(context, AlarmReceiver.RING)
         if (next == null) manager(context).cancel(intent) else set(context, next, intent)
+
+        val soon = Engine.nextReminder(data, now, zone)
+        val remind = pending(context, AlarmReceiver.REMIND)
+        when {
+            soon == null -> manager(context).cancel(remind)
+            // Not an alarm clock, so the phone's status bar keeps showing the real alarm time.
+            exactAllowed(context) -> manager(context).setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, soon, remind)
+            else -> manager(context).setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, soon, remind)
+        }
     }
 
     fun testIn(context: Context, millis: Long) =

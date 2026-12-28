@@ -13,6 +13,7 @@ import android.os.Build
 import android.os.PowerManager
 import android.os.VibrationEffect
 import android.os.Vibrator
+import android.provider.Settings
 import android.util.Log
 import androidx.core.app.ServiceCompat
 import com.krys006.medicationalarm.App
@@ -26,7 +27,8 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.collectIndexed
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 import java.time.ZoneId
 
@@ -63,16 +65,25 @@ class AlarmService : Service() {
             return START_NOT_STICKY
         }
         ring()
-        if (app.visible) startActivity(AlarmActivity.intent(this, testing).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        // While the phone is in use Android turns the full-screen alarm into a pop-up, unless the
+        // person has allowed this app to show over other apps. Then it can open by itself.
+        if (app.visible || Settings.canDrawOverlays(this)) startActivity(AlarmActivity.intent(this, testing).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
 
         job?.cancel()
         job = scope.launch {
-            if (!testing) launch {
-                app.store.data.drop(1).collect { data ->
+            val test = testing
+            launch {
+                var quiet = false
+                combine(app.store.data, AlarmActivity.onScreen) { data, open -> data to open }.collectIndexed { i, (data, open) ->
                     val left = waiting()
-                    if (left.isEmpty()) quit(keepNotification = false)
-                    else getSystemService(NotificationManager::class.java)
-                        .notify(Notifier.ID, Notifier.alarm(this@AlarmService, data, left))
+                    if (!test && left.isEmpty()) {
+                        quit(keepNotification = false)
+                    } else if (i > 0 || open) {
+                        // The pop-up has done its job once the alarm itself is on screen.
+                        quiet = quiet || open
+                        val n = if (test) Notifier.test(this@AlarmService, quiet) else Notifier.alarm(this@AlarmService, data, left, quiet)
+                        getSystemService(NotificationManager::class.java).notify(Notifier.ID, n)
+                    }
                 }
             }
             val again = app.store.data.value.settings.ringAgainMinutes

@@ -20,7 +20,7 @@ class App : Application() {
     override fun onCreate() {
         super.onCreate()
         store = Store(this)
-        Notifier.createChannel(this)
+        Notifier.createChannels(this)
     }
 
     /**
@@ -34,6 +34,7 @@ class App : Application() {
         val data = store.data.value
         AlarmScheduler.sync(this, data, now, zone, ringSoon)
         if (!AlarmService.testing && Engine.ringing(data, now, zone).isEmpty()) Notifier.cancel(this)
+        Notifier.refreshComingUp(this, data)
     }
 
     companion object {

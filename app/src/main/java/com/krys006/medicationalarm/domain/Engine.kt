@@ -137,6 +137,23 @@ object Engine {
             .minByOrNull { it.dueAt }
     }
 
+    /** Unanswered doses close enough for the "coming up" notification. */
+    fun upcoming(data: AppData, now: Long, zone: ZoneId): List<Dose> {
+        val done = answered(data)
+        val until = now + data.settings.remindBefore * MINUTE
+        return data.medicines.filter { !it.paused }.flatMap { m ->
+            planned(data, m, maxOf(m.activeFrom, now + 1), zone).takeWhile { it.dueAt <= until }
+                .filter { (it.medicineId to it.key) !in done }.toList()
+        }.sortedBy { it.dueAt }
+    }
+
+    /** The next moment after [now] to show that notification, or null. */
+    fun nextReminder(data: AppData, now: Long, zone: ZoneId): Long? {
+        val before = data.settings.remindBefore * MINUTE
+        if (before <= 0) return null
+        return nextDose(data, now + before, zone)?.let { it.dueAt - before }
+    }
+
     fun lastTaken(data: AppData, medicineId: Long): DoseRecord? =
         data.records.filter { it.medicineId == medicineId && it.status == DoseStatus.TAKEN }
             .maxByOrNull { it.takenAt ?: it.dueAt }

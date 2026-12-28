@@ -36,6 +36,7 @@ class PhoneTest {
     @Before fun start() {
         shell("mkdir -p /data/local/tmp/shots")
         shell("pm grant ${context.packageName} android.permission.POST_NOTIFICATIONS")
+        shell("appops set ${context.packageName} SYSTEM_ALERT_WINDOW allow")
         shell("cmd deviceidle whitelist +${context.packageName}")
         phone.wakeUp()
         shell("wm dismiss-keyguard")
@@ -111,6 +112,58 @@ class PhoneTest {
         shot("05-taken")
         assertEquals(Schedule.firstDoseAt(data.medicines.single(), zone) + 8 * HOUR, nextClock())
         tap("Done")
+    }
+
+    private fun useAnotherApp() {
+        context.startActivity(Intent(android.provider.Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        phone.wait(Until.hasObject(By.pkg("com.android.settings")), 15_000)
+    }
+    private fun notification(id: Int) = context.getSystemService(android.app.NotificationManager::class.java)
+        .activeNotifications.find { it.id == id }?.notification
+
+    @Test fun opensFullScreenByItselfWhileAnotherAppIsInUse() {
+        useAnotherApp()
+        dueIn(8)
+        waitFor("the alarm") { AlarmService.isRinging.value }
+        find("Time for your medicine"); find("I took it earlier")
+        Thread.sleep(1500); shot("21-over-another-app")
+        waitFor("the pop-up to step aside") { notification(1)?.channelId == "alarm_open" }
+        tap("I took it"); tap("Done")
+        assertEquals(DoseStatus.TAKEN, data.records.single().status)
+    }
+
+    @Test fun withoutThatPermissionItStillRingsAsAPopUp() {
+        shell("appops set ${context.packageName} SYSTEM_ALERT_WINDOW deny")
+        useAnotherApp()
+        dueIn(8)
+        waitFor("the alarm") { AlarmService.isRinging.value }
+        waitFor("the notification") { notification(1)?.channelId == "alarm" }
+        openApp()
+        openAlarm()
+        tap("Skip this dose")
+        tap("Done")
+        phone.wait(Until.findObject(By.text("Make them full screen")), 15_000) ?: fail("No tip on Today")
+        shot("22-tip")
+        tap("No, thanks")
+        waitFor("tip hidden") { data.settings.hideFullScreenTip }
+    }
+
+    @Test fun remindsBeforeTheAlarmAndCanBeAnsweredThere() {
+        reset(AppData(settings = AppSettings(setupDone = true, remindBefore = 5)))
+        useAnotherApp()
+        dueIn(5 * 60 + 12)
+        val due = Schedule.firstDoseAt(data.medicines.single(), zone)
+        assertEquals("the clock still shows the alarm, not the reminder", due, nextClock())
+        waitFor("the reminder", 60) { notification(2) != null }
+        shot("23-reminder")
+        assertTrue(System.currentTimeMillis() < due - 4 * MINUTE)
+        assertFalse(AlarmService.isRinging.value)
+        val n = notification(2)!!
+        assertEquals("I took it now", n.actions.single().title)
+        n.actions.single().actionIntent.send()
+        waitFor("answered") { data.records.singleOrNull()?.status == DoseStatus.TAKEN }
+        waitFor("reminder gone") { notification(2) == null }
+        assertEquals(due + 8 * HOUR, nextClock())
     }
 
     @Test fun snoozeAndTookItEarlier() {

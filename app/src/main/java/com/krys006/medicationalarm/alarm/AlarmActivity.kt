@@ -21,6 +21,8 @@ import com.krys006.medicationalarm.domain.Format
 import com.krys006.medicationalarm.ui.AlarmPage
 import com.krys006.medicationalarm.ui.AppTheme
 import com.krys006.medicationalarm.ui.TestAlarmPage
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import java.time.ZoneId
 
 /** The full-screen alarm. It shows over the lock screen. */
@@ -60,6 +62,16 @@ class AlarmActivity : ComponentActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        shown.value = true
+    }
+
+    override fun onStop() {
+        shown.value = false
+        super.onStop()
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
@@ -67,6 +79,11 @@ class AlarmActivity : ComponentActivity() {
     }
 
     companion object {
+        private val shown = MutableStateFlow(false)
+
+        /** True while the full-screen alarm can be seen. */
+        val onScreen: StateFlow<Boolean> get() = shown
+
         fun intent(context: Context, test: Boolean = false): Intent =
             Intent(context, AlarmActivity::class.java).putExtra("test", test)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

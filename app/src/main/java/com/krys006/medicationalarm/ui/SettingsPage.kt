@@ -21,7 +21,7 @@ import com.krys006.medicationalarm.domain.Format
 @Composable
 fun SettingsPage(
     s: AppSettings, now: Long, f: Format, message: String?, update: UpdateState,
-    onDark: (Boolean) -> Unit, onAgain: (Int) -> Unit, onPermissions: () -> Unit,
+    onDark: (Boolean) -> Unit, onAgain: (Int) -> Unit, onRemind: (Int) -> Unit, onPermissions: () -> Unit,
     onBackup: () -> Unit, onRestore: () -> Unit, onCheck: () -> Unit, onUpdate: (String) -> Unit,
 ) {
     val p = LocalPalette.current
@@ -35,7 +35,14 @@ fun SettingsPage(
         }
         Section("Alarms") {
             Card {
-                Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 6.dp, top = 10.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 6.dp, top = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Txt("Remind me before", 16, 500)
+                        Txt(if (s.remindBefore == 0) "Only the alarm itself" else "A notification before each alarm", 14, color = p.muted)
+                    }
+                    Choice(listOf(0 to "Off", 5 to "5 min", 10 to "10 min", 15 to "15 min", 30 to "30 min", 60 to "1 hour"), s.remindBefore, onRemind)
+                }
+                Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 6.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Txt("Ring again if missed", 16, 500)
                         Txt(if (s.ringAgainMinutes == 0) "Each alarm rings once" else "For up to 1 hour", 14, color = p.muted)
