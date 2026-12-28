@@ -137,7 +137,7 @@ fun <T> Choice(options: List<Pair<T, String>>, selected: T, onPick: (T) -> Unit)
 
 /** A question that slides over the bottom of the screen. The safe answer is always the main button. */
 @Composable
-fun Sheet(title: String, body: String, main: String, second: String?, onMain: () -> Unit, onSecond: () -> Unit = {}, onClose: () -> Unit) {
+fun Sheet(title: String, body: String, main: String, second: String?, onMain: () -> Unit, onSecond: () -> Unit = {}, onClose: () -> Unit, extra: @Composable () -> Unit = {}) {
     val p = LocalPalette.current
     BackHandler(onBack = onClose)
     Box(
@@ -156,6 +156,7 @@ fun Sheet(title: String, body: String, main: String, second: String?, onMain: ()
                 Heading(title, 24)
                 Txt(body, 16, color = p.muted, line = 1.5f)
             }
+            extra()
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 BigButton(main, Modifier.fillMaxWidth(), onClick = onMain)
                 if (second != null) BigButton(second, Modifier.fillMaxWidth(), main = false, onClick = onSecond)

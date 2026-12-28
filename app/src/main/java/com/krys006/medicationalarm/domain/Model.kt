@@ -30,6 +30,7 @@ data class Repeat(val kind: RepeatKind, val every: Int = 1, val weekdays: Set<In
  * @property firstDose local date and time, such as 2026-12-27T11:45
  * @property zone time zone where the first dose was taken; "every X hours" counts real hours from it
  * @property endDays stop this many days after the first dose, 0 for no end
+ * @property moveLater for "every X hours": a dose taken well off its time moves the later alarms
  * @property activeFrom doses due before this moment are not expected to have an answer
  */
 @Serializable
@@ -44,12 +45,19 @@ data class Medicine(
     val endDays: Int = 0,
     val paused: Boolean = false,
     val activeFrom: Long = 0,
+    val moveLater: Boolean = true,
 )
 
 @Serializable
 enum class DoseStatus { TAKEN, SKIPPED, MISSED }
 
-/** What happened to one dose. The name is copied so history survives edits and deletions. */
+/**
+ * What happened to one dose. The name is copied so history survives edits and deletions.
+ *
+ * @property shift set when this dose moved the later alarms: how far, in total, the schedule is
+ * now from the one that started at the first dose
+ * @property answeredAt when the person tapped Skip
+ */
 @Serializable
 data class DoseRecord(
     val medicineId: Long,
@@ -60,6 +68,9 @@ data class DoseRecord(
     val name: String,
     val dose: String = "",
     val first: Boolean = false,
+    val shift: Long? = null,
+    val answeredAt: Long? = null,
+    val reason: String = "",
 )
 
 @Serializable
@@ -72,6 +83,9 @@ data class AppSettings(
     val lastBackupAt: Long? = null,
     val setupDone: Boolean = false,
 )
+
+/** Later "every X hours" doses count from [takenAt], the time dose [dueAt] was really taken. */
+data class Anchor(val dueAt: Long, val takenAt: Long, val shift: Long)
 
 /** One dose at one moment. [key] stays the same if the phone changes time zone. */
 data class Dose(val medicineId: Long, val key: String, val dueAt: Long)

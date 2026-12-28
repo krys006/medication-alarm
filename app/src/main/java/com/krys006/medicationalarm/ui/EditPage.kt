@@ -11,6 +11,7 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -36,7 +37,7 @@ import java.util.Locale
 
 /** Adds a medicine, or edits [old]. */
 @Composable
-fun EditPage(old: Medicine?, f: Format, onBack: () -> Unit, onSave: (Draft) -> Unit, onDelete: () -> Unit) {
+fun EditPage(old: Medicine?, data: AppData, f: Format, onBack: () -> Unit, onSave: (Draft) -> Unit, onDelete: () -> Unit) {
     val p = LocalPalette.current
     val now = remember { System.currentTimeMillis() }
     val nowLocal = remember { Instant.ofEpochMilli(now).atZone(f.zone).toLocalDateTime().withSecond(0).withNano(0) }
@@ -50,6 +51,7 @@ fun EditPage(old: Medicine?, f: Format, onBack: () -> Unit, onSave: (Draft) -> U
     var days by rememberSaveable { mutableIntStateOf(old?.repeat?.takeIf { it.kind == RepeatKind.DAYS }?.every ?: 1) }
     var weekdays by rememberSaveable { mutableStateOf(old?.repeat?.weekdays?.toList() ?: emptyList()) }
     var end by rememberSaveable { mutableIntStateOf(old?.endDays ?: 0) }
+    var moveLater by rememberSaveable { mutableStateOf(old?.moveLater ?: true) }
     var pickDate by rememberSaveable { mutableStateOf(false) }
     var pickTime by rememberSaveable { mutableStateOf(false) }
     var problem by rememberSaveable { mutableStateOf<String?>(null) }
@@ -61,7 +63,7 @@ fun EditPage(old: Medicine?, f: Format, onBack: () -> Unit, onSave: (Draft) -> U
         RepeatKind.DAYS -> Repeat(kind, days)
         RepeatKind.WEEKDAYS -> Repeat(kind, 1, weekdays.toSet())
     }
-    val draft = Draft(name, dose, note, first, repeat, end)
+    val draft = Draft(name, dose, note, first, repeat, end, moveLater)
     BackHandler(onBack = onBack)
 
     Box(Modifier.fillMaxSize().background(p.ground)) {
@@ -112,11 +114,23 @@ fun EditPage(old: Medicine?, f: Format, onBack: () -> Unit, onSave: (Draft) -> U
                             else Stepper(repeat) { step ->
                                 if (kind == RepeatKind.HOURS) hours = (hours + step).coerceIn(1, 72) else days = (days + step).coerceIn(1, 90)
                             }
+                            if (kind == RepeatKind.HOURS) {
+                                HorizontalDivider(color = p.line)
+                                Row(Modifier.fillMaxWidth().padding(start = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                                    Txt("If I take it late", 14, 500, modifier = Modifier.weight(1f))
+                                    Choice(listOf(true to "Move later alarms", false to "Keep the times"), moveLater) { moveLater = it }
+                                }
+                                Txt(
+                                    if (moveLater) "More than 30 minutes late or early, the next alarm counts from when you took it."
+                                    else "Alarms stay at their times, even after a late dose.",
+                                    13, color = p.muted, modifier = Modifier.padding(start = 6.dp, end = 6.dp, bottom = 4.dp),
+                                )
+                            }
                         }
                     }
                 }
 
-                Preview(Engine.preview(draft, now, f.zone), now, f, needsDays = kind == RepeatKind.WEEKDAYS && weekdays.isEmpty())
+                Preview(Engine.preview(draft, now, f.zone, data, old), now, f, needsDays = kind == RepeatKind.WEEKDAYS && weekdays.isEmpty())
 
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(p.card).padding(start = 16.dp, end = 6.dp, top = 4.dp, bottom = 4.dp),

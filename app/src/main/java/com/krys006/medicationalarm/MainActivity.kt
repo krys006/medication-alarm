@@ -72,6 +72,9 @@ private fun Root(app: App, data: AppData) {
     var checking by rememberSaveable { mutableStateOf(false) }
     var sheetFor by remember { mutableStateOf<DayDose?>(null) }
     var pickFor by remember { mutableStateOf<DayDose?>(null) }
+    // After an answer that needs a follow-up: the alarms moved, or a dose was skipped
+    var movedBy by remember { mutableStateOf<Dose?>(null) }
+    var skipped by remember { mutableStateOf<Dose?>(null) }
     var restoring by rememberSaveable { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     var update by remember { mutableStateOf<UpdateState>(UpdateState.Unknown) }
@@ -157,15 +160,16 @@ private fun Root(app: App, data: AppData) {
         picked != null -> TookItPage(
             data.medicines.find { it.id == picked.dose.medicineId }, picked.dose, f, justNow = true, onBack = { pickFor = null },
         ) { at ->
-            app.change { d, _, _ -> Engine.mark(d, picked.dose, DoseStatus.TAKEN, at) }
+            app.change { d, _, z -> Engine.mark(d, picked.dose, DoseStatus.TAKEN, at, z) }
             pickFor = null
+            if (Engine.moved(app.store.data.value, picked.dose) != null) movedBy = picked.dose
         }
         editing != null -> {
             val id = editing!!
             // A separate form for each medicine, so old text never carries over.
             key(id) {
                 EditPage(
-                    data.medicines.find { it.id == id }, f, onBack = { editing = null },
+                    data.medicines.find { it.id == id }, data, f, onBack = { editing = null },
                     onSave = { draft ->
                         app.change { d, t, z -> if (id == 0L) Engine.add(d, draft, t, z) else Engine.edit(d, id, draft, t, z) }
                         editing = null
@@ -191,7 +195,7 @@ private fun Root(app: App, data: AppData) {
                             onAnswer = { context.startActivity(AlarmActivity.intent(context)) }, onDose = { sheetFor = it },
                         )
                     }
-                    Tab.CALENDAR -> CalendarPage(data, now, f)
+                    Tab.CALENDAR -> CalendarPage(data, now, f, onDose = { sheetFor = it })
                     Tab.MEDICINES -> MedicinesPage(data, now, f, { editing = 0 }, { editing = it }) { id, paused ->
                         app.change { d, t, z -> Engine.setPaused(d, id, paused, t, z) }
                     }
@@ -209,9 +213,33 @@ private fun Root(app: App, data: AppData) {
             sheetFor?.let { d ->
                 DoseSheet(
                     d, data, now, f, onClose = { sheetFor = null }, onTook = { sheetFor = null; pickFor = d },
-                    onSkip = { app.change { x, t, _ -> Engine.mark(x, d.dose, DoseStatus.SKIPPED, t) }; sheetFor = null },
+                    onSkip = {
+                        app.change { x, t, z -> Engine.mark(x, d.dose, DoseStatus.SKIPPED, t, z) }
+                        sheetFor = null
+                        skipped = d.dose
+                    },
                     onUnmark = { app.change { x, t, _ -> Engine.unmark(x, d.dose, t) }; sheetFor = null },
                 )
+            }
+            movedBy?.let { d ->
+                val by = Engine.moved(data, d)
+                val next = Engine.nextDose(data, now, f.zone, d.medicineId)
+                val name = data.medicines.find { it.id == d.medicineId }?.name
+                if (by == null || next == null || name == null) movedBy = null else Sheet(
+                    "Next alarm ${f.moment(next.dueAt, now)}",
+                    "$name moved ${movedText(by)}, so it still counts from when you took it.",
+                    "OK", "Undo", onMain = { movedBy = null },
+                    onSecond = { app.change { x, t, _ -> Engine.unmark(x, d, t) }; movedBy = null }, onClose = { movedBy = null },
+                )
+            }
+            skipped?.let { d ->
+                val record = data.records.find { it.medicineId == d.medicineId && it.key == d.key }
+                val p = LocalPalette.current
+                if (record?.status != DoseStatus.SKIPPED) skipped = null else Sheet(
+                    "Dose skipped", "Later alarms stay the same.", "Done", null, onMain = { skipped = null }, onClose = { skipped = null },
+                ) {
+                    Reasons(record.reason, p.soft, p.onSoft, p.main, p.onMain) { why -> app.change { x, _, _ -> Engine.explain(x, d, why) } }
+                }
             }
             if (restoring) Sheet(
                 "Restore a backup?", "This replaces everything in the app now, then sets your alarms again.", "Cancel", "Choose file",
@@ -226,10 +254,14 @@ private fun Root(app: App, data: AppData) {
 private fun DoseSheet(
     d: DayDose, data: AppData, now: Long, f: Format, onClose: () -> Unit, onTook: () -> Unit, onSkip: () -> Unit, onUnmark: () -> Unit,
 ) {
-    val due = f.time(d.dose.dueAt)
+    val due = f.time(d.dose.dueAt) + if (f.date(d.dose.dueAt) == f.date(now)) "" else " on " + f.longDate(f.date(d.dose.dueAt)).substringAfter(", ")
     val last = Engine.lastTaken(data, d.dose.medicineId)?.takenAt
     val lastText = last?.let { "You last took ${d.name} ${f.moment(it, now)}. " }.orEmpty()
     when {
+        d.status == DoseStatus.SKIPPED && f.date(d.dose.dueAt) != f.date(now) || data.medicines.none { it.id == d.dose.medicineId } -> Sheet(
+            d.name, "Due at $due. " + (d.record?.let { f.outcome(it) } ?: ""), "Close", if (d.status == DoseStatus.TAKEN) null else "I did take it",
+            onClose, onTook, onClose,
+        )
         d.status == DoseStatus.TAKEN -> Sheet(
             "Already marked as taken",
             "Your $due dose of ${d.name} is recorded as taken at ${f.time(d.takenAt ?: d.dose.dueAt)}. Remove the mark only if you tapped it by mistake.",

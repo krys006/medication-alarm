@@ -54,6 +54,17 @@ alarm_is_set "restarting the phone, before unlocking it"
 adb shell input keyevent WAKEUP; adb shell wm dismiss-keyguard; sleep 3
 adb shell input text 1234; adb shell input keyevent ENTER; sleep 8
 adb shell locksettings clear --old 1234
+# Now the update people really get: from the last published version to this one.
+OLD=old-version/app/build/outputs/apk
+if [ -d "$OLD" ]; then
+  adb uninstall $APP; adb uninstall $APP.test
+  adb install "$OLD/debug/app-debug.apk"
+  adb install "$OLD/androidTest/debug/app-debug-androidTest.apk"
+  step before
+  open_app
+  alarm_is_set "adding a medicine in the old version"
+  adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+fi
 adb logcat -c
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 # "Success" comes before Android has closed the old app and dropped its alarm. Wait for that,
@@ -61,7 +72,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 for i in $(seq 1 30); do adb logcat -d | grep -q "Force stopping $APP .*installPackageLI" && break; sleep 1; done
 sleep 20
 alarm_is_set "updating the app"
+adb shell dumpsys package $APP | grep -m1 versionName | tee -a phone-out/restart.txt
 step after
-[ "$(grep -c '^OK (' phone-out/restart.txt)" = 2 ] || { echo "FAILED: data check" | tee -a phone-out/restart.txt; result=1; }
+[ "$(grep -c '^OK (' phone-out/restart.txt)" = "$([ -d "$OLD" ] && echo 3 || echo 2)" ] || { echo "FAILED: data check" | tee -a phone-out/restart.txt; result=1; }
 adb logcat -d -t 4000 > phone-out/logcat-restart.txt || true
 exit $result

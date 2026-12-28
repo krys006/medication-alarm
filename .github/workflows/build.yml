@@ -56,6 +56,15 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - run: ./gradlew assembleDebug assembleDebugAndroidTest
+      - name: Build the last published version, to test updating from it
+        run: |
+          git fetch -q --tags --depth 1 origin
+          V=$(grep '^version=' version.properties | cut -d= -f2)
+          LAST=$(git tag -l 'v*' | grep -vx "v$V" | sort -V | tail -1)
+          if [ -n "$LAST" ]; then
+            git worktree add old-version "$LAST"
+            (cd old-version && ./gradlew assembleDebug assembleDebugAndroidTest)
+          fi
       - name: Run the app on a virtual phone
         uses: reactivecircus/android-emulator-runner@v2
         with:

@@ -26,6 +26,13 @@ class CodecTest {
         assertEquals(DATA_VERSION, data.version)
     }
 
+    @Test fun dosesSavedByVersion1KeepTheirSchedule() {
+        val data = Codec.decode(v1)
+        assertTrue("late doses move alarms from now on", data.medicines.all { it.moveLater })
+        assertNull(Engine.anchor(data, 1))
+        assertEquals(at("2026-12-27T19:45"), Engine.nextAlarm(data, at("2026-12-27T12:00"), MANILA))
+    }
+
     @Test fun missingNewFieldsGetDefaultsAndUnknownOnesAreIgnored() {
         val data = Codec.decode("""{"version":1,"somethingNew":5,"medicines":[{"id":4,"name":"A","firstDose":"2026-12-27T11:45","zone":"Asia/Manila","repeat":{"kind":"DAYS"}}]}""")
         assertEquals(5, data.nextId)

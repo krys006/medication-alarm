@@ -24,7 +24,7 @@ class AlarmReceiver : BroadcastReceiver() {
                 }
             }
             TEST -> startService(context, AlarmService.TEST)
-            TAKE -> dose(intent)?.let { d -> app.change { data, now, _ -> Engine.mark(data, d, DoseStatus.TAKEN, now) } }
+            TAKE -> dose(intent)?.let { d -> app.change { data, now, z -> Engine.mark(data, d, DoseStatus.TAKEN, now, z) } }
             SNOOZE -> dose(intent)?.let { d -> app.change { data, now, _ -> Engine.snooze(data, d, now) } }
         }
     }

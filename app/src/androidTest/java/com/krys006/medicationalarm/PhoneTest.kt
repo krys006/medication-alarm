@@ -137,6 +137,50 @@ class PhoneTest {
         context.startActivity(com.krys006.medicationalarm.alarm.AlarmActivity.intent(context))
     }
 
+    @Test fun aLateDoseMovesTheRealAlarmAndShowsInHistory() {
+        // Due 46 minutes ago, so it is still waiting for an answer.
+        val first = LocalDateTime.now().minusHours(8).minusMinutes(46).truncatedTo(ChronoUnit.MINUTES)
+        inst.runOnMainSync {
+            app.change { d, t, z -> Engine.add(d, Draft("Amoxicillin", "1 capsule", "", first.toString(), Repeat(RepeatKind.HOURS, 8), 7), t, z) }
+        }
+        val original = Schedule.firstDoseAt(data.medicines.single(), zone) + 16 * HOUR
+        openApp()
+        find("Due now")
+        phone.findObjects(By.descStartsWith("Amoxicillin at")).last().click()
+        find("Did you take this dose?"); tap("Yes, I took it")
+        find("When did you take it?"); tap("Save this time")
+        phone.wait(Until.findObject(By.textStartsWith("Next alarm")), 10_000) ?: fail("The new time wasn't shown")
+        shot("07-moved")
+        val r = data.records.last()
+        assertTrue(minutesLate(r.takenAt!!, r.dueAt) in 46..48)
+        assertEquals("8 hours after it was taken", r.takenAt!! / MINUTE * MINUTE + 8 * HOUR, nextClock())
+        assertTrue(nextClock()!! > original)
+        tap("OK")
+        tap("Calendar"); tap("History")
+        phone.wait(Until.findObject(By.textEndsWith("min late")), 10_000) ?: fail("Not in history")
+        tapLabel("Missed, 0"); find("No missed doses.")
+        tapLabel("Late, 1")
+        // Taking the answer back restores the first schedule.
+        phone.findObject(By.textEndsWith("min late")).click()
+        tap("Remove the mark")
+        waitFor("undone") { Engine.anchor(data, 1) == null }
+        assertEquals(original, Engine.nextDose(data, System.currentTimeMillis(), zone)!!.dueAt)
+    }
+
+    @Test fun skippingKeepsTheTimesAndRemembersWhy() {
+        dueIn(6)
+        waitFor("the alarm") { AlarmService.isRinging.value }
+        openAlarm()
+        tap("Skip this dose")
+        tap("Ran out"); shot("08-skipped")
+        waitFor("reason saved") { data.records.single().reason == "Ran out" }
+        assertEquals(Schedule.firstDoseAt(data.medicines.single(), zone) + 8 * HOUR, nextClock())
+        tap("Done")
+        openApp()
+        tap("Calendar"); tap("History")
+        phone.wait(Until.findObject(By.textEndsWith("ran out")), 10_000) ?: fail("Reason not in history")
+    }
+
     @Test fun twoMedicinesAreAskedOneAfterTheOther() {
         val first = LocalDateTime.now().plusSeconds(8).truncatedTo(ChronoUnit.SECONDS).toString()
         inst.runOnMainSync {
@@ -205,6 +249,17 @@ class PhoneTest {
             Draft("Iron", "1 tablet", "", first(3, "23:59"), Repeat(RepeatKind.WEEKDAYS, weekdays = setOf(1, 3, 5)), 0),
         ).forEach { d = Engine.add(d, it, t, zone) }
         d = Engine.setPaused(d, 4, true, t, zone)
+        // A few days of history
+        val done = Engine.days(d.copy(medicines = d.medicines.map { it.copy(activeFrom = t - 3 * DAY) }), java.time.LocalDate.now().minusDays(2), java.time.LocalDate.now(), zone)
+            .values.flatten().filter { it.status == null && it.dose.dueAt < t - HOUR }
+        done.forEachIndexed { i, x ->
+            d = when (i % 4) {
+                0 -> Engine.mark(d, x.dose, DoseStatus.TAKEN, x.dose.dueAt + 2 * MINUTE, zone)
+                1 -> Engine.mark(d, x.dose, DoseStatus.TAKEN, x.dose.dueAt + 50 * MINUTE, zone)
+                2 -> Engine.explain(Engine.mark(d, x.dose, DoseStatus.SKIPPED, x.dose.dueAt + 4 * MINUTE, zone), x.dose, "Felt sick")
+                else -> Engine.mark(d, x.dose, DoseStatus.MISSED, t, zone)
+            }
+        }
         for (dark in listOf(false, true)) {
             reset(d.copy(settings = d.settings.copy(dark = dark)))
             openApp()
@@ -218,6 +273,7 @@ class PhoneTest {
             find("Already marked as taken")
             tap("Keep it")
             tap("Calendar"); find("Sun"); shot("12-calendar-$tag")
+            tap("History"); find("Late"); shot("17-history-$tag"); tap("Month"); find("Sun")
             tapLabel("Next month"); Thread.sleep(500); shot("13-next-month-$tag")
             tap("Medicines"); find("Paused, no alarms"); shot("14-medicines-$tag")
             tapLabel("Edit Amoxicillin"); find("Save changes"); shot("15-edit-$tag"); tapLabel("Back")

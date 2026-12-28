@@ -23,6 +23,7 @@ data class Palette(
     val ground: Color, val card: Color, val ink: Color, val muted: Color, val line: Color, val border: Color,
     val main: Color, val onMain: Color, val soft: Color, val onSoft: Color, val off: Color,
     val hero: Color, val heroInner: Color, val heroMuted: Color, val accent: Color,
+    val late: Color, val missed: Color,
     val medicines: List<Color>,
 )
 
@@ -31,6 +32,7 @@ val LightPalette = Palette(
     line = Color(0xFFE1EAEA), border = Color(0xFF7C9294),
     main = Color(0xFF00625F), onMain = Color.White, soft = Color(0xFFE3EDED), onSoft = Color(0xFF00494A), off = Color(0xFF6F8789),
     hero = Color(0xFF00494A), heroInner = Color(0xFF0B5D5E), heroMuted = Color(0xFFCBE8E7), accent = Color(0xFF8FF0E6),
+    late = Color(0xFF9A5200), missed = Color(0xFFB4233A),
     medicines = listOf(0xFF00625F, 0xFFD97706, 0xFF8B5CF6, 0xFFC2255C, 0xFF2563EB, 0xFF5C6B1E).map { Color(it) },
 )
 
@@ -39,6 +41,7 @@ val DarkPalette = Palette(
     line = Color(0xFF2A4143), border = Color(0xFF7F9999),
     main = Color(0xFF8FF0E6), onMain = Color(0xFF00363A), soft = Color(0xFF29423F), onSoft = Color(0xFFE6F1F0), off = Color(0xFF7F9999),
     hero = Color(0xFF00494A), heroInner = Color(0xFF0B5D5E), heroMuted = Color(0xFFCBE8E7), accent = Color(0xFF8FF0E6),
+    late = Color(0xFFFFC46B), missed = Color(0xFFFF9DA8),
     medicines = listOf(0xFF4FD1C5, 0xFFFBBF24, 0xFFB79CFF, 0xFFFF8FB3, 0xFF7FB2FF, 0xFFC5D86D).map { Color(it) },
 )
 

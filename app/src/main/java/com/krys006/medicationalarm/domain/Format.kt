@@ -35,6 +35,27 @@ class Format(val zone: ZoneId, val h24: Boolean) {
     /** "today at 7:45 PM" or "on Tue, Dec 29 at 7:45 PM". */
     fun moment(at: Long, now: Long): String = day(at, now).let { if (", " in it) "on $it" else it } + " at " + time(at)
 
+    /** "Taken at 8:30 PM, 45 min late", "Skipped at 9:04 PM, felt sick" or "Missed, no answer". */
+    fun outcome(r: DoseRecord): String = when (r.status) {
+        DoseStatus.TAKEN -> {
+            val at = r.takenAt ?: r.dueAt
+            val off = minutesLate(at, r.dueAt)
+            val far = off > MOVE_AFTER || off < -MOVE_AFTER
+            when {
+                r.first && off == 0L -> "Taken, first dose"
+                far -> "Taken ${near(at, r.dueAt)}, ${span(off * MINUTE)} ${if (off > 0) "late" else "early"}"
+                else -> "Taken ${near(at, r.dueAt)}"
+            }
+        }
+        DoseStatus.SKIPPED -> "Skipped" + (r.answeredAt?.let { " " + near(it, r.dueAt) } ?: "") +
+            if (r.reason.isBlank()) "" else ", " + r.reason.replaceFirstChar { it.lowercase() }
+        DoseStatus.MISSED -> "Missed, no answer"
+    }
+
+    /** The clock time, with the date only when it isn't the day the dose was due. */
+    private fun near(at: Long, dueAt: Long) =
+        "at " + time(at) + if (date(at) == date(dueAt)) "" else " on " + date(at).format(DateTimeFormatter.ofPattern("MMM d", Locale.US))
+
     fun longDate(d: LocalDate): String = d.format(DateTimeFormatter.ofPattern("EEEE, MMMM d", Locale.US))
 
     companion object {
@@ -50,6 +71,12 @@ class Format(val zone: ZoneId, val h24: Boolean) {
                 h > 0 -> "in " + n(h, "hour") + if (m > 0) " " + n(m, "minute") else ""
                 else -> "in " + n(m, "minute")
             }
+        }
+
+        /** "45 min", "1 hr" or "2 hr 5 min", ignoring the sign. */
+        fun span(ms: Long): String {
+            val m = kotlin.math.abs(ms) / MINUTE
+            return listOfNotNull(if (m >= 60) "${m / 60} hr" else null, if (m % 60 > 0 || m < 60) "${m % 60} min" else null).joinToString(" ")
         }
 
         fun repeat(r: Repeat): String = when (r.kind) {

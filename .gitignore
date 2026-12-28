@@ -4,6 +4,7 @@ local.properties
 .idea/
 *.iml
 .kotlin/
+old-version/
 # Never commit the signing key
 *.jks
 *.keystore

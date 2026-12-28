@@ -10,7 +10,10 @@ const val MINUTE = 60_000L
 const val HOUR = 60 * MINUTE
 const val DAY = 24 * HOUR
 
-/** Works out dose times. Everything counts from the first dose. */
+/**
+ * Works out dose times. Everything counts from the first dose, or, for "every X hours", from the
+ * last dose that was taken well off its time.
+ */
 object Schedule {
 
     fun firstDoseAt(m: Medicine, zone: ZoneId): Long {
@@ -19,17 +22,21 @@ object Schedule {
     }
 
     /** Doses due at or after [from], earliest first. May never end, so always limit it. */
-    fun occurrences(m: Medicine, from: Long, zone: ZoneId): Sequence<Dose> =
-        if (m.repeat.kind == RepeatKind.HOURS) hourly(m, from, zone) else byDate(m, from, zone)
+    fun occurrences(m: Medicine, from: Long, zone: ZoneId, anchor: Anchor? = null): Sequence<Dose> =
+        if (m.repeat.kind == RepeatKind.HOURS) hourly(m, from, zone, anchor) else byDate(m, from, zone)
 
-    private fun hourly(m: Medicine, from: Long, zone: ZoneId): Sequence<Dose> {
-        val start = firstDoseAt(m, zone)
+    private fun hourly(m: Medicine, from: Long, zone: ZoneId, anchor: Anchor?): Sequence<Dose> {
+        val first = firstDoseAt(m, zone)
         val step = m.repeat.every.coerceAtLeast(1) * HOUR
-        val end = if (m.endDays > 0) start + m.endDays * DAY else Long.MAX_VALUE
+        // Whole minutes, so an alarm shown as 4:30 rings at 4:30.
+        val start = if (anchor == null) first else anchor.takenAt / MINUTE * MINUTE + step
+        // A moved course ends later by the same amount, so it keeps its number of doses.
+        val end = if (m.endDays > 0) first + m.endDays * DAY + (anchor?.shift ?: 0) else Long.MAX_VALUE
+        val prefix = if (anchor == null) "h" else "m${anchor.dueAt}-"
         val n = if (from <= start) 0 else (from - start + step - 1) / step
         return generateSequence(start + n * step) { it + step }
             .takeWhile { it < end }
-            .map { Dose(m.id, "h$it", it) }
+            .map { Dose(m.id, "$prefix$it", it) }
     }
 
     private fun byDate(m: Medicine, from: Long, zone: ZoneId): Sequence<Dose> {

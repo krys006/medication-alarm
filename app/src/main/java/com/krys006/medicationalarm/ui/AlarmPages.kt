@@ -7,6 +7,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.*
@@ -32,7 +33,12 @@ private val Pale = Color(0xFFCBE8E7)
 
 typealias Change = ((AppData, Long, ZoneId) -> AppData) -> Unit
 
-private class Result(val title: String, val body: String, val dose: Dose)
+private class Result(val title: String, val body: String, val dose: Dose, val nextAt: Long?, val moved: Long?)
+
+val SkipReasons = listOf("Felt sick", "Ran out", "Too close to next dose", "Doctor's advice")
+
+/** "45 min later" or "45 min earlier". */
+fun movedText(ms: Long): String = "${Format.span(ms)} ${if (ms > 0) "later" else "earlier"}"
 
 /** Fills the screen, spreads its parts out, and scrolls if large text needs more room. */
 @Composable
@@ -68,28 +74,38 @@ fun AlarmPage(data: AppData, f: Format, change: Change, close: () -> Unit) {
     val dose = doses.firstOrNull()
     val done = result
 
-    fun after(d: Dose, status: String, title: String) {
+    /** Saves an answer, then says what it means for the next alarm. */
+    fun answer(d: Dose, title: String, edit: (AppData, Long, ZoneId) -> AppData) {
         val t = System.currentTimeMillis()
-        val next = Engine.nextDose(data, maxOf(t, d.dueAt), f.zone, d.medicineId)
+        val new = edit(data, t, f.zone)
+        val snoozed = new.snoozes.any { it.medicineId == d.medicineId && it.key == d.key }
         val name = data.medicines.find { it.id == d.medicineId }?.name.orEmpty()
-        val nextText = next?.let { "${f.time(it.dueAt)} ${f.day(it.dueAt, t)}" }
+        val next = Engine.nextDose(new, t, f.zone, d.medicineId)
         result = Result(
             title,
             when {
-                status == "snoozed" -> "$name will ring again in 10 minutes. Later alarms stay the same."
-                nextText == null -> "That was the last $name dose on this schedule."
-                else -> "Your next $name alarm is at $nextText."
+                snoozed -> "$name will ring again in 10 minutes. Later alarms stay the same."
+                next == null -> "That was the last $name dose on this schedule."
+                else -> "Your next $name alarm is ${f.moment(next.dueAt, t)}."
             },
             d,
+            next?.takeIf { !snoozed }?.dueAt,
+            Engine.moved(new, d),
         )
+        change(edit)
     }
 
     when {
         done != null -> NightPage {
             Spacer(Modifier.height(1.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(Modifier.padding(vertical = 24.dp), Arrangement.spacedBy(20.dp)) {
                 Heading(done.title, 38, color = Color.White)
-                Txt(done.body, 18, color = Pale, line = 1.5f)
+                if (done.moved != null && done.nextAt != null) MovedCard(data, done, now, f)
+                else Txt(done.body, 18, color = Pale, line = 1.5f)
+                val record = data.records.find { it.medicineId == done.dose.medicineId && it.key == done.dose.key }
+                if (record?.status == DoseStatus.SKIPPED) Reasons(record.reason, NightButton, Color.White, Mint, Night) { why ->
+                    change { d, _, _ -> Engine.explain(d, done.dose, why) }
+                }
             }
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 BigButton(
@@ -110,8 +126,7 @@ fun AlarmPage(data: AppData, f: Format, change: Change, close: () -> Unit) {
             data.medicines.find { it.id == dose.medicineId }, dose, f, justNow = false, onBack = { picking = false },
         ) { at ->
             picking = false
-            after(dose, "taken", "Taken at ${f.time(at)}")
-            change { d, _, _ -> Engine.mark(d, dose, DoseStatus.TAKEN, at) }
+            answer(dose, "Taken at ${f.time(at)}") { d, _, z -> Engine.mark(d, dose, DoseStatus.TAKEN, at, z) }
         }
 
         else -> {
@@ -140,18 +155,15 @@ fun AlarmPage(data: AppData, f: Format, change: Change, close: () -> Unit) {
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     BigButton("I took it", Modifier.fillMaxWidth(), height = 76.dp, size = 22, radius = 26.dp, background = Mint, color = Night) {
-                        after(dose, "taken", "Taken at ${f.time(System.currentTimeMillis())}")
-                        change { d, t, _ -> Engine.mark(d, dose, DoseStatus.TAKEN, t) }
+                        answer(dose, "Taken at ${f.time(System.currentTimeMillis())}") { d, t, z -> Engine.mark(d, dose, DoseStatus.TAKEN, t, z) }
                     }
                     NightButton("I took it earlier", Modifier.fillMaxWidth()) { picking = true }
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         NightButton("Snooze 10 min", Modifier.weight(1f)) {
-                            after(dose, "snoozed", "Snoozed until ${f.time(System.currentTimeMillis() + SNOOZE)}")
-                            change { d, t, _ -> Engine.snooze(d, dose, t) }
+                            answer(dose, "Snoozed until ${f.time(System.currentTimeMillis() + SNOOZE)}") { d, t, _ -> Engine.snooze(d, dose, t) }
                         }
                         NightButton("Skip this dose", Modifier.weight(1f)) {
-                            after(dose, "skipped", "Dose skipped")
-                            change { d, t, _ -> Engine.mark(d, dose, DoseStatus.SKIPPED, t) }
+                            answer(dose, "Dose skipped") { d, t, z -> Engine.mark(d, dose, DoseStatus.SKIPPED, t, z) }
                         }
                     }
                 }
@@ -160,13 +172,50 @@ fun AlarmPage(data: AppData, f: Format, change: Change, close: () -> Unit) {
     }
 }
 
+@Composable
+private fun MovedCard(data: AppData, done: Result, now: Long, f: Format) {
+    val m = data.medicines.find { it.id == done.dose.medicineId } ?: return
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(NightButton).padding(22.dp), Arrangement.spacedBy(6.dp),
+    ) {
+        Txt("Next ${m.name} alarm", 15, color = Pale)
+        val (clock, half) = f.timeParts(done.nextAt!!)
+        Row {
+            Txt(clock, 46, 500, Color.White, Modifier.alignByBaseline(), line = 1.15f)
+            Txt(" " + listOf(half, f.day(done.nextAt, now)).filter { it.isNotEmpty() }.joinToString(" "), 21, 500, Color.White, Modifier.alignByBaseline())
+        }
+        Txt("Moved ${movedText(done.moved!!)}, ${m.repeat.every} ${if (m.repeat.every == 1) "hour" else "hours"} after this dose", 15, color = Mint)
+    }
+}
+
+/** Optional reasons for skipping. Tapping the chosen one again clears it. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun Reasons(chosen: String, off: Color, offText: Color, on: Color, onText: Color, onPick: (String) -> Unit) =
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Txt("Why? (optional, for your history)", 15, 500, offText)
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            SkipReasons.forEach { why ->
+                val picked = why == chosen
+                Box(
+                    Modifier.heightIn(min = 50.dp).clip(RoundedCornerShape(16.dp)).background(if (picked) on else off)
+                        .toggleable(picked, role = Role.Checkbox) { onPick(if (picked) "" else why) }.padding(horizontal = 18.dp),
+                    Alignment.Center,
+                ) { Txt(why, 15, 500, if (picked) onText else offText) }
+            }
+        }
+    }
+
 /** Asks when a dose was really taken. */
 @Composable
 fun TookItPage(m: Medicine?, dose: Dose, f: Format, justNow: Boolean, onBack: () -> Unit, onSave: (Long) -> Unit) {
     val now = remember { System.currentTimeMillis() }
-    val choices = if (justNow) listOf("Just now" to 0L, "30 min ago" to 30 * MINUTE, "1 hour ago" to HOUR)
+    // For a dose from hours or days ago, "30 min ago" is no help. Count from when it was due instead.
+    val older = justNow && now - dose.dueAt > 2 * HOUR
+    val choices = if (older) listOf("Just now" to 0L, "On time" to now - dose.dueAt, "1 hour late" to now - dose.dueAt - HOUR)
+    else if (justNow) listOf("Just now" to 0L, "30 min ago" to 30 * MINUTE, "1 hour ago" to HOUR)
     else listOf("15 min ago" to 15 * MINUTE, "30 min ago" to 30 * MINUTE, "1 hour ago" to HOUR)
-    var at by remember { mutableLongStateOf(now - choices[if (justNow) 0 else 1].second) }
+    var at by remember { mutableLongStateOf(now - choices[if (older && now - dose.dueAt > 12 * HOUR || !justNow) 1 else 0].second) }
     var clock by remember { mutableStateOf(false) }
     BackHandler(onBack = onBack)
 
@@ -203,7 +252,10 @@ fun TookItPage(m: Medicine?, dose: Dose, f: Format, justNow: Boolean, onBack: ()
     }
     if (clock) TimeDialog(
         Instant.ofEpochMilli(at).atZone(f.zone).toLocalTime(), f.h24,
-        onPick = { at = Engine.pastTime(now, it.hour, it.minute, f.zone); clock = false }, onClose = { clock = false },
+        onPick = {
+            at = if (older) Engine.timeNear(dose.dueAt, now, it.hour, it.minute, f.zone) else Engine.pastTime(now, it.hour, it.minute, f.zone)
+            clock = false
+        }, onClose = { clock = false },
     )
 }
 
