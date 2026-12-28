@@ -1,0 +1,627 @@
+--------- beginning of main
+12-28 10:54:07.886  1661  1661 D Zygote  : Forked child process 4999
+12-28 10:54:07.892  4999  4999 W externalstorag: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:07.896  4978  4978 D DocumentsApplication: OverlayManager.setEnabled() result: true
+12-28 10:54:07.910  3126  5017 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.krys006.medicationalarm flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-28 10:54:07.911  3126  5017 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.krys006.medicationalarm flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-28 10:54:07.914  4999  4999 I externalstorag: The ClassLoaderContext is a special shared library.
+12-28 10:54:07.920  4999  4999 D ExternalStorage: After updating volumes, found 2 active roots
+12-28 10:54:07.920  4978  4978 I ProvidersCache: Updating roots due to change at content://com.android.externalstorage.documents
+12-28 10:54:07.931  1661  1661 I Zygote  : Process 2965 exited due to signal 9 (Killed)
+12-28 10:54:07.938  1661  1661 D Zygote  : Forked child process 5022
+12-28 10:54:07.939  5022  5022 W com.android.mt: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:07.943  3126  5026 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-28 10:54:07.943  3126  5026 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-28 10:54:07.948  1661  1661 I Zygote  : Process 3935 exited due to signal 9 (Killed)
+12-28 10:54:07.964  5022  5022 I com.android.mt: The ClassLoaderContext is a special shared library.
+12-28 10:54:07.978  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10143 pid 3935 in 80ms
+12-28 10:54:07.978  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10080 pid 2965 in 0ms
+12-28 10:54:07.978  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10112 pid 4080 in 0ms
+12-28 10:54:07.978  1661  1661 I Zygote  : Process 4080 exited due to signal 9 (Killed)
+--------- beginning of system
+12-28 10:54:07.991  1900  2769 W ActivityManager: Unable to start service Intent { act=com.google.android.c2dm.intent.REGISTRATION pkg=com.google.android.apps.maps } U=0: not found
+12-28 10:54:08.002  1661  1661 D Zygote  : Forked child process 5046
+12-28 10:54:08.005  5046  5046 W droid.apps.doc: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:08.007  1900  1929 I ActivityManager: Start proc 5046:com.google.android.apps.docs/u0a136 for content provider {com.google.android.apps.docs/com.google.android.apps.docs.storagebackend.StorageBackendContentProvider}
+12-28 10:54:08.020  1900  4901 I ActivityManager: Killing 4288:com.google.android.projection.gearhead:projection/u0a114 (adj 975): empty #17
+12-28 10:54:08.025  5046  5046 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:54:08.029  5046  5046 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:54:08.039  4206  4206 D GH.CarClientManager: unregistered listener bof@bbe7315
+12-28 10:54:08.039  4206  4206 I GH.HatsManager: HaTS feature flag is not enabled. Not stopping HatsManager.
+12-28 10:54:08.039  4206  4206 D GH.RatingPromptManager: Stopping RatingPromptManager.
+12-28 10:54:08.040  4326  4784 W CAR.SERVICE: Binder died: com.google.android.projection.gearhead [CONTEXT service_id=13 ]
+12-28 10:54:08.041  4206  4206 D GH.AutoLaunchPromptMgr: Stopping AutoLaunchPromptManager.
+12-28 10:54:08.041  4206  4206 D GH.FeedbackNotifManager: Stopping FeedbackNotificationManager.
+12-28 10:54:08.041  4206  4206 D GH.CarClientManager: stop
+12-28 10:54:08.041  4206  4206 D CAR.CLIENT: disconnect com.google.android.gms.car.CarClientImpl@46d94e9
+12-28 10:54:08.041  4206  4206 D CAR.CLIENT: tearDown com.google.android.gms.car.CarClientImpl@46d94e9
+12-28 10:54:08.042  4206  4206 I GH.SharedService: Shared Service destroyed
+12-28 10:54:08.068  1661  1661 I Zygote  : Process 4288 exited due to signal 9 (Killed)
+12-28 10:54:08.110  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 4288 in 87ms
+12-28 10:54:08.112  5046  5075 I GAv4    : Google Analytics 17.7.78 is starting up. To enable debug logging on a device run:
+12-28 10:54:08.112  5046  5075 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 10:54:08.112  5046  5075 I GAv4    :   adb logcat -s GAv4
+12-28 10:54:08.118  5046  5078 W GAv4    : CampaignTrackingReceiver is not registered, not exported or is disabled. Installation campaign tracking is not possible. See http://goo.gl/8Rd3yj for instructions.
+12-28 10:54:08.126  5046  5046 W PrimesInit: Primes instant initialization
+12-28 10:54:08.127  5046  5082 W Primes  : background initialization
+12-28 10:54:08.134  5046  5046 W FieldDefinition: [main] Ignoring isIndexed constraint as field also has uniqueness constraint (on just this field, and therefore SQLite will have to create an index on that. For field: czz$a@aa55c52
+12-28 10:54:08.166  5046  5046 E DocsApplication: [main] No default account found during application creation.
+12-28 10:54:08.167  2554  4970 I Vision  : Requesting optional module download of ocr.
+12-28 10:54:08.171  2554  4970 I Vision  : Checking for download completion for 46722 -- ocr
+12-28 10:54:08.171  5046  5046 W ComponentDiscovery: Application info not found.
+12-28 10:54:08.171  5046  5046 W ComponentDiscovery: Could not retrieve metadata, returning empty list of registrars.
+12-28 10:54:08.172  1772  1772 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.173  1772  1772 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.173  1772  1772 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.173  4978  4978 I ProvidersCache: Updating roots due to change at content://com.google.android.apps.docs.storage/root
+12-28 10:54:08.173  1772  1772 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.179  4978  4997 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:08.180  4978  4996 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:08.181  1772  5095 D DropBoxManager: About to call service->add()
+12-28 10:54:08.181  1900  5065 I DropBoxManagerService: add tag=keymaster isTagEnabled=true flags=0x0
+12-28 10:54:08.182  1772  5095 D DropBoxManager: service->add returned No error
+12-28 10:54:08.184  2403  3106 E aoob    : Phenotype API error. Event # ccoz@f12c50e2, EventCode: 32 [CONTEXT service_id=51 ]
+12-28 10:54:08.184  2403  3106 E aoob    : aonf: 29503
+12-28 10:54:08.184  2403  3106 E aoob    : 	at aopg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:08.184  2403  3106 E aoob    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:54:08.184  4978  5094 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:08.185  2403  3106 E AsyncOperation: serviceID=51, operation=SetAppSpecificPropertiesOperationCall
+12-28 10:54:08.185  2403  3106 E AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:08.185  2403  3106 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:54:08.187  1772  1772 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B4681487791883495456 10117
+12-28 10:54:08.187  1772  1772 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B4681487791883495456 10117
+12-28 10:54:08.265  1660  5106 E ResolverController: No valid NAT64 prefix (101, <unspecified>/0)
+12-28 10:54:08.276  3490  3573 D HostConnection: HostConnection::get() New Host Connection established 0x71412c6351e0, tid 3573
+12-28 10:54:08.277  3490  3573 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-28 10:54:08.278  3490  3573 D EGL_emulation: eglCreateContext: 0x71412c635460: maj 3 min 0 rcv 3
+12-28 10:54:08.280  3490  3573 D EGL_emulation: eglMakeCurrent: 0x71412c635460: ver 3 0 (tinfo 0x71417bb3bc20)
+12-28 10:54:08.359  3490  3573 W SystemServiceRegistry: No service published for: persistent_data_block
+12-28 10:54:08.409  2554  4067 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:54:08.410  2554  4067 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:08.410  2554  4067 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:08.427  2554  4067 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:54:08.427  2554  4067 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:08.427  2554  4067 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:08.580  2554  2599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-28 10:54:08.581  2554  2599 I Icing   : Indexing done com.google.android.gms-apps
+12-28 10:54:08.660  5109  5109 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 10:54:08.661  5109  5109 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-28 10:54:08.661  5109  5109 I AndroidRuntime: Using default boot image
+12-28 10:54:08.661  5109  5109 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-28 10:54:08.661  5109  5109 I AndroidRuntime: Leaving lock profiling enabled
+12-28 10:54:08.661  5109  5109 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-28 10:54:08.662  5109  5109 I app_process: Core platform API reporting enabled, enforcing=false
+12-28 10:54:08.649  5109  5109 W app_process: type=1400 audit(0.0:49): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=6631 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-28 10:54:08.649  5109  5109 I chatty  : uid=2000(shell) app_process identical 1 line
+12-28 10:54:08.649  5109  5109 W app_process: type=1400 audit(0.0:51): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=6631 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-28 10:54:08.716  5109  5109 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-28 10:54:08.719  5109  5109 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:08.720  5109  5109 I app_process: The ClassLoaderContext is a special shared library.
+12-28 10:54:08.725  5109  5109 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-28 10:54:08.726  5109  5109 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 10:54:08.729  1900  1919 D AutofillManagerService: Close system dialogs
+12-28 10:54:08.729  5109  5109 D AndroidRuntime: Shutting down VM
+12-28 10:54:08.732  1900  1920 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras)} from uid 0
+12-28 10:54:08.734  1900  1920 W InputReader: Device has associated, but no associated display id.
+12-28 10:54:08.735  1900  1920 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:54:08.735  1900  1920 W InputReader: Device has associated, but no associated display id.
+12-28 10:54:08.738  2033  2033 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{27756f4 V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:54:08.767  1691  1737 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:54:08.786  1691  1737 I chatty  : uid=1000(system) HwBinder:1691_1 identical 1 line
+12-28 10:54:08.798  1691  1737 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:54:08.804  1691  1742 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:54:08.819  1691  1742 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:54:08.820  2208  2892 D EGL_emulation: eglMakeCurrent: 0x71417ba8bea0: ver 3 0 (tinfo 0x71417ba18c00)
+12-28 10:54:08.850  2902  3172 D EGL_emulation: eglMakeCurrent: 0xe31c3da0: ver 3 0 (tinfo 0xd8e7a650)
+12-28 10:54:08.854  1900  1900 W ActivityManager: Unable to start service Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } U=0: not found
+12-28 10:54:08.854  1900  1900 W RemoteAppPredictionService: could not bind to Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } using flags 67108865
+12-28 10:54:08.859  1691  1737 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:54:08.914  1900  1923 W InputReader: Device has associated, but no associated display id.
+12-28 10:54:08.914  1900  1923 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:54:08.914  1900  1923 W InputReader: Device has associated, but no associated display id.
+12-28 10:54:08.915  1712  1990 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (34 us)
+12-28 10:54:08.917  1691  1742 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:54:09.080  4841  4872 D EGL_emulation: eglMakeCurrent: 0x71412fb66b40: ver 3 0 (tinfo 0x714179e097a0)
+12-28 10:54:09.098  1712  1990 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10108 pid=2208
+12-28 10:54:09.098  1712  1990 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10108 => denied (1427 us)
+12-28 10:54:09.113  1712  1712 E Layer   : [Surface(name=AppWindowToken{8532aad token=Token{a794bc4 ActivityRecord{f8376d7 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t23}}})/@0xe7a049 - animation-leash#0] No local sync point found
+12-28 10:54:09.113  1712  1712 E Layer   : [Surface(name=AppWindowToken{c9293e7 token=Token{4000da6 ActivityRecord{dfa6b01 u0 com.krys006.medicationalarm/.MainActivity t24}}})/@0xc46c55c - animation-leash#0] No local sync point found
+12-28 10:54:09.113  2902  2902 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:54:09.131  2902  3031 W SessionLifecycleManager: Handover failed. Creating new session controller.
+12-28 10:54:09.172  2033  2284 D EGL_emulation: eglMakeCurrent: 0x71412f66fba0: ver 3 0 (tinfo 0x71412d8f8fe0)
+12-28 10:54:09.184  2208  2223 W System  : A resource failed to call release. 
+12-28 10:54:09.184  2208  2223 W System  : A resource failed to call release. 
+12-28 10:54:09.187  1712  1989 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-28 10:54:09.187  1712  1989 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-28 10:54:09.188  1900  5123 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-28 10:54:09.204  2033  2284 D EGL_emulation: eglMakeCurrent: 0x71412f66fba0: ver 3 0 (tinfo 0x71412d8f8fe0)
+12-28 10:54:09.242  1900  5123 W libc    : Unable to set property "qemu.gles" to "1": error code: 0x18
+12-28 10:54:09.242  1900  5123 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-28 10:54:09.242  1900  5123 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-28 10:54:09.244  1900  5123 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-28 10:54:09.254  1900  5123 D HostConnection: HostConnection::get() New Host Connection established 0x71412292b520, tid 5123
+12-28 10:54:09.265  1900  5123 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-28 10:54:09.287  1900  5123 D EGL_emulation: eglCreateContext: 0x71412292b660: maj 3 min 0 rcv 3
+12-28 10:54:09.289  1900  5123 D EGL_emulation: eglMakeCurrent: 0x71412292b660: ver 3 0 (tinfo 0x71412c501a40)
+12-28 10:54:09.298  2902  3031 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-28 10:54:09.302  2902  3031 I AudioController: Created new AudioSource
+12-28 10:54:09.305  2902  3031 I MicroDetectionWorker: onReady
+12-28 10:54:09.390  2902  3996 I MicroRecognitionRunner: Starting detection.
+12-28 10:54:09.391  2902  3996 I MultipleReaderAudioSrc: Using micInputStream
+12-28 10:54:09.391  2902  3077 I MicrophoneInputStream: mic_starting  SR : 16000 CC : 16 SO : 1999
+12-28 10:54:09.434  1708  5126 I AudioFlinger: AudioFlinger's thread 0x7d67fb9606c0 tid=5126 ready to run
+12-28 10:54:09.469  4908  4927 I ndroid.calenda: Waiting for a blocking GC ProfileSaver
+12-28 10:54:09.497  1900  2769 I AudioService.RecordingActivityMonitor: rec update riid:39 uid:10122 session:57 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:54:09.497  2902  3077 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:54:09.500  4908  4927 I ndroid.calenda: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 30.760ms
+12-28 10:54:09.542  2902  3031 I MicroDetectionWorker: onReady
+12-28 10:54:09.588  4841  5129 D ProfileInstaller: Installing profile for com.krys006.medicationalarm
+12-28 10:54:10.182  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-28 10:54:10.182  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:10.783  4714  4714 I abb     : StartCommandInProcess(73657474696e67730067657400676c6f settings.get.glo [truncated])
+12-28 10:54:10.803  4714  4714 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [truncated])
+12-28 10:54:10.769  1900  1900 W Binder:1900_B: type=1400 audit(0.0:52): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.769  1900  1900 I chatty  : uid=1000 system_server identical 1 line
+12-28 10:54:10.769  1900  1900 W Binder:1900_B: type=1400 audit(0.0:54): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.789  1746  1746 W adbd    : type=1400 audit(0.0:55): avc: denied { shutdown } for scontext=u:r:adbd:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.819  1900  1900 W Binder:1900_B: type=1400 audit(0.0:56): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.853  1900  1940 W PackageParser: Unknown element under <manifest>: queries at /data/app/vmdl1341779279.tmp/base.apk Binary XML file line #18
+12-28 10:54:10.853  1900  1940 W PackageParser: No actions in intent filter at /data/app/vmdl1341779279.tmp/base.apk Binary XML file line #33
+12-28 10:54:10.853  1900  1940 W PackageParser: No actions in intent filter at /data/app/vmdl1341779279.tmp/base.apk Binary XML file line #41
+12-28 10:54:10.853  1900  1940 W PackageParser: No actions in intent filter at /data/app/vmdl1341779279.tmp/base.apk Binary XML file line #49
+12-28 10:54:10.853  1900  1928 I ActivityManager: Force stopping com.krys006.medicationalarm.test appid=10151 user=-1: installPackageLI
+12-28 10:54:10.854  1900  1940 I PackageManager: Update package com.krys006.medicationalarm.test code path from /data/app/com.krys006.medicationalarm.test-OwZwlpaDaILfPpNR7tfQcA== to /data/app/com.krys006.medicationalarm.test-LWT4x_I035_Vbkz707h7MQ==; Retain data and using new
+12-28 10:54:10.854  1900  1940 I PackageManager: Update package com.krys006.medicationalarm.test resource path from /data/app/com.krys006.medicationalarm.test-OwZwlpaDaILfPpNR7tfQcA== to /data/app/com.krys006.medicationalarm.test-LWT4x_I035_Vbkz707h7MQ==; Retain data and using new
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_DOCUMENTS from package com.google.android.youtube (protectionLevel=262146 flags=0x30dbbe45)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.WRITE_SECURE_SETTINGS from package com.google.android.apps.enterprise.dmagent (protectionLevel=50 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_INTERNAL from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_USB from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.CHANGE_COMPONENT_ENABLED_STATE from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_CA_CERTIFICATES from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_USERS from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:10.864  1900  1940 I PackageManager: Un-granting permission com.google.android.setupwizard.READ_DEVICE_ORIGIN from package com.google.android.apps.messaging (protectionLevel=18 flags=0x38cbbe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.BIND_WALLPAPER from package com.android.camera2 (protectionLevel=18 flags=0x20d8bc45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.gm (protectionLevel=66 flags=0x38cbbe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.BIND_JOB_SERVICE from package com.google.android.music (protectionLevel=2 flags=0x38cbbe65)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS from package com.google.android.captiveportallogin (protectionLevel=18 flags=0x38c8be45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.NETWORK_BYPASS_PRIVATE_DNS from package com.google.android.captiveportallogin (protectionLevel=2 flags=0x38c8be45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.apps.docs (protectionLevel=66 flags=0x38cbbe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.INTERACT_ACROSS_USERS from package com.google.android.syncadapters.contacts (protectionLevel=50 flags=0x20883e45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.android.chrome (protectionLevel=66 flags=0xa0cbbe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS from package com.android.chrome (protectionLevel=2 flags=0xa0cbbe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.CAPTURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_DEVICE_ADMINS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_ACTIVITY_STACKS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.CAPTURE_SECURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:10.865  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_ROLLBACKS from package com.google.android.gms (protectionLevel=514 flags=0xb0cabe45)
+12-28 10:54:10.866  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.google.android.videos (protectionLevel=2 flags=0x30dbbe45)
+12-28 10:54:10.866  1900  1940 I PackageManager: Un-granting permission android.permission.WRITE_MEDIA_STORAGE from package com.google.android.apps.photos (protectionLevel=18 flags=0x38d9be45)
+12-28 10:54:10.878  1900  1940 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-28 10:54:10.878  1900  1940 D PackageManager: Clear ephemeral installer activity
+12-28 10:54:10.880  1771  1954 E         : Couldn't opendir /data/app/vmdl1341779279.tmp: No such file or directory
+12-28 10:54:10.880  1771  1954 E installd: Failed to delete /data/app/vmdl1341779279.tmp: No such file or directory
+12-28 10:54:10.881  1900  1940 I ActivityManager: Force stopping com.krys006.medicationalarm.test appid=10151 user=0: pkg removed
+12-28 10:54:10.869  1900  1900 W Binder:1900_B: type=1400 audit(0.0:57): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.903  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:10.903  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 10:54:10.903  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:10.904  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:10.906  2208  3023 E ActivityThread: Failed to find provider info for com.google.android.apps.wellbeing.api
+12-28 10:54:10.914  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm.test flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 10:54:10.869  1900  1900 I chatty  : uid=1000 system_server identical 1 line
+12-28 10:54:10.869  1900  1900 W Binder:1900_B: type=1400 audit(0.0:59): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.915  1900  1993 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-28 10:54:10.937  2403  4972 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-28 10:54:10.955  2554  4963 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-28 10:54:10.955  2554  4963 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-28 10:54:10.955  2554  4963 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm.test flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 10:54:10.965  4978  5094 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:10.970  2554  4963 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://xQk7gy3QPITA7Nq1vhdwHYoUucOgxhcFfVAJx_ZP6ZDfg9bOc-Nu0rvO98NCw2VXDcGtxWAOlmmYUw-dJqc_Zg==@com.krys006.medicationalarm.test/ was not found. Marking affiliation data as stale...
+12-28 10:54:10.972  2238  2238 D CarrierSvcBindHelper: No carrier app for: 0
+12-28 10:54:10.972  2238  2238 D CarrierSvcBindHelper: No carrier app for: 0
+12-28 10:54:10.974  2554  4970 I FontLog : Package com.krys006.medicationalarm.test has no metadata [CONTEXT service_id=132 ]
+12-28 10:54:10.979  2238  2238 D CarrierConfigLoader: mHandler: 9 phoneId: 0
+12-28 10:54:10.981  4978  4996 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:10.869  1746  1746 W adbd    : type=1400 audit(0.0:60): avc: denied { shutdown } for scontext=u:r:adbd:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-28 10:54:10.990  1900  1900 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@ADc
+12-28 10:54:10.992  1900  1900 V BackupManagerConstants: getFullBackupIntervalMilliseconds(...) returns 86400000
+12-28 10:54:10.992  1900  1900 V BackupManagerConstants: getFullBackupRequiredNetworkType(...) returns 2
+12-28 10:54:10.993  1900  1900 V BackupManagerConstants: getFullBackupRequireCharging(...) returns true
+12-28 10:54:10.993  4714  4714 I abb     : StartCommandInProcess(73657474696e67730067657400676c6f settings.get.glo [truncated])
+12-28 10:54:11.004  4714  4714 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [truncated])
+12-28 10:54:11.116  1900  1940 I PackageManager: Update package com.krys006.medicationalarm code path from /data/app/com.krys006.medicationalarm-YjQZlC7WbjYnC577KOn9VQ== to /data/app/com.krys006.medicationalarm-W4TxLbtMXqepp_dedEzkTg==; Retain data and using new
+12-28 10:54:11.116  1900  1940 I PackageManager: Update package com.krys006.medicationalarm resource path from /data/app/com.krys006.medicationalarm-YjQZlC7WbjYnC577KOn9VQ== to /data/app/com.krys006.medicationalarm-W4TxLbtMXqepp_dedEzkTg==; Retain data and using new
+12-28 10:54:11.116  1900  1928 I ActivityManager: Force stopping com.krys006.medicationalarm appid=10150 user=-1: installPackageLI
+12-28 10:54:11.117  1900  1928 I ActivityManager: Killing 4841:com.krys006.medicationalarm/u0a150 (adj 700): stop com.krys006.medicationalarm
+12-28 10:54:11.122  1900  1928 W ActivityTaskManager: Force removing ActivityRecord{dfa6b01 u0 com.krys006.medicationalarm/.MainActivity t24 f}: app died, no saved state
+12-28 10:54:11.152  1661  1661 I Zygote  : Process 4841 exited due to signal 9 (Killed)
+12-28 10:54:11.158  1900  1922 W ActivityManager: setHasOverlayUi called on unknown pid: 4841
+12-28 10:54:11.169  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10150 pid 4841 in 52ms
+12-28 10:54:11.188  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_DOCUMENTS from package com.google.android.youtube (protectionLevel=262146 flags=0x30dbbe45)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.WRITE_SECURE_SETTINGS from package com.google.android.apps.enterprise.dmagent (protectionLevel=50 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_INTERNAL from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_USB from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.CHANGE_COMPONENT_ENABLED_STATE from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_CA_CERTIFICATES from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_USERS from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30083e05)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission com.google.android.setupwizard.READ_DEVICE_ORIGIN from package com.google.android.apps.messaging (protectionLevel=18 flags=0x38cbbe45)
+12-28 10:54:11.189  1900  1940 I PackageManager: Un-granting permission android.permission.BIND_WALLPAPER from package com.android.camera2 (protectionLevel=18 flags=0x20d8bc45)
+12-28 10:54:11.190  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.gm (protectionLevel=66 flags=0x38cbbe45)
+12-28 10:54:11.190  1900  1940 I PackageManager: Un-granting permission android.permission.BIND_JOB_SERVICE from package com.google.android.music (protectionLevel=2 flags=0x38cbbe65)
+12-28 10:54:11.190  1900  1940 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS from package com.google.android.captiveportallogin (protectionLevel=18 flags=0x38c8be45)
+12-28 10:54:11.190  1900  1940 I PackageManager: Un-granting permission android.permission.NETWORK_BYPASS_PRIVATE_DNS from package com.google.android.captiveportallogin (protectionLevel=2 flags=0x38c8be45)
+12-28 10:54:11.190  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.apps.docs (protectionLevel=66 flags=0x38cbbe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.INTERACT_ACROSS_USERS from package com.google.android.syncadapters.contacts (protectionLevel=50 flags=0x20883e45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.android.chrome (protectionLevel=66 flags=0xa0cbbe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS from package com.android.chrome (protectionLevel=2 flags=0xa0cbbe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.CAPTURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_DEVICE_ADMINS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_ACTIVITY_STACKS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.CAPTURE_SECURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-28 10:54:11.191  1900  1940 I PackageManager: Un-granting permission android.permission.MANAGE_ROLLBACKS from package com.google.android.gms (protectionLevel=514 flags=0xb0cabe45)
+12-28 10:54:11.191  1900  1921 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-28 10:54:11.192  1900  1940 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.google.android.videos (protectionLevel=2 flags=0x30dbbe45)
+12-28 10:54:11.192  1900  1940 I PackageManager: Un-granting permission android.permission.WRITE_MEDIA_STORAGE from package com.google.android.apps.photos (protectionLevel=18 flags=0x38d9be45)
+12-28 10:54:11.193  1900  1921 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-28 10:54:11.196  1900  1921 I chatty  : uid=1000(system) android.io identical 5 lines
+12-28 10:54:11.196  1900  1921 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-28 10:54:11.197  1900  1940 I PackageManager: Un-granting permission android.permission.SYSTEM_ALERT_WINDOW from package com.krys006.medicationalarm (protectionLevel=1250 flags=0x20483e46)
+12-28 10:54:11.217  1900  1940 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-28 10:54:11.217  1900  1940 D PackageManager: Clear ephemeral installer activity
+12-28 10:54:11.224  1900  1940 W PackageManager: Cannot whitelist unknown permission: android.permission.POST_NOTIFICATIONS
+12-28 10:54:11.224  1900  1940 W PackageManager: Cannot whitelist unknown permission: android.permission.USE_EXACT_ALARM
+12-28 10:54:11.224  1900  1940 W PackageManager: Cannot whitelist unknown permission: android.permission.SCHEDULE_EXACT_ALARM
+12-28 10:54:11.224  1900  1940 W PackageManager: Cannot whitelist unknown permission: android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED
+12-28 10:54:11.232  1569  1569 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@3.0::IAllocator/default in either framework or device manifest.
+12-28 10:54:11.233  1900  2826 W Gralloc3: allocator 3.x is not supported
+12-28 10:54:11.233  1691  1742 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1662976
+12-28 10:54:11.234  1771  1954 E         : Couldn't opendir /data/app/vmdl704003089.tmp: No such file or directory
+12-28 10:54:11.234  1771  1954 E installd: Failed to delete /data/app/vmdl704003089.tmp: No such file or directory
+12-28 10:54:11.235  1900  1940 I ActivityManager: Force stopping com.krys006.medicationalarm appid=10150 user=0: pkg removed
+12-28 10:54:11.243  1900  5165 D HostConnection: HostConnection::get() New Host Connection established 0x7141216d82a0, tid 5165
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:11.244  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 10:54:11.245  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.krys006.medicationalarm flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 10:54:11.250  1900  1993 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-28 10:54:11.253  1900  1900 I RoleManagerService: Granting default permissions...
+12-28 10:54:11.257  2208  3023 E ActivityThread: Failed to find provider info for com.google.android.apps.wellbeing.api
+12-28 10:54:11.254  1900  1993 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-28 10:54:11.274  2403  5149 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-28 10:54:11.274  2554  4964 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-28 10:54:11.274  2554  4964 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-28 10:54:11.274  2554  4964 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.krys006.medicationalarm flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 10:54:11.279  1661  1661 D Zygote  : Forked child process 5173
+12-28 10:54:11.282  1900  1929 I ActivityManager: Start proc 5173:com.krys006.medicationalarm/u0a150 for broadcast {com.krys006.medicationalarm/com.krys006.medicationalarm.alarm.SystemReceiver}
+12-28 10:54:11.282  4978  4978 I ProvidersCache: Updating roots due to change at content://com.android.externalstorage.documents/
+12-28 10:54:11.305  1900  5165 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-28 10:54:11.306  1900  5165 D EGL_emulation: eglCreateContext: 0x714121720040: maj 3 min 0 rcv 3
+12-28 10:54:11.307  1900  5165 D EGL_emulation: eglMakeCurrent: 0x714121720040: ver 3 0 (tinfo 0x71412c4df7a0)
+12-28 10:54:11.307  2554  4031 I FontLog : Package com.krys006.medicationalarm has no metadata [CONTEXT service_id=132 ]
+12-28 10:54:11.308  2554  4964 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://xQk7gy3QPITA7Nq1vhdwHYoUucOgxhcFfVAJx_ZP6ZDfg9bOc-Nu0rvO98NCw2VXDcGtxWAOlmmYUw-dJqc_Zg==@com.krys006.medicationalarm/ was not found. Marking affiliation data as stale...
+12-28 10:54:11.321  2238  2238 D CarrierSvcBindHelper: No carrier app for: 0
+12-28 10:54:11.332  1900  1900 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@ADc
+12-28 10:54:11.327  2238  2238 D CarrierSvcBindHelper: No carrier app for: 0
+12-28 10:54:11.340  2238  2238 D CarrierConfigLoader: mHandler: 9 phoneId: 0
+12-28 10:54:11.341  5173  5173 I medicationalar: Late-enabling -Xcheck:jni
+12-28 10:54:11.346  1900  2826 D HostConnection: HostConnection::get() New Host Connection established 0x71412a862860, tid 2826
+12-28 10:54:11.347  1900  2826 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-28 10:54:11.355  1900  1911 I system_server: Background concurrent copying GC freed 79632(4584KB) AllocSpace objects, 17(724KB) LOS objects, 28% free, 14MB/20MB, paused 461us total 148.759ms
+12-28 10:54:11.359  1691  1742 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1662976
+12-28 10:54:11.370  5173  5173 E medicationalar: Unknown bits set in runtime_flags: 0x8000
+12-28 10:54:11.370  5173  5173 W medicationalar: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:11.387  4978  4996 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:11.388  4978  5179 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:11.392  4978  5094 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:54:11.459  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:11.459  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:11.505  5046  5083 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+12-28 10:54:11.506  2403  3221 W ProviderHelper: Unknown dynamite feature providerinstaller
+12-28 10:54:11.508  5046  5083 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+12-28 10:54:11.526  5046  5083 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:54:11.527  5046  5083 I chatty  : uid=10136(com.google.android.apps.docs) TaskSchedulerLo identical 1 line
+12-28 10:54:11.530  5046  5083 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:54:11.534  5046  5083 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-28 10:54:11.541  5046  5083 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 10:54:11.542  5046  5083 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-28 10:54:11.605  2403  2436 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:54:11.605  2403  2436 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:11.605  2403  2436 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:11.620  2403  2436 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:54:11.620  2403  2436 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:11.620  2403  2436 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:11.628  1900  1927 I RoleUserState: Wrote roles.xml successfully
+12-28 10:54:11.824  2403  2436 I aopq    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-28 10:54:11.839  1900  1900 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+12-28 10:54:11.839  1900  1900 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Mon Dec 28 16:54:00 UTC 2026 (1798476840000)}], now=Mon Dec 28 10:54:11 UTC 2026 (1798455251839), nextUserAlarmTime=Mon Dec 28 16:54:00 UTC 2026 (1798476840000)
+12-28 10:54:11.839  1900  1900 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+12-28 10:54:11.839  1900  1900 D ConditionProviders.SCP: Scheduling evaluate for Mon Dec 28 22:00:00 UTC 2026 (1798495200000), in +11h5m48s161ms, now=Mon Dec 28 10:54:11 UTC 2026 (1798455251839)
+12-28 10:54:11.840  2033  2033 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@1580a4
+12-28 10:54:11.843  2033  2033 D KeyguardClockSwitch: Updating clock: 1054
+12-28 10:54:11.846  2033  2284 D EGL_emulation: eglMakeCurrent: 0x71412f66fba0: ver 3 0 (tinfo 0x71412d8f8fe0)
+12-28 10:54:11.981  2554  2599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-28 10:54:11.989  2554  2599 I Icing   : Indexing done com.google.android.gms-apps
+12-28 10:54:11.996  2554  2599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-28 10:54:11.997  2554  2599 I Icing   : Indexing done com.google.android.gms-apps
+12-28 10:54:12.211  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:12.211  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:12.213  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:12.213  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:12.461  2554  2599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-28 10:54:12.461  2554  2599 I Icing   : Indexing done com.google.android.gms-apps
+12-28 10:54:12.480  2554  2599 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-28 10:54:12.484  2554  2599 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-28 10:54:12.504  2554  2599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-28 10:54:12.504  2554  2599 I Icing   : Indexing done com.google.android.gms-apps
+12-28 10:54:12.504  2554  2599 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-28 10:54:12.505  2554  2599 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-28 10:54:12.581  2554  2979 I CheckinCompat: No service .update.SystemUpdateService to disable [CONTEXT service_id=130 ]
+12-28 10:54:12.581  2554  2979 I CheckinCompat: No service .checkin.EventLogService to disable [CONTEXT service_id=130 ]
+12-28 10:54:12.581  2554  2979 I CheckinCompat: No service .checkin.EventLogService$Receiver to disable [CONTEXT service_id=130 ]
+12-28 10:54:12.581  2554  2979 I CheckinCompat: Done disabling old GoogleServicesFramework version [CONTEXT service_id=130 ]
+12-28 10:54:13.083  4326  4326 I CAR.SERVICE: Skip, no clients bound. [CONTEXT service_id=13 ]
+12-28 10:54:13.083  4326  4326 I CAR.TEL.Service: Unbinding from InCallService [CONTEXT service_id=13 ]
+12-28 10:54:13.084  1900  2266 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@63c1d12
+12-28 10:54:13.084  4326  4326 I CAR.TEL.CarCall: clearCalls [CONTEXT service_id=13 ]
+12-28 10:54:13.084  4326  4326 I CAR.TEL.Service: Clearing calls during removePhone [CONTEXT service_id=13 ]
+12-28 10:54:13.194  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-28 10:54:13.194  1900  1928 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 10:54:13.395  1900  2811 I ActivityManager: Killing 4326:com.google.android.gms:car/u0a117 (adj 985): empty #17
+12-28 10:54:13.448  1661  1661 I Zygote  : Process 4326 exited due to signal 9 (Killed)
+12-28 10:54:13.484  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 4326 in 86ms
+12-28 10:54:14.994  1900  5214 I ActivityManager: Killing 4206:com.google.android.projection.gearhead:shared/u0a114 (adj 985): empty #17
+12-28 10:54:15.028  1661  1661 I Zygote  : Process 4206 exited due to signal 9 (Killed)
+12-28 10:54:15.038  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 4206 in 43ms
+12-28 10:54:16.261  2208  3023 E ActivityThread: Failed to find provider info for com.google.android.apps.wellbeing.api
+12-28 10:54:16.410  1900  5216 I ActivityManager: Killing 2938:com.google.process.gapps/u0a128 (adj 985): empty #17
+12-28 10:54:16.458  1661  1661 I Zygote  : Process 2938 exited due to signal 9 (Killed)
+12-28 10:54:16.460  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10128 pid 2938 in 45ms
+12-28 10:54:17.115  2403  3105 W Nearby  : Failed attempt #3 out of 3 for RestoreDeviceName [CONTEXT service_id=49 ]
+12-28 10:54:17.115  2403  3105 W Nearby  : java.lang.IllegalStateException: BluetoothAdapter not ready yet!
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at ajpy.d(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at ajpx.run(Unknown Source:0)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at bwuj.call(Unknown Source:0)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at bwuo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at bwuo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at ajpw.run(Unknown Source:0)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at sow.run(Unknown Source:0)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:54:17.115  2403  3105 W Nearby  : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:54:17.474  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:17.474  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:17.521  5173  5218 D ProfileInstaller: Installing profile for com.krys006.medicationalarm
+12-28 10:54:17.851  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:17.851  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:18.174  2554  5224 I Vision  : Requesting optional module download of ocr.
+12-28 10:54:18.174  2554  5224 I Vision  : Checking for download completion for 56726 -- ocr
+12-28 10:54:18.177  2554  4963 I Authzen : [DeviceStateSyncManager] The server is in sync with current state. Nothing to do
+12-28 10:54:18.267  1900  5216 I ActivityManager: Killing 3595:com.google.android.apps.messaging/u0a131 (adj 985): empty #17
+12-28 10:54:18.268  1900  5216 I ActivityManager: Killing 4425:com.google.android.youtube/u0a144 (adj 985): empty #18
+12-28 10:54:18.288  1900  5216 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ], android.os.BinderProxy@8e3e5a4)
+12-28 10:54:18.288  1900  5216 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10144] ], android.os.BinderProxy@9d8ef0d)
+12-28 10:54:18.288  1900  2004 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] (release request)
+12-28 10:54:18.308  1661  1661 I Zygote  : Process 4425 exited due to signal 9 (Killed)
+12-28 10:54:18.311  1662  1662 I Zygote  : Process 3595 exited due to signal 9 (Killed)
+12-28 10:54:18.355  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 3595 in 88ms
+12-28 10:54:18.356  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 4425 in 0ms
+12-28 10:54:19.411  1900  5226 I ActivityManager: Killing 3324:com.android.providers.calendar/u0a61 (adj 985): empty #17
+12-28 10:54:19.448  1661  1661 I Zygote  : Process 3324 exited due to signal 9 (Killed)
+12-28 10:54:19.454  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10061 pid 3324 in 42ms
+12-28 10:54:20.859  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:20.859  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.025  1900  5216 I ActivityManager: Killing 2477:android.process.acore/u0a54 (adj 985): empty #17
+12-28 10:54:23.028  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:23.028  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.030  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:23.030  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.032  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:23.032  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.032  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:23.032  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.033  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:23.033  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:23.068  1661  1661 I Zygote  : Process 2477 exited due to signal 9 (Killed)
+12-28 10:54:23.068  1900  5226 D CountryDetector: No listener is left
+12-28 10:54:23.069  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10054 pid 2477 in 41ms
+12-28 10:54:24.161  1900  1927 I ActivityManager: Killing 3082:com.google.android.partnersetup/u0a116 (adj 985): empty #17
+12-28 10:54:24.161  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:24.161  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:24.208  1661  1661 I Zygote  : Process 3082 exited due to signal 9 (Killed)
+12-28 10:54:24.239  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10116 pid 3082 in 78ms
+12-28 10:54:25.987  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:25.987  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:25.989  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:25.989  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:26.392  1900  5225 I ActivityManager: Killing 4999:com.android.externalstorage/u0a71 (adj 985): empty #17
+12-28 10:54:26.418  1661  1661 I Zygote  : Process 4999 exited due to signal 9 (Killed)
+12-28 10:54:26.438  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10071 pid 4999 in 43ms
+12-28 10:54:28.178  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.178  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:28.178  2554  5230 I Vision  : Requesting optional module download of ocr.
+12-28 10:54:28.178  2554  5230 I Vision  : Checking for download completion for 66730 -- ocr
+12-28 10:54:28.180  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.180  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:28.182  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.182  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:28.184  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.184  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:28.185  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.185  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:28.186  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:28.186  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:29.815  1900  2004 D ConnectivityService: handleLingerComplete for NetworkAgentInfo [MOBILE (LTE) - 100]
+12-28 10:54:29.816  1660  1660 I Netd    : Destroyed 6 sockets for netId 100 permission=1 in 0.2 ms
+12-28 10:54:29.816  2403  2625 V NativeCrypto: Read error: ssl=0x71412a465a08: I/O error during system call, Software caused connection abort
+12-28 10:54:29.817  1660  1660 I netd    : networkSetPermissionForNetwork(100, 1) <1.66ms>
+12-28 10:54:29.821  2403  3480 V NativeCrypto: Write error: ssl=0x71412a465a08: I/O error during system call, Broken pipe
+12-28 10:54:29.821  2403  3480 V NativeCrypto: SSL shutdown failed: ssl=0x71412a465a08: I/O error during system call, Success
+12-28 10:54:29.858  1660  1660 I netd    : trafficSwapActiveStatsMap() <37.07ms>
+12-28 10:54:29.858  1660  1660 I netd    : tetherGetStats() <0.29ms>
+12-28 10:54:31.275  2208  3023 E ActivityThread: Failed to find provider info for com.google.android.apps.wellbeing.api
+12-28 10:54:31.457  5238  5238 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 10:54:31.458  5238  5238 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-28 10:54:31.458  5238  5238 I AndroidRuntime: Using default boot image
+12-28 10:54:31.458  5238  5238 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-28 10:54:31.458  5238  5238 I AndroidRuntime: Leaving lock profiling enabled
+12-28 10:54:31.458  5238  5238 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-28 10:54:31.459  5238  5238 I app_process: Core platform API reporting enabled, enforcing=false
+12-28 10:54:31.439  5238  5238 W app_process: type=1400 audit(0.0:70): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=6631 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-28 10:54:31.449  5238  5238 I chatty  : uid=2000(shell) app_process identical 1 line
+12-28 10:54:31.449  5238  5238 W app_process: type=1400 audit(0.0:72): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=6631 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-28 10:54:31.486  5238  5238 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-28 10:54:31.488  5238  5238 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:31.489  5238  5238 I app_process: The ClassLoaderContext is a special shared library.
+12-28 10:54:31.494  5238  5238 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-28 10:54:31.495  5238  5238 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-28 10:54:31.497  1900  1918 I ActivityManager: Force stopping com.krys006.medicationalarm appid=10150 user=0: start instr
+12-28 10:54:31.497  1900  1918 I ActivityManager: Killing 5173:com.krys006.medicationalarm/u0a150 (adj 925): stop com.krys006.medicationalarm
+12-28 10:54:31.499  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:31.499  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:31.503  1661  1661 D Zygote  : Forked child process 5250
+12-28 10:54:31.506  5250  5250 I medicationalar: Late-enabling -Xcheck:jni
+12-28 10:54:31.507  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:31.507  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:31.509  1900  1929 I ActivityManager: Start proc 5250:com.krys006.medicationalarm/u0a150 for added application com.krys006.medicationalarm
+12-28 10:54:31.509  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:31.509  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:31.512  5250  5250 E medicationalar: Unknown bits set in runtime_flags: 0x8000
+12-28 10:54:31.513  5250  5250 W medicationalar: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:54:31.524  5250  5250 W ActivityThread: Package uses different ABI(s) than its instrumentation: package[com.krys006.medicationalarm]: x86_64, null instrumentation[com.krys006.medicationalarm.test]: null, null
+12-28 10:54:31.525  5250  5250 I medicationalar: The ClassLoaderContext is a special shared library.
+12-28 10:54:31.525  5250  5250 I medicationalar: The ClassLoaderContext is a special shared library.
+12-28 10:54:31.538  1661  1661 I Zygote  : Process 5173 exited due to signal 9 (Killed)
+12-28 10:54:31.578  1900  1930 I libprocessgroup: Successfully killed process cgroup uid 10150 pid 5173 in 80ms
+12-28 10:54:31.872  5250  5250 I medicationalar: The ClassLoaderContext is a special shared library.
+12-28 10:54:31.873  5250  5250 I medicationalar: The ClassLoaderContext is a special shared library.
+12-28 10:54:31.939  2554  2979 I ContentMaintenance: Internal cache bytes used: 0; limit: 100000000; download size: 0
+12-28 10:54:31.941  2554  2979 I RealtimeCacheCleanup: Beginning Realtime garbage collection.
+12-28 10:54:31.941  2554  2979 I RealtimeCacheCleanup: Finished Realtime garbage collection.
+12-28 10:54:32.148  1900  2530 D WificondControl: Scan result ready event
+12-28 10:54:32.218  5250  5250 W medicationalar: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Landroid/app/Activity;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (greylist, linking, allowed)
+12-28 10:54:32.218  5250  5250 W medicationalar: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Ljava/lang/String;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (greylist, linking, allowed)
+12-28 10:54:32.221  5250  5250 I AndroidJUnitRunner: newApplication com.krys006.medicationalarm.App
+12-28 10:54:32.223  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:32.223  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:32.225  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:32.225  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:32.227  1900  1927 E memtrack: Couldn't load memtrack module
+12-28 10:54:32.227  1900  1927 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:54:32.231  5250  5250 I AndroidJUnitRunner: onCreate Bundle[mParcelledData.dataSize=148]
+12-28 10:54:32.231  5250  5250 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+12-28 10:54:32.235  5250  5250 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+12-28 10:54:32.235  5250  5269 D AndroidJUnitRunner: onStart is called.
+12-28 10:54:32.273  5250  5269 I TestRunner: run started: 2 tests
+12-28 10:54:32.274  5250  5269 I TestRunner: started: before(com.krys006.medicationalarm.RestartSteps)
+12-28 10:54:32.276  5250  5269 E TestRunner: assumption failed: before(com.krys006.medicationalarm.RestartSteps)
+12-28 10:54:32.277  5250  5269 E TestRunner: ----- begin exception -----
+12-28 10:54:32.277  5250  5269 E TestRunner: org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.Assume.assumeThat(Assume.java:106)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.Assume.assumeTrue(Assume.java:50)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at com.krys006.medicationalarm.RestartSteps.before(RestartSteps.kt:21)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:467)
+12-28 10:54:32.277  5250  5269 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
+12-28 10:54:32.277  5250  5269 E TestRunner: ----- end exception -----
+12-28 10:54:32.278  5250  5269 I TestRunner: finished: before(com.krys006.medicationalarm.RestartSteps)
+12-28 10:54:32.279  5250  5269 I TestRunner: started: after(com.krys006.medicationalarm.RestartSteps)
+12-28 10:54:32.279  5250  5269 I TestRunner: finished: after(com.krys006.medicationalarm.RestartSteps)
+12-28 10:54:32.280  5250  5269 I TestRunner: run finished: 2 tests, 0 failed, 0 ignored
+12-28 10:54:32.282  1900  1918 I ActivityManager: Force stopping com.krys006.medicationalarm appid=10150 user=0: finished inst
+12-28 10:54:32.282  1900  1918 I ActivityManager: Killing 5250:com.krys006.medicationalarm/u0a150 (adj 0): stop com.krys006.medicationalarm
+12-28 10:54:32.283  1900  5271 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-28 10:54:32.283  1900  5271 W Binder  : java.lang.Throwable
+12-28 10:54:32.283  1900  5271 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
+12-28 10:54:32.283  1900  5271 W Binder  : 	at android.app.IInstrumentationWatcher$Stub$Proxy.instrumentationFinished(IInstrumentationWatcher.java:205)
+12-28 10:54:32.283  1900  5271 W Binder  : 	at com.android.server.am.InstrumentationReporter$MyThread.run(InstrumentationReporter.java:86)
+12-28 10:54:32.283  5238  5238 D AndroidRuntime: Shutting down VM

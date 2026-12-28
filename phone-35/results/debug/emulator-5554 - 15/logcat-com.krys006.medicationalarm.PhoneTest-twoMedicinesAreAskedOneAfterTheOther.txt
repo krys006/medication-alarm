@@ -1,0 +1,579 @@
+12-28 10:51:56.911  4244  4258 I TestRunner: started: twoMedicinesAreAskedOneAfterTheOther(com.krys006.medicationalarm.PhoneTest)
+12-28 10:51:56.912  4244  4258 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:51:56.938  4244  4258 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:51:56.938  4244  4258 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:51:56.958   564  2494 W InputManager-JNI: Input channel object '90230ca com.krys006.medicationalarm/com.krys006.medicationalarm.alarm.AlarmActivity (client)' was disposed without first being removed with the input manager!
+12-28 10:51:56.976  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=15
+12-28 10:51:56.976  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=15
+12-28 10:51:57.002  4244  4258 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:51:57.017  4244  4258 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:51:57.026  4244  4258 D UiDevice: Turning on screen.
+12-28 10:51:57.026  4244  4258 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:51:57.110  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:57.110  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:57.110  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:57.110  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:57.110  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:57.111  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:57.111  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:57.111  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:57.111  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:57.111  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:57.111  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:57.111  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:57.111  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:57.111  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:57.112  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:57.112  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:57.112  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:57.112  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:57.112  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:57.130   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:57.430  1168  1618 D EGL_emulation: app_time_stats: avg=76.32ms min=18.32ms max=287.86ms count=14
+12-28 10:51:58.084   505   915 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-28 10:51:58.084   497  4356 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-28 10:51:58.242   375  1454 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 1833280
+12-28 10:51:59.160  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:59.160  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:59.161  1268  2813 I NearbyDiscovery: FastPairScanner: eventType=INTERNAL_DOWNGRADE_SCAN, intReq=true, scanning=true, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-28 10:51:59.161  1268  2813 I NearbyDiscovery: FastPairScanner: Stopping scan, scan-mode=low-latency [CONTEXT service_id=265 ]
+12-28 10:51:59.161  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:59.162  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+12-28 10:51:59.162  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+12-28 10:51:59.162  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+12-28 10:51:59.163  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:59.163  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:59.164  1060  1151 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:173 Unregister: in shim layer, scanner_id:1
+12-28 10:51:59.165  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:59.165  1268  2813 I NearbyDiscovery: FastPairScanner: Start scanning internally, scan-mode=balanced [CONTEXT service_id=265 ]
+12-28 10:51:59.165  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:59.166  1060  1151 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:166 RegisterScanner: in shim layer
+12-28 10:51:59.166  1268  1279 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+12-28 10:51:59.168  1268  2813 I NearbyDiscovery: FastPairScanner: Starting LOW_POWER_SCANNING scanning [CONTEXT service_id=265 ]
+12-28 10:51:59.168  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:279 ScanFilterEnable: in shim layer
+12-28 10:51:59.169  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+12-28 10:51:59.169  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:59.170  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+12-28 10:51:59.170  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:59.171  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+12-28 10:51:59.171  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+12-28 10:51:59.171  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:361 SetScanParameters: in shim layer
+12-28 10:51:59.171  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+12-28 10:51:59.171  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+12-28 10:51:59.173  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+12-28 10:51:59.599  1168  1618 D EGL_emulation: app_time_stats: avg=124.96ms min=31.01ms max=1293.90ms count=17
+12-28 10:52:00.044  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:00.045  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:00.045  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:00.045  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:00.045  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:00.045  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:00.045  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:00.045  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:00.045  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:00.123  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:00.124   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:00.146  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:00.146  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:00.146  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:00.146  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:00.241   919  1050 D EGL_emulation: app_time_stats: avg=1617.69ms min=85.44ms max=4548.42ms count=3
+12-28 10:52:00.333  1268  4665 W ctxmgr  : [PendingIntentCompat] Timed out delivering to pendingIntent=PendingIntent{d747913: android.os.BinderProxy@b608f}, package=com.google.android.apps.wellbeing, permission=null [CONTEXT service_id=47 ]
+12-28 10:52:00.337  1268  4665 W ctxmgr  : [WorkManager] Long workInfo: pkg=com.google.android.gms, lbl=DispatcherDeliver, start=2026-12-28 10:51:55.330+0000, stop=2026-12-28 10:52:00.336+0000, durtn=5006ms [CONTEXT service_id=47 ]
+12-28 10:52:00.347   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:00.521   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:00.551   366   366 I netd    : tetherGetStats() -> {[]} <2.61ms>
+12-28 10:52:01.086   505   915 D BufferPoolAccessor2.0: bufferpool2 0x7abbfca62a68 : 0(0 size) total buffers - 0(0 size) used buffers - 106/110 (recycle/alloc) - 4/109 (fetch/transfer)
+12-28 10:52:01.086   505   915 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 1
+12-28 10:52:01.090   497  4356 D BufferPoolAccessor2.0: bufferpool2 0x732d54158968 : 0(0 size) total buffers - 0(0 size) used buffers - 108/116 (recycle/alloc) - 8/224 (fetch/transfer)
+12-28 10:52:01.090   497  4356 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-28 10:52:01.763  1168  1618 D EGL_emulation: app_time_stats: avg=122.90ms min=22.25ms max=1308.31ms count=17
+12-28 10:52:03.107   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:03.108   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:03.108   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={10095} in 1ms
+12-28 10:52:03.933  1168  1618 D EGL_emulation: app_time_stats: avg=125.34ms min=29.11ms max=1313.65ms count=17
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:05.016  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:05.016  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.016  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:05.016  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:05.016  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.016  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:05.018  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:05.018  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:05.018  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:05.018  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:05.019   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:05.020  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:05.020  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:05.020  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:05.020  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.021  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.021  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.021  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:05.022   366   366 I netd    : tetherGetStats() -> {[]} <0.73ms>
+12-28 10:52:05.022  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:05.024   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:05.024  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:05.024  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.024  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.024  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:05.024  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:05.033  4244  4258 D UiDevice: Waiting 4000ms for SearchCondition[hasObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E']].
+12-28 10:52:05.034  4244  4258 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:05.034  1168  1618 D EGL_emulation: app_time_stats: avg=61.56ms min=25.77ms max=252.49ms count=17
+12-28 10:52:05.034   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:05.038  1475  2914 I MediaProvider: Filtering owner package name for com.krys006.medicationalarm, projection: null
+12-28 10:52:05.041  1475  2914 D MediaProvider: Constructed owner_package_name substitution: CASE WHEN owner_package_name IN () THEN owner_package_name ELSE NULL END AS owner_package_name
+12-28 10:52:05.041  1475  2914 W SQLiteQueryBuilder: Allowing abusive custom column: CASE WHEN owner_package_name IN () THEN owner_package_name ELSE NULL END AS owner_package_name
+12-28 10:52:05.042  1475  2914 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-28 10:52:05.043  1475  2914 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10209
+12-28 10:52:05.049   497  2429 D NuPlayerDriver: NuPlayerDriver(0x732d04156190) created, clientPid(4244)
+12-28 10:52:05.098   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-28 10:52:05.098   497  2429 D MediaPlayerService: OMX service is not available
+12-28 10:52:05.108   497  4991 D GenericSource: FileSource remote
+12-28 10:52:05.109   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:05.115   564   695 D FlashNotifController: alarm state changed: true
+12-28 10:52:05.115   564   695 D FlashNotifController: requestStartFlashNotification
+12-28 10:52:05.115   564   695 I FlashNotifController: startFlashNotification: type=2, tag=alarm
+12-28 10:52:05.115   564   695 D FlashNotifController: Flash notification is disabled
+12-28 10:52:05.115   497  4990 I GenericSource: start
+12-28 10:52:05.118   564  2493 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:52:05.120   497  4995 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-28 10:52:05.124   497  4995 I CCodec  : setting up 'default' as default (vendor) store
+12-28 10:52:05.129   497  4366 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x732d54158968 cached: 0/0M, 0/0% in use; allocs: 116, 93% recycled; transfers: 224, 96% unfetched
+12-28 10:52:05.129   497  4995 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-28 10:52:05.129   497  4995 D CCodecConfig: read media type: audio/vorbis
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-28 10:52:05.130   497  4995 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-28 10:52:05.131   497  4995 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-28 10:52:05.131   497  4995 D CCodecConfig: c2 config diff is Dict {
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-28 10:52:05.131   497  4995 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+12-28 10:52:05.131   497  4995 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-28 10:52:05.131   497  4995 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-28 10:52:05.131   497  4995 D CCodecConfig: }
+12-28 10:52:05.135   497  4995 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-28 10:52:05.135   497  4995 D CCodecConfig: no c2 equivalents for durationUs
+12-28 10:52:05.135   497  4995 D CCodecConfig: no c2 equivalents for csd-1
+12-28 10:52:05.135   497  4995 D CCodecConfig: no c2 equivalents for flags
+12-28 10:52:05.135   497  4995 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 256000
+12-28 10:52:05.135   497  4995 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+12-28 10:52:05.135   497  4995 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-28 10:52:05.136   497  4995 W Codec2Client: query -- param skipped: index = 1107298332.
+12-28 10:52:05.136   497  4995 D CCodec  : encoding statistics level = 0
+12-28 10:52:05.136   497  4995 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t bitrate = 256000
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t channel-count = 2
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t max-input-size = 32768
+12-28 10:52:05.136   497  4995 D CCodec  :   string mime = "audio/vorbis"
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t sample-rate = 44100
+12-28 10:52:05.136   497  4995 D CCodec  : }
+12-28 10:52:05.136   497  4995 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t channel-count = 2
+12-28 10:52:05.136   497  4995 D CCodec  :   string mime = "audio/raw"
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t sample-rate = 44100
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t channel-mask = 3
+12-28 10:52:05.136   497  4995 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-28 10:52:05.136   497  4995 D CCodec  : }
+12-28 10:52:05.136   919  1012 D SplashScreenView: Build android.window.SplashScreenView{c3a1b99 V.E...... ......ID 0,0-0,0}
+12-28 10:52:05.136   919  1012 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-28 10:52:05.136   919  1012 D SplashScreenView: Branding: view: android.view.View{a7c8e5e G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-28 10:52:05.136   497  4995 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-28 10:52:05.136   497  4995 I MediaCodec: MediaCodec will operate in async mode
+12-28 10:52:05.136   497  4994 D MediaCodec: keep callback message for reclaim
+12-28 10:52:05.139   497  4995 W Codec2Client: query -- param skipped: index = 1342179345.
+12-28 10:52:05.139   497  4995 W Codec2Client: query -- param skipped: index = 2415921170.
+12-28 10:52:05.140   497  4995 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] Created input block pool with allocatorID 16 => poolID 22 - OK (0)
+12-28 10:52:05.140   505   994 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7abbfca62a68 cached: 0/0M, 0/0% in use; allocs: 110, 96% recycled; transfers: 109, 96% unfetched
+12-28 10:52:05.140   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:52:05.145   497  4995 I CCodecBufferChannel: [c2.android.vorbis.decoder#756] Created output block pool with allocatorID 16 => poolID 46 - OK
+12-28 10:52:05.145   497  4995 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] Configured output block pool ids 46 => OK
+12-28 10:52:05.145   505   992 E Codec2-ComponentInterface: We have a failed config
+12-28 10:52:05.146  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:52:05.146  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:52:05.146   505  4996 D SimpleC2Component: Using output block pool with poolID 46 => got 46 - 0
+12-28 10:52:05.155  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=16, baseIntent=Intent { flg=0x10800000 cmp=com.krys006.medicationalarm/.alarm.AlarmActivity }
+12-28 10:52:05.165   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:05.203   919  2511 D KeyguardService: setOccluded(true)
+12-28 10:52:05.203   919  2511 D KeyguardViewMediator: setOccluded(true)
+12-28 10:52:05.203  1168  1168 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 10:52:05.208  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-28 10:52:05.217  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@e8b23d1 in: PRE_ON_CREATE
+12-28 10:52:05.219  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@e8b23d1 in: CREATED
+12-28 10:52:05.220  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@e8b23d1 in: STARTED
+12-28 10:52:05.235   919   919 D KeyguardViewMediator: handleSetOccluded(true)
+12-28 10:52:05.239   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:52:05.244   431   453 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+12-28 10:52:05.245  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@e8b23d1 in: RESUMED
+12-28 10:52:05.260  4244  4244 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-28 10:52:05.325  1511  1809 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-28 10:52:05.325  1511  1809 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-28 10:52:05.327   431   453 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-28 10:52:05.378   497  4993 D AudioTrack: getTimestamp_l(21): device stall time corrected using current time 230042162113
+12-28 10:52:05.383   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:05.392   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:05.400   919  1050 D EGL_emulation: app_time_stats: avg=5159.19ms min=5159.19ms max=5159.19ms count=1
+12-28 10:52:05.409   919   919 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-28 10:52:05.417  4244  4258 W UiDevice: Active window root not found.
+12-28 10:52:05.465  1168  1618 D EGL_emulation: app_time_stats: avg=1523.14ms min=21.22ms max=11538.17ms count=8
+12-28 10:52:05.683   564   586 W ziparchive: Unable to open '/data/app/~~YhRS30YUXzRVK8L-oT5SRg==/com.krys006.medicationalarm-oTnXajqPyfUoowYa3P0g4g==/base.dm': No such file or directory
+12-28 10:52:05.685   564   586 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.alarm.AlarmActivity for user 0: +561ms
+12-28 10:52:05.693   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(22)
+12-28 10:52:05.722   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(7)
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@99682cc
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@6b80915
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a5e742a
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@418721b
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d0effb8
+12-28 10:52:05.899   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@19d2191
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.899   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:52:05.899   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:52:05.929   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:52:05.973   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(8)
+12-28 10:52:05.976   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:52:05.988   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:52:06.019   564   692 I ImeTracker: com.krys006.medicationalarm:998cd72d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 10:52:06.029   919  1009 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d87d855
+12-28 10:52:06.030   564  1059 W InputManager-JNI: Input channel object '309586d Splash Screen com.krys006.medicationalarm (client)' was disposed without first being removed with the input manager!
+12-28 10:52:06.073   564   692 I ImeTracker: com.krys006.medicationalarm:998cd72d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 10:52:06.081  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-28 10:52:06.083  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:52:06.083  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.krys006.medicationalarm, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 10:52:06.087  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-28 10:52:06.087  1363  1363 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 10:52:06.091   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:52:06.091   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:52:06.107   366   366 I netd    : tetherGetStats() -> {[]} <0.39ms>
+12-28 10:52:06.116   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(29)
+12-28 10:52:06.131   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:52:06.144  1168  1168 D BaseDepthController: setSurface:
+12-28 10:52:06.144  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:52:06.144  1168  1168 D BaseDepthController: 	mSurface: null
+12-28 10:52:06.144  1168  1168 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-28 10:52:06.153  1168  1168 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-28 10:52:06.153  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-28 10:52:06.153  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-28 10:52:06.153  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-28 10:52:06.153  1168  1168 D StatsLog: LAUNCHER_ONSTOP
+12-28 10:52:06.154  1168  1168 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-28 10:52:06.154  1168  2097 D OneSearchSuggestProvider: Shut down the binder channel
+12-28 10:52:06.155  1168  4371 I IPCThreadState: oneway function results for code 2 on binder at 0x7a5f88a6cc40 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-28 10:52:06.156  1583  2614 I IPCThreadState: oneway function results for code 2 on binder at 0x7a5f88a35a10 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-28 10:52:06.285  1511  1809 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-28 10:52:06.285  1511  1809 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-28 10:52:06.429   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(45)
+12-28 10:52:06.438   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:06.442   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:06.511   497  4993 D AudioTrack: getTimestamp_l(21): device stall time corrected using current time 231174642552
+12-28 10:52:06.519  1168  1618 D EGL_emulation: app_time_stats: avg=92.46ms min=14.85ms max=375.36ms count=9
+12-28 10:52:06.532   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(4)
+12-28 10:52:06.581   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(15)
+12-28 10:52:06.710   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(12)
+12-28 10:52:06.711  4244  4258 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:07.120  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTime for your medicine, 1 of 2\E']].
+12-28 10:52:07.120  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTime for your medicine, 1 of 2\E'].
+12-28 10:52:07.354   497  4995 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] buffers after EOS ignored (0 us)
+12-28 10:52:07.354   497  4995 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] buffers after EOS ignored (0 us)
+12-28 10:52:07.354   497  4995 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] buffers after EOS ignored (0 us)
+12-28 10:52:07.424   919   919 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-28 10:52:07.451   919  1050 D EGL_emulation: app_time_stats: avg=241.05ms min=53.66ms max=781.89ms count=7
+12-28 10:52:07.476   919  1050 D EGL_emulation: app_time_stats: avg=337.51ms min=30.86ms max=1147.33ms count=6
+12-28 10:52:07.508   919   919 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.back.domain.interactor.BackActionInteractor$callback$2@e217afc
+12-28 10:52:07.563   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:07.569   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:52:07.569   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@99682cc
+12-28 10:52:07.570   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@6b80915
+12-28 10:52:07.570   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:52:07.570   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a5e742a
+12-28 10:52:07.571   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@418721b
+12-28 10:52:07.571   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:52:07.572   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d0effb8
+12-28 10:52:07.572   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@19d2191
+12-28 10:52:07.573   366   366 I netd    : tetherGetStats() -> {[]} <1.08ms>
+12-28 10:52:07.593   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(18)
+12-28 10:52:07.614   497  4993 D AudioTrack: stop(21): called with 91283 frames delivered
+12-28 10:52:08.004   497  4993 W AudioTrack: pauseAndWait: timeout expired state:7 still pausing:7 after 40 ms
+12-28 10:52:08.006   497  4994 D MediaCodec: keep callback message for reclaim
+12-28 10:52:08.006   497  4995 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-28 10:52:08.007   497  4995 W Codec2Client: query -- param skipped: index = 1342179345.
+12-28 10:52:08.007   497  4995 W Codec2Client: query -- param skipped: index = 2415921170.
+12-28 10:52:08.008   505  4996 D C2SoftVorbisDec: vorbis_dsp_synthesis returned -135; ignored
+12-28 10:52:08.008   505  4996 D C2SoftVorbisDec: vorbis_dsp_synthesis returned -135; ignored
+12-28 10:52:08.114  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it\E']].
+12-28 10:52:08.114  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it\E'].
+12-28 10:52:08.117  4244  4258 D UiObject2: Clicking on (540, 1794).
+12-28 10:52:08.117  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1b657; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(423, 1758 - 657, 1831); boundsInWindow: Rect(423, 1758 - 657, 1831); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: I took it; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:08.148  4244  4304 D EGL_emulation: app_time_stats: avg=1256.42ms min=1096.30ms max=1416.53ms count=2
+12-28 10:52:08.175  4244  4258 W GestureController: Gestures took longer than expected (57ms >> 16ms), device might be in a busy state.
+12-28 10:52:08.176  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNext medicine\E']].
+12-28 10:52:08.176  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNext medicine\E'].
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:08.185  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:08.185  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:08.185  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:08.187  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:08.187  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:08.187   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:08.189  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:08.190  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:08.190  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:08.190  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:08.190  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:08.201   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:08.264  1665  1665 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-28 10:52:08.273  1665  1665 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 10:52:08.402  1511  1809 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-28 10:52:08.403  1511  1809 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-28 10:52:08.423   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:08.424   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:52:08.910  4244  4258 D UiObject2: Clicking on (540, 2022).
+12-28 10:52:08.910  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1b866; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(370, 1992 - 710, 2052); boundsInWindow: Rect(370, 1992 - 710, 2052); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Next medicine; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:08.975  4244  4258 W GestureController: Gestures took longer than expected (65ms >> 16ms), device might be in a busy state.
+12-28 10:52:08.975  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E']].
+12-28 10:52:08.975  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E'].
+12-28 10:52:08.995  4244  4258 D UiObject2: Clicking on (787, 2195).
+12-28 10:52:08.995  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1bb8c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(639, 2169 - 935, 2222); boundsInWindow: Rect(639, 2169 - 935, 2222); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Skip this dose; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:09.061   366   366 I netd    : tetherGetStats() -> {[]} <0.31ms>
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:09.068  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:09.068  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.068  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:09.068  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:09.068  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:09.069   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:09.071  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:09.071  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.071  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.071  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.071  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:09.071  4244  4244 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-28 10:52:09.071  4244  4244 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-28 10:52:09.071   497  2519 D NuPlayerDriver: reset(0x732d04156190) at state 5
+12-28 10:52:09.075   564   695 D FlashNotifController: alarm state changed: false
+12-28 10:52:09.075   564   695 I FlashNotifController: stopFlashNotification: tag=alarm
+12-28 10:52:09.079  4244  4258 W GestureController: Gestures took longer than expected (83ms >> 16ms), device might be in a busy state.
+12-28 10:52:09.082   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:09.089   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(4)
+12-28 10:52:09.097   564  1059 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 21
+12-28 10:52:09.101   497  4995 D CCodecBuffers: [c2.android.vorbis.decoder#756:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-28 10:52:09.101   497  4995 D CCodecBuffers: [c2.android.vorbis.decoder#756:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+12-28 10:52:09.101   497  4995 D CCodecBuffers: [c2.android.vorbis.decoder#756:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+12-28 10:52:09.103   497  4995 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:52:09.103   505   998 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:52:09.103   505   998 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:52:09.103   505   998 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7abbfca62f08 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-28 10:52:09.109   497  4990 D NuPlayerDriver: notifyResetComplete(0x732d04156190)
+12-28 10:52:09.110   497   497 D AudioTrack: stop(21): called with 0 frames delivered
+12-28 10:52:09.112   431   542 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-28 10:52:09.121  4244  4258 D UiDevice: Pressing home button.
+12-28 10:52:09.125   431   542 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:09.150  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:09.150  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.150  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:09.151  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:09.151  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:09.163   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:09.157  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:09.165  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.166  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.166  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.166  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:09.166   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:09.168   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:52:09.174   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:52:09.179  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@e8b23d1 in: PAUSED
+12-28 10:52:09.180   919  1050 D EGL_emulation: app_time_stats: avg=1704.27ms min=1704.27ms max=1704.27ms count=1
+12-28 10:52:09.187  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:52:09.188  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:52:09.190   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:52:09.193  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-28 10:52:09.199  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:52:09.201   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:52:09.203  1168  1168 D BaseDepthController: setSurface:
+12-28 10:52:09.203  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:52:09.203  1168  1168 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xb32dc73
+12-28 10:52:09.204  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-28 10:52:09.204  1168  2097 D OneSearchSuggestProvider: 	... 8 more
+12-28 10:52:09.216  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:09.216  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:09.216  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.216  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:09.217  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:09.217  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:09.217  1168  2097 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=29, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@b41c14e
+12-28 10:52:09.220  1583  1583 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-28 10:52:09.244  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-28 10:52:09.247  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:09.247  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.248  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.248  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:09.249  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:09.314  1168  1168 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-28 10:52:09.314  1168  1168 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-28 10:52:09.314  1168  1168 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-28 10:52:09.314  1168  1168 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-28 10:52:09.354  1168  1192 I s.nexuslauncher: Waiting for a blocking GC ProfileSaver
+12-28 10:52:09.361  1583  1902 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-28 10:52:09.361  1583  1902 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:52:09.361  1583  1902 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:52:09.361  1583  1902 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:52:09.361  1583  1902 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:52:09.361  1583  1902 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:52:09.361  1583  1902 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:52:09.361  1583  1902 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:52:09.361  1583  1902 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:52:09.361  1583  1902 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:52:09.361  1583  1902 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:52:09.373  1583  1797 W A       : #getSuggestions failed
+12-28 10:52:09.373  1583  1797 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:52:09.373  1583  1797 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:52:09.373  1583  1797 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:52:09.373  1583  1797 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:52:09.373  1583  1797 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:52:09.373  1583  1797 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:52:09.373  1583  1797 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:52:09.373  1583  1797 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:52:09.373  1583  1797 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:52:09.373  1583  1797 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 10:52:09.421  1168  5010 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:52:09.427   395   395 I RanchuHwc: logCompositionFallbackIfChanged: layer 66 CompositionType fallback from 2 to 1
+12-28 10:52:09.428   395   395 I RanchuHwc: logCompositionFallbackIfChanged: layer 67 CompositionType fallback from 2 to 1
+12-28 10:52:09.526  1168  1618 D EGL_emulation: app_time_stats: avg=1000.36ms min=58.84ms max=2860.93ms count=3
+12-28 10:52:09.551  1168  1172 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 3227KB AllocSpace bytes, 8(352KB) LOS objects, 49% free, 6207KB/12MB, paused 215us,1.044ms total 236.314ms
+12-28 10:52:09.551  1168  1192 I s.nexuslauncher: WaitForGcToComplete blocked ProfileSaver on NativeAlloc for 197.058ms
+12-28 10:52:09.559  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.560  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.560  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.560  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.560  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.560  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.573  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.573  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.573  1168  1174 W System  : A resource failed to call release.
+12-28 10:52:09.588  1168  1168 D SearchTargetUtil: query= size=0
+12-28 10:52:09.593   564   692 I ImeTracker: com.google.android.apps.nexuslauncher:48877b97: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 10:52:09.593   564   692 I ImeTracker: com.google.android.apps.nexuslauncher:48877b97: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 10:52:09.599  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-28 10:52:09.603  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:52:09.604  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 10:52:09.605  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-28 10:52:09.605  1363  1363 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 10:52:09.770  4244  4244 D VRI[AlarmActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 10:52:09.772   919   936 D KeyguardService: setOccluded(false)
+12-28 10:52:09.772   919   936 D KeyguardViewMediator: setOccluded(false)
+12-28 10:52:09.772   919   919 D KeyguardViewMediator: handleSetOccluded(false)
+12-28 10:52:09.791   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:52:09.886  4244  4258 I TestRunner: finished: twoMedicinesAreAskedOneAfterTheOther(com.krys006.medicationalarm.PhoneTest)

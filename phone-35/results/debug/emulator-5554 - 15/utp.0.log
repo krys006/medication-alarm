@@ -1,0 +1,74 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.krys006.medicationalarm"
+    test_package: "com.krys006.medicationalarm.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/com.krys006.medicationalarm/additional_test_output"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+instrumentation_target_package_id: "com.krys006.medicationalarm"
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/com.krys006.medicationalarm/additional_test_output to /home/runner/work/medication-alarm/medication-alarm/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 15
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.krys006.medicationalarm for device emulator-5554.
+INFO: Uninstalling com.krys006.medicationalarm.test for device emulator-5554.
+INFO: Execute com.krys006.medicationalarm.PhoneTest.testAlarmRings: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.snoozeAndTookItEarlier: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.opensFullScreenByItselfWhileAnotherAppIsInUse: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.backupFileCanBeSavedAndRestored: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.alarmRingsOverTheLockScreenAndTakenStopsIt: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.savedDataSurvivesClosingTheApp: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.ringsAgainForANewNotificationWhenUnanswered: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.twoMedicinesAreAskedOneAfterTheOther: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.firstRunThenAddingAMedicineSetsARealAlarm: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.aLateDoseMovesTheRealAlarmAndShowsInHistory: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.everyPageWorksInBothThemes: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.restartAndUpdateSetTheAlarmAgain: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.withoutThatPermissionItStillRingsAsAPopUp: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.remindsBeforeTheAlarmAndCanBeAnsweredThere: PASSED
+INFO: Execute com.krys006.medicationalarm.PhoneTest.skippingKeepsTheTimesAndRemembersWhy: PASSED
+INFO: Execute com.krys006.medicationalarm.RestartSteps.before: IGNORED
+org.junit.AssumptionViolatedException: org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+at org.junit.Assume.assumeThat(Assume.java:106)
+at org.junit.Assume.assumeTrue(Assume.java:50)
+at com.krys006.medicationalarm.RestartSteps.before(RestartSteps.kt:21)
+
+org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+at org.junit.Assume.assumeThat(Assume.java:106)
+at org.junit.Assume.assumeTrue(Assume.java:50)
+at com.krys006.medicationalarm.RestartSteps.before(RestartSteps.kt:21)
+INFO: Execute com.krys006.medicationalarm.RestartSteps.after: IGNORED
+org.junit.AssumptionViolatedException: org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+at org.junit.Assume.assumeThat(Assume.java:106)
+at org.junit.Assume.assumeTrue(Assume.java:50)
+at com.krys006.medicationalarm.RestartSteps.after(RestartSteps.kt:31)
+
+org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+at org.junit.Assume.assumeThat(Assume.java:106)
+at org.junit.Assume.assumeTrue(Assume.java:50)
+at com.krys006.medicationalarm.RestartSteps.after(RestartSteps.kt:31)

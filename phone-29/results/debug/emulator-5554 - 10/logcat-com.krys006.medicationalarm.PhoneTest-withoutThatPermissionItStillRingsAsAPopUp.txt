@@ -1,0 +1,797 @@
+12-28 10:52:14.350  6348  6367 I TestRunner: started: withoutThatPermissionItStillRingsAsAPopUp(com.krys006.medicationalarm.PhoneTest)
+12-28 10:52:14.351  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:52:14.364  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:52:14.364  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:52:14.400  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:52:14.409  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:52:14.413  6348  6367 D UiDevice: Turning on screen.
+12-28 10:52:14.413  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:52:14.421  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW deny
+12-28 10:52:14.430  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[hasObject=BySelector [PKG='\Qcom.android.settings\E']].
+12-28 10:52:14.430  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:15.057  6348  6367 I chatty  : uid=10146(com.krys006.medicationalarm) roidJUnitRunner identical 1 line
+12-28 10:52:15.164  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:16.354  2470  6289 I CastDatabase: Saving the database
+12-28 10:52:16.355  2470  6289 I SQLiteCastStore: [CastNetworkInfo] saved: 0, skipped: 0, [CastDeviceInfo]: saved 0, skipped 0, [Paired Guest Mode DeviceInfo] saved: 0, skipped: 0. [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 0, skipped: 0, [Network-Device pairs]: saved: 0
+12-28 10:52:16.503  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:18.769  6348  6367 I chatty  : uid=10146(com.krys006.medicationalarm) roidJUnitRunner identical 10 lines
+12-28 10:52:18.872  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:18.896  1897  1922 E system_server: Invalid ID 0x00000000.
+12-28 10:52:18.901  1897  5947 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:18.901  1897  5947 I chatty  : uid=1000(system) Binder:1897_1F identical 38 lines
+12-28 10:52:18.901  1897  5947 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:18.903  6626  6626 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@13a465
+12-28 10:52:18.907  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:18.944  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.TopLevelNetworkEntryPreferenceController
+12-28 10:52:18.952  6626  6626 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.TopLevelBatteryPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.TopLevelDisplayPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.TopLevelStoragePreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.TopLevelLocationPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.TopLevelSecurityEntryPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accounts.TopLevelAccountEntryPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TopLevelAccessibilityPreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.aboutphone.TopLevelAboutDevicePreferenceController
+12-28 10:52:18.958  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.support.SupportPreferenceController
+12-28 10:52:18.959  6626  6626 W InstrumentedPrefFrag: Screen title missing for fragment com.android.settings.homepage.TopLevelSettings
+12-28 10:52:18.966  6626  6626 D AdaptiveHomepageIcon: Setting background color -15043608
+12-28 10:52:18.966  6626  6626 D TopLevelSettings: All preferences added, reporting fully drawn
+12-28 10:52:18.966  1897  1926 I ActivityTaskManager: Fully drawn com.android.settings/.homepage.SettingsHomepageActivity: +75ms
+12-28 10:52:18.971  6626  6626 D ConditionManager: Already listening to condition state changes, skipping monitor setup
+12-28 10:52:18.976  6626  6666 D ContextualCardLoader: Skipping - in legacy suggestion mode
+12-28 10:52:18.976  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:18.977  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:18.981  6626  6626 D AvatarViewMixin: Feature disabled by config. Skipping
+12-28 10:52:18.983  6626  6626 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:18.984  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:18.984  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:18.984  1897  5947 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:18.984  1897  1934 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:18.993  1897  2370 I system_server: Alloc young concurrent copying GC freed 8378(667KB) AllocSpace objects, 13(340KB) LOS objects, 29% free, 11MB/16MB, paused 76us total 9.863ms
+12-28 10:52:18.994  1897  5947 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.363ms
+12-28 10:52:18.994  1897  5947 I system_server: Starting a blocking GC Alloc
+12-28 10:52:18.994  1897  1934 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.964ms
+12-28 10:52:18.994  1897  1934 I system_server: Starting a blocking GC Alloc
+12-28 10:52:18.998  6626  6626 D ContextualCardManager: Total loading time = 23
+12-28 10:52:19.026  3131  3269 I MicroDetector: Keeping mic open: false
+12-28 10:52:19.027  3131  6533 I DeviceStateChecker: DeviceStateChecker cancelled
+12-28 10:52:19.027  3131  3322 I AudioController: internalShutdown
+12-28 10:52:19.027  3131  3299 I MicroRecognitionRunner: Stopping hotword detection.
+12-28 10:52:19.034  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:19.034  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:19.034  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:19.039  3131  3322 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-28 10:52:19.039  3131  3322 E AudioSource: Stop listening is called on already closed AudioSource
+12-28 10:52:19.040  3131  3312 I MicroRecognitionRunner: Detection finished
+12-28 10:52:19.041  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:19.043  1698  1698 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-28 10:52:19.044  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:19.045  6626  6646 D EGL_emulation: eglMakeCurrent: 0x7d3df254cae0: ver 3 0 (tinfo 0x7d3ecd81e460)
+12-28 10:52:19.046  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1662976
+12-28 10:52:19.047  1897  6576 D HostConnection: HostConnection::get() New Host Connection established 0x7d3de54e48c0, tid 6576
+12-28 10:52:19.047  1897  6576 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:19.055  1664  1664 I netd    : trafficSwapActiveStatsMap() <59.68ms>
+12-28 10:52:19.055  1897  1920 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.055  1897  1920 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.056  1664  1664 I netd    : tetherGetStats() <0.43ms>
+12-28 10:52:19.067  1897  6576 D EGL_emulation: eglCreateContext: 0x7d3de54e8600: maj 3 min 0 rcv 3
+12-28 10:52:19.072  1897  1934 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.072  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.093  1897  1920 I system_server: Alloc young concurrent copying GC freed 1093(342KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 22us total 38.084ms
+12-28 10:52:19.099  1897  1934 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.717ms
+12-28 10:52:19.099  1897  1934 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.100  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.833ms
+12-28 10:52:19.100  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.100  1897  6576 D EGL_emulation: eglMakeCurrent: 0x7d3de54e8600: ver 3 0 (tinfo 0x7d3df02fd960)
+12-28 10:52:19.102  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:19.104  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:19.111  6626  6667 D BatteryTipLoader: BatteryInfoLoader post query: 1ms
+12-28 10:52:19.111  6626  6667 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:19.111  6626  6667 D BatteryTipLoader: BatteryInfoLoader.loadInBackground: 1ms
+12-28 10:52:19.128  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:52:19.131  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:52:19.137  1897  1926 I ActivityTaskManager: Displayed com.android.settings/.homepage.SettingsHomepageActivity: +241ms
+12-28 10:52:19.146  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:19.146  6626  6626 D ConditionManager: Already listening to condition state changes, skipping monitor setup
+12-28 10:52:19.167  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:19.167  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:19.167  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:19.168  1664  1664 I netd    : trafficSwapActiveStatsMap() <53.58ms>
+12-28 10:52:19.168  1664  1664 I netd    : tetherGetStats() <0.32ms>
+12-28 10:52:19.186  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.DEFERRED_SETUP
+12-28 10:52:19.187  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:19.187  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:19.187  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:19.212  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.212  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.213  1897  4755 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.213  1897  3706 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.215  1897  2296 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.215  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.215  1897  5148 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.215  1897  1897 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.233  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:19.233  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:19.233  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:19.253  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:19.253  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:19.253  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:19.261  1897  2370 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:19.273  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:19.273  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:19.273  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:19.278  1897  2135 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:19.278  1897  2135 I system_server: Alloc concurrent copying GC freed 8739(673KB) AllocSpace objects, 4(400KB) LOS objects, 29% free, 11MB/16MB, paused 12us total 65.594ms
+12-28 10:52:19.278  1897  4755 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 64.880ms
+12-28 10:52:19.278  1897  4755 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  1897  3706 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 64.956ms
+12-28 10:52:19.278  1897  3706 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  1897  2296 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.945ms
+12-28 10:52:19.278  1897  2296 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.792ms
+12-28 10:52:19.278  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  1897  5148 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.880ms
+12-28 10:52:19.278  1897  5148 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.278  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.HIGH_PRIORITY
+12-28 10:52:19.278  1897  1897 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.937ms
+12-28 10:52:19.278  1897  1897 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.278  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.278  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.FIRST_IMPRESSION
+12-28 10:52:19.285  1897  2370 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 24.712ms
+12-28 10:52:19.285  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:19.291  6626  7729 D BatteryInfo: time for getStats: 308ms
+12-28 10:52:19.297  6626  7729 D BatteryInfo: time for regular BatteryInfo: 6ms
+12-28 10:52:19.297  6626  6762 D SugstStatusProvider: Suggestion com.android.settings/com.android.settings.notification.ZenSuggestionActivity complete: true
+12-28 10:52:19.297  6626  7729 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:19.300  6668  7733 D CandidateSuggestionFilter: Suggestion state result Bundle[{candidate_is_complete=true}]
+12-28 10:52:19.300  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 19
+12-28 10:52:19.300  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.300  6668  6714 I chatty  : uid=10103(com.android.settings.intelligence) Binder:6668_4 identical 1 line
+12-28 10:52:19.327  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.327  6668  6714 D CandidateSuggestion: Metadata null or has no info about summary_uri
+12-28 10:52:19.331  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.331  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.334  6668  6714 I AccountEligibility: com.google.android.googlequicksearchbox/com.google.android.apps.gsa.speech.setupwizard.HotwordOptionalStep requires unavailable account type com.google
+12-28 10:52:19.334  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.334  6668  6714 I chatty  : uid=10103(com.android.settings.intelligence) Binder:6668_4 identical 1 line
+12-28 10:52:19.334  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:19.334  6626  6667 D LegacySuggestCardCtrl: Loaded suggests: 1
+12-28 10:52:19.338  6626  6626 D BatteryInfo: time for callback: 0ms
+12-28 10:52:19.349  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:19.349  1897  3677 D HostConnection: HostConnection::get() New Host Connection established 0x7d3dea894be0, tid 3677
+12-28 10:52:19.352  6626  6626 D ControllerRendererPool: Renderer is already there.
+12-28 10:52:19.356  1897  3677 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:19.362  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:19.414  1664  1664 I netd    : trafficSwapActiveStatsMap() <41.82ms>
+12-28 10:52:19.415  1664  1664 I netd    : tetherGetStats() <0.26ms>
+12-28 10:52:19.419  6626  6667 D BatteryTipLoader: BatteryInfoLoader post query: 0ms
+12-28 10:52:19.419  6626  6667 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:19.419  6626  6667 D BatteryTipLoader: BatteryInfoLoader.loadInBackground: 0ms
+12-28 10:52:19.430  2089  2117 I ssioncontrolle: Waiting for a blocking GC ProfileSaver
+12-28 10:52:20.013  3131  3614 I PBSessionCacheImpl: Deleted sessionId[86704028059] from persistence.
+12-28 10:52:20.028  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:52:20.209  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:20.210  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.210  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.210  1897  2799 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:20.214  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:20.214  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:20.214  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:20.217  1897  1991 I system_server: Alloc young concurrent copying GC freed 12679(694KB) AllocSpace objects, 3(228KB) LOS objects, 29% free, 11MB/16MB, paused 20us total 6.909ms
+12-28 10:52:20.217  1897  2799 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.859ms
+12-28 10:52:20.217  1897  2799 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.217  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.217  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.217  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:20.220  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:20.233  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:21.201  2470  7736 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:21.201  2470  7736 I Vision  : Exceeded maximum feature download tries for ocr
+12-28 10:52:21.201  2470  7736 W Vision  : Request of optional module download of ocr failed.
+12-28 10:52:21.201  2470  7736 I Vision  : Checking for download completion for 257777 -- ocr
+12-28 10:52:21.844  1860  1860 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-28 10:52:21.844  1846  1846 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-28 10:52:25.089  2044  7737 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:25.089  2044  7737 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:25.090  2044  7662 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:25.090  2044  7666 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:25.095  2044  7737 I .gms.persisten: Alloc young concurrent copying GC freed 26891(1597KB) AllocSpace objects, 2(104KB) LOS objects, 37% free, 9285KB/14MB, paused 166us total 6.447ms
+12-28 10:52:25.097  2044  7662 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 6.944ms
+12-28 10:52:25.097  2044  7662 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:25.097  2044  7666 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 7.206ms
+12-28 10:52:25.097  2044  7666 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:25.101  2044  7662 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:25.102  2044  7673 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:25.105  2044  7663 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-28 10:52:25.105  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:25.107  2044  2044 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-28 10:52:25.109  2044  7663 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:52:25.109  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:25.110  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.110  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.114  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:25.114  1897  5148 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:25.114  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:25.114  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:25.116  1897  2370 I system_server: Alloc young concurrent copying GC freed 6223(550KB) AllocSpace objects, 7(332KB) LOS objects, 29% free, 11MB/16MB, paused 16us total 6.376ms
+12-28 10:52:25.116  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.116  1897  5148 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.116  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.117  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:25.125  2044  7662 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:25.125  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:25.139  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:28.002  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:28.009  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:28.012  1897  2135 E VibratorService: vibratorOff command failed (1).
+12-28 10:52:28.013  1897  7739 E VibratorService: vibratorOn command failed (1).
+12-28 10:52:28.016  1897  2009 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.016  1897  2009 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.017  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.026  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:28.028  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:28.029  1897  2009 I system_server: Alloc young concurrent copying GC freed 6038(473KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 16us total 12.280ms
+12-28 10:52:28.029  1897  2135 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.699ms
+12-28 10:52:28.029  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.032  3261  3440 W ExifInterface: Invalid image: ExifInterface got an unsupported image format file(ExifInterface supports JPEG and some RAW image formats only) or a corrupted JPEG file to ExifInterface.
+12-28 10:52:28.032  3261  3440 W ExifInterface: java.io.IOException: Invalid byte order: 4f67
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.media.ExifInterface.readByteOrder(ExifInterface.java:3121)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.media.ExifInterface.isOrfFormat(ExifInterface.java:2437)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.media.ExifInterface.getMimeType(ExifInterface.java:2315)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.media.ExifInterface.loadAttributes(ExifInterface.java:1753)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.media.ExifInterface.<init>(ExifInterface.java:1419)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at com.android.providers.media.MediaProvider.getRedactionRanges(MediaProvider.java:5526)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at com.android.providers.media.MediaProvider.openFileAndEnforcePathPermissionsHelper(MediaProvider.java:5369)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at com.android.providers.media.MediaProvider.openFileCommon(MediaProvider.java:5167)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at com.android.providers.media.MediaProvider.openTypedAssetFileCommon(MediaProvider.java:5199)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at com.android.providers.media.MediaProvider.openTypedAssetFile(MediaProvider.java:5179)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.content.ContentProvider$Transport.openTypedAssetFile(ContentProvider.java:511)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+12-28 10:52:28.032  3261  3440 W ExifInterface: 	at android.os.Binder.execTransact(Binder.java:994)
+12-28 10:52:28.038  1791  3541 D NuPlayerDriver: NuPlayerDriver(0xf5822c80) created, clientPid(6348)
+12-28 10:52:28.046  1791  3541 I Codec2Client: Creating a Codec2 client to service "software"
+12-28 10:52:28.058  1791  3541 I Codec2Client: Client to Codec2 service "software" created
+12-28 10:52:28.063  6348  6367 D UiDevice: Waiting 4000ms for SearchCondition[hasObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E']].
+12-28 10:52:28.063  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:28.086  1791  7743 D GenericSource: FileSource remote
+12-28 10:52:28.096  1897  3677 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.097  1897  3677 I chatty  : uid=1000(system) Binder:1897_15 identical 48 lines
+12-28 10:52:28.097  1897  3677 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.139  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:28.140  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.147  1791  7742 I GenericSource: start
+12-28 10:52:28.147  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:28.148  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@b99b85f
+12-28 10:52:28.149  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: PRE_ON_CREATE
+12-28 10:52:28.156  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: CREATED
+12-28 10:52:28.160  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.160  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.164  1897  1897 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.164  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.164  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.164  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.165  1897  1926 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.170  1897  1991 I system_server: Alloc young concurrent copying GC freed 1999(336KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 23us total 10.637ms
+12-28 10:52:28.170  1897  1897 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.606ms
+12-28 10:52:28.170  1897  1897 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.171  1897  2135 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.102ms
+12-28 10:52:28.171  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.171  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.912ms
+12-28 10:52:28.171  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.171  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.839ms
+12-28 10:52:28.171  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.171  1897  1926 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.212ms
+12-28 10:52:28.171  1897  1926 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.174  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:28.175  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: STARTED
+12-28 10:52:28.175  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: RESUMED
+12-28 10:52:28.179  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.179  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:28.179  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.180  1791  7749 I OMXClient: IOmx service obtained
+12-28 10:52:28.180  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.180  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:28.180  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:28.180  1799  2139 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+12-28 10:52:28.180  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:28.183  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:28.185  1799  6454 E OMXNodeInstance: setConfig(0xea48a3c0:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+12-28 10:52:28.185  1791  7749 I ACodec  : codec does not support config priority (err -2147483648)
+12-28 10:52:28.185  1799  6454 E OMXNodeInstance: getConfig(0xea48a3c0:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+12-28 10:52:28.185  1791  7749 I MediaCodec: MediaCodec will operate in async mode
+12-28 10:52:28.193  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.219  1731  2820 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+12-28 10:52:28.219  1731  2820 D AF::TrackHandle: OpPlayAudio: track:73 usage:4 not muted
+12-28 10:52:28.221  1683  6442 W audio_hw_generic: Not supplying enough data to HAL, expected position 1845561 , only wrote 1845512
+12-28 10:52:28.240  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.244  1791  7745 D AudioTrack: getTimestamp_l(48): device stall time corrected using current time 254820739357
+12-28 10:52:28.252  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@30913; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 588 - 1080, 780); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.252  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.252  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.252  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3235a; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 780 - 1080, 972); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.252  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@357e8; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1164 - 1080, 1356); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3722f; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1356 - 1080, 1548); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@38c76; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1548 - 1080, 1740); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.253  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3a6bd; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1740 - 1080, 1932); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3c104; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1932 - 1080, 2124); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3db4b; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 2124 - 1080, 2316); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.254  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce1; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.android.settings; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.254  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:52:28.255  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:52:28.255  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@30913; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 588 - 1080, 780); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.255  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.255  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.255  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3235a; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 780 - 1080, 972); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.255  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@357e8; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1164 - 1080, 1356); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3722f; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1356 - 1080, 1548); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@38c76; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1548 - 1080, 1740); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3a6bd; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1740 - 1080, 1932); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3c104; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 1932 - 1080, 2124); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@3db4b; boundsInParent: Rect(0, 0 - 1080, 192); boundsInScreen: Rect(0, 2124 - 1080, 2316); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:28.256  6348  6367 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:28.257  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce1; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.android.settings; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:28.257  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:52:28.257  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:52:28.260  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.261  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.261  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.266  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:28.281  1683  6442 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-28 10:52:28.296  1683  6442 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-28 10:52:28.313  1897  1926 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity: +276ms
+12-28 10:52:28.323  6626  6646 D EGL_emulation: eglMakeCurrent: 0x7d3df254cae0: ver 3 0 (tinfo 0x7d3ecd81e460)
+12-28 10:52:28.328  1897  6445 D HostConnection: HostConnection::get() New Host Connection established 0x7d3df015b6e0, tid 6445
+12-28 10:52:28.328  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.328  1897  6445 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:28.329  1897  6445 D EGL_emulation: eglCreateContext: 0x7d3df015d1c0: maj 3 min 0 rcv 3
+12-28 10:52:28.329  1897  6445 D EGL_emulation: eglMakeCurrent: 0x7d3df015d1c0: ver 3 0 (tinfo 0x7d3df0214760)
+12-28 10:52:28.339  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.344  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.344  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.423  1897  1933 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.424  1897  1918 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.424  1897  2006 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.425  1897  2004 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.428  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:52:28.428  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:52:28.436  6626  6626 D ConditionManager: Not listening to condition state changes, skipping
+12-28 10:52:28.440  1897  1904 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.442  2057  2057 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-28 10:52:28.446  2057  2057 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+12-28 10:52:28.498  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.502  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.521  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:28.541  1897  3856 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:28.541  1897  3856 I system_server: Alloc concurrent copying GC freed 7878(668KB) AllocSpace objects, 2(40KB) LOS objects, 29% free, 11MB/16MB, paused 23us total 196.892ms
+12-28 10:52:28.541  1897  1933 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 117.376ms
+12-28 10:52:28.541  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  1918 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 118.675ms
+12-28 10:52:28.543  1897  1918 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  2006 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 118.744ms
+12-28 10:52:28.543  1897  2006 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  2004 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 117.807ms
+12-28 10:52:28.543  1897  2004 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  1904 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 103.296ms
+12-28 10:52:28.543  1897  1904 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 45.180ms
+12-28 10:52:28.543  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.543  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 22.440ms
+12-28 10:52:28.543  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:28.590  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.591  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.592  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:28.611  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.632  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:28.743  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:29.197  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:29.226  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:29.346  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:29.413  1897  7739 E VibratorService: vibratorOn command failed (1).
+12-28 10:52:29.798  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:29.802  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:29.905  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:29.908  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.010  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.012  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.026  1791  7745 D AudioTrack: stop(48): called with 91283 frames delivered
+12-28 10:52:30.041  3131  3269 I WorkerManager: dispose()
+12-28 10:52:30.041  3131  3269 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:52:30.114  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.116  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.125  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:30.219  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.221  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.323  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.325  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.427  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.431  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.533  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.535  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.638  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.640  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.742  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.744  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.814  1897  7739 E VibratorService: vibratorOn command failed (1).
+12-28 10:52:30.846  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.848  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:30.950  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:30.952  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.054  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.056  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.158  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.160  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.201  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:31.201  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:31.207  1897  1991 I system_server: Alloc young concurrent copying GC freed 2339(410KB) AllocSpace objects, 3(124KB) LOS objects, 29% free, 11MB/16MB, paused 15us total 5.979ms
+12-28 10:52:31.211  2470  7759 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:31.215  2470  7759 I Vision  : Checking for download completion for 267790 -- ocr
+12-28 10:52:31.216  2470  7760 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-28 10:52:31.262  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.264  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.366  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.369  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.471  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.473  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.576  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.577  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.680  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.682  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.784  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.786  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.888  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.890  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:31.992  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:31.996  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:32.098  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QI took it earlier\E'].
+12-28 10:52:32.100  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:32.107  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: PAUSED
+12-28 10:52:32.107  1897  3433 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:32.108  1897  3433 I chatty  : uid=1000(system) Binder:1897_12 identical 48 lines
+12-28 10:52:32.108  1897  3433 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:32.109  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@a697b06
+12-28 10:52:32.110  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: PRE_ON_CREATE
+12-28 10:52:32.115  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: CREATED
+12-28 10:52:32.116  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E']].
+12-28 10:52:32.116  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E'].
+12-28 10:52:32.128  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: STARTED
+12-28 10:52:32.128  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: RESUMED
+12-28 10:52:32.148  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:32.197  1698  1698 I chatty  : uid=1000(system) allocator@2.0-s identical 2 lines
+12-28 10:52:32.198  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:32.205  1791  7745 D AudioTrack: stop(48): called with 91283 frames delivered
+12-28 10:52:32.214  1897  7739 E VibratorService: vibratorOn command failed (1).
+12-28 10:52:32.220  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:32.264  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:32.265  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:52:32.265  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:32.297  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:32.368  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.379  2057  2057 W View    : couldn't find view with id 2131362087
+12-28 10:52:32.395  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.417  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:32.427  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce3; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:32.427  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:32.432  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce3; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:32.432  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:32.442  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.481  2057  2057 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+12-28 10:52:32.488  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.488  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.488  1897  5148 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:32.491  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:32.513  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:32.521  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:32.523  2625  2636 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 313(53KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3250KB/6500KB, paused 10us total 174.306ms
+12-28 10:52:32.535  1897  2370 I system_server: Alloc young concurrent copying GC freed 3880(431KB) AllocSpace objects, 2(104KB) LOS objects, 29% free, 11MB/16MB, paused 35us total 47.126ms
+12-28 10:52:32.535  1897  5148 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 47.148ms
+12-28 10:52:32.535  1897  5148 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.535  1897  2135 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 44.586ms
+12-28 10:52:32.535  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.536  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 22.314ms
+12-28 10:52:32.536  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.536  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.262ms
+12-28 10:52:32.536  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:32.557  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.563  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: STOPPED
+12-28 10:52:32.606  1791  7745 D AudioTrack: getTimestamp_l(48): device stall time corrected using current time 259182675899
+12-28 10:52:32.624  2057  2057 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-28 10:52:32.667  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.673  2057  2072 I ndroid.systemu: NativeAlloc concurrent copying GC freed 23726(1021KB) AllocSpace objects, 0(0B) LOS objects, 48% free, 6499KB/12MB, paused 9us total 293.582ms
+12-28 10:52:32.673  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-28 10:52:32.692  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.699  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-28 10:52:32.700  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.722  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:32.733  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-28 10:52:32.764  1897  6445 D HostConnection: HostConnection::get() New Host Connection established 0x7d3df015b6e0, tid 6445
+12-28 10:52:32.767  1897  6445 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:32.768  1897  6445 D EGL_emulation: eglCreateContext: 0x7d3df015d1c0: maj 3 min 0 rcv 3
+12-28 10:52:32.768  1897  6445 D EGL_emulation: eglMakeCurrent: 0x7d3df015d1c0: ver 3 0 (tinfo 0x7d3df0214760)
+12-28 10:52:32.859  1897  1909 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:33.228  6348  6367 D UiObject2: Clicking on (787, 2132).
+12-28 10:52:33.228  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3e255; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(639, 2106 - 935, 2159); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Skip this dose; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:33.231  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:33.246  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:33.264  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:33.265  6348  6367 W GestureController: Gestures took longer than expected (37ms >> 16ms), device might be in a busy state.
+12-28 10:52:33.266  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDone\E']].
+12-28 10:52:33.266  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDone\E'].
+12-28 10:52:33.286  6348  6348 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-28 10:52:33.286  6348  6348 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-28 10:52:33.286  1791  3541 D NuPlayerDriver: reset(0xf5822c80) at state 5
+12-28 10:52:33.291  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:33.292  1791  7742 D NuPlayerDriver: notifyResetComplete(0xf5822c80)
+12-28 10:52:33.293  1791  3541 D AudioTrack: stop(48): called with 0 frames delivered
+12-28 10:52:33.294  1897  5148 E VibratorService: vibratorOff command failed (1).
+12-28 10:52:33.477  1897  1935 I system_server: Starting a blocking GC Alloc
+12-28 10:52:33.477  1897  1935 I system_server: Starting a blocking GC Alloc
+12-28 10:52:33.483  1897  1935 I system_server: Alloc young concurrent copying GC freed 1947(417KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 12us total 5.928ms
+12-28 10:52:33.877  6348  6367 D UiObject2: Clicking on (540, 1959).
+12-28 10:52:33.878  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3e4ff; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(479, 1929 - 602, 1989); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Done; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:33.887  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:33.897  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:33.906  1897  2135 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:33.906  1897  2135 I chatty  : uid=1000(system) Binder:1897_4 identical 8 lines
+12-28 10:52:33.906  1897  2135 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:33.910  6348  6367 W GestureController: Gestures took longer than expected (32ms >> 16ms), device might be in a busy state.
+12-28 10:52:33.910  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [TEXT='\QMake them full screen\E']].
+12-28 10:52:33.910  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='\QMake them full screen\E'].
+12-28 10:52:33.925  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: PAUSED
+12-28 10:52:33.925  1897  5148 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:33.926  1897  5148 I chatty  : uid=1000(system) Binder:1897_1D identical 28 lines
+12-28 10:52:33.926  1897  5148 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:33.931  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: RESTARTED
+12-28 10:52:33.946  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:33.947  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: STARTED
+12-28 10:52:33.948  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: RESUMED
+12-28 10:52:33.967  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:33.967  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:33.968  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:33.969  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:33.971  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:34.011  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce5; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:34.011  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:34.011  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006ce5; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:52:34.011  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:34.012  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:34.032  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:52:34.032  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:34.042  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:34.050  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:34.142  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:34.161  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:34.179  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: STOPPED
+12-28 10:52:34.198  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@fddbc19 in: DESTROYED
+12-28 10:52:34.213  6348  6367 D UiDevice: Node not found with selector: BySelector [TEXT='\QMake them full screen\E'].
+12-28 10:52:34.313  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='\QMake them full screen\E'].
+12-28 10:52:34.340  1897  1918 I system_server: Starting a blocking GC Alloc
+12-28 10:52:34.340  1897  1918 I system_server: Starting a blocking GC Alloc
+12-28 10:52:34.346  1897  1918 I system_server: Alloc young concurrent copying GC freed 2589(446KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 14us total 6.285ms
+12-28 10:52:35.172  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/22-tip.png
+12-28 10:52:35.197  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:35.206  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:35.206  7765  7765 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:35.210  7765  7765 D HostConnection: createUnique: call
+12-28 10:52:35.210  7765  7765 D HostConnection: HostConnection::get() New Host Connection established 0x7f50605d95a0, tid 7765
+12-28 10:52:35.213  7765  7765 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:35.214  7765  7765 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:35.214  7765  7765 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:35.228  7765  7765 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:35.229  7765  7765 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:35.331  3261  7774 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/22-tip.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:35.314  3261  3261 W IntentService[M: type=1400 audit(0.0:269): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:35.324  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:35.324  3261  3261 W IntentService[M: type=1400 audit(0.0:271): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:35.364  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNo, thanks\E']].
+12-28 10:52:35.364  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNo, thanks\E'].
+12-28 10:52:35.366  3261  7774 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/22-tip.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/22-tip.png
+12-28 10:52:35.369  3261  7774 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/22-tip.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:35.324  3261  3261 W IntentService[M: type=1400 audit(0.0:272): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:35.385  6348  6367 D UiObject2: Clicking on (540, 803).
+12-28 10:52:35.385  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3bb74; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(426, 777 - 655, 830); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: No, thanks; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:35.398  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:35.416  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:35.420  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:35.447  6348  6367 W GestureController: Gestures took longer than expected (62ms >> 16ms), device might be in a busy state.
+12-28 10:52:35.452  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:35.469  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:35.503  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:35.510  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:35.535  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:36.071  6348  6367 D UiDevice: Pressing home button.
+12-28 10:52:36.092  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:52:36.092  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:36.092  1897  1919 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:52:36.092  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:36.096  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@1fc9d6 in: PAUSED
+12-28 10:52:36.112  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.112  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.115  1897  2370 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:36.115  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:36.121  1897  3677 I system_server: Alloc young concurrent copying GC freed 3964(484KB) AllocSpace objects, 2(40KB) LOS objects, 29% free, 11MB/16MB, paused 84us total 8.707ms
+12-28 10:52:36.121  1897  2370 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.219ms
+12-28 10:52:36.121  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.121  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.328ms
+12-28 10:52:36.121  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.124  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.130  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.130  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.145  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.146  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.147  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:52:36.161  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:52:36.184  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:36.203  3131  3131 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:52:36.214  3131  3269 W SessionLifecycleManager: Handover failed. Creating new session controller.
+12-28 10:52:36.220  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:36.220  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:36.220  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:36.220  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:36.238  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:36.261  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:52:36.265  6348  6367 I TestRunner: finished: withoutThatPermissionItStillRingsAsAPopUp(com.krys006.medicationalarm.PhoneTest)

@@ -1,0 +1,693 @@
+12-28 10:51:32.183  6348  6367 I TestRunner: started: aLateDoseMovesTheRealAlarmAndShowsInHistory(com.krys006.medicationalarm.PhoneTest)
+12-28 10:51:32.190  3131  3269 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-28 10:51:32.192  3131  3269 I AudioController: Created new AudioSource
+12-28 10:51:32.195  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:51:32.199  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:51:32.246  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@3709c17 in: DESTROYED
+12-28 10:51:32.249  1897  6445 D HostConnection: HostConnection::get() New Host Connection established 0x7d3df015b6e0, tid 6445
+12-28 10:51:32.251  1897  6445 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:32.252  1897  6445 D EGL_emulation: eglCreateContext: 0x7d3df015d1c0: maj 3 min 0 rcv 3
+12-28 10:51:32.264  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:51:32.265  1737  1737 E Layer   : [Surface(name=AppWindowToken{53ed7d3 token=Token{fdc7dc2 ActivityRecord{3185a0d u0 com.krys006.medicationalarm/.MainActivity t15}}})/@0x278e517 - animation-leash#0] No local sync point found
+12-28 10:51:32.298  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:51:32.298  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:51:32.312  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:51:32.319  1897  6445 D EGL_emulation: eglMakeCurrent: 0x7d3df015d1c0: ver 3 0 (tinfo 0x7d3df0214760)
+12-28 10:51:32.354  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+12-28 10:51:32.381  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, fg}, 1 candidates
+12-28 10:51:32.385  2508  3006 I SP      : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 2 pending: manifests:emoji-20 * {m:b, fg}, manifests:next-word-predictor-20180920 * {m:b, bg}
+12-28 10:51:32.396  3131  6529 W LocationOracle: No location history returned by ContextManager
+12-28 10:51:32.409  2508  7298 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:32.410  2508  3330 I PersonalLanguageModel: run() : Added 0 words and 0 shortcuts
+12-28 10:51:32.410  2508  3330 I DynamicLm: perform() : PERSONAL_DICTIONARY : cgq : Completed
+12-28 10:51:32.410  2508  3367 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:32.410  2508  2508 I ShortcutsDataManager: onPostExecute() : Result = [2,0]
+12-28 10:51:32.410  2508  2508 I ShortcutsDataManager: onImportFinished() : Result = 2 : Count = 0
+12-28 10:51:32.413  2057  2072 I ndroid.systemu: NativeAlloc concurrent copying GC freed 30834(1425KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 6145KB/12MB, paused 27us total 570.599ms
+12-28 10:51:32.451  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:51:32.495  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:32.552  6348  6367 D UiDevice: Turning on screen.
+12-28 10:51:32.552  2508  2541 I putmethod.lati: Background young concurrent copying GC freed 16483(1140KB) AllocSpace objects, 12(656KB) LOS objects, 0% free, 11MB/11MB, paused 9us total 900.314ms
+12-28 10:51:32.552  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:51:32.552  2508  7298 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 143.123ms
+12-28 10:51:32.552  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:32.555  2508  3367 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 144.804ms
+12-28 10:51:32.555  2508  3367 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:32.561  3131  6533 I MicroRecognitionRunner: Starting detection.
+12-28 10:51:32.561  3131  6533 I MultipleReaderAudioSrc: Using micInputStream
+12-28 10:51:32.561  3131  3299 I MicrophoneInputStream: mic_starting  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:32.567  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+12-28 10:51:32.585  2508  3006 I SP      : Scheduling: job start ({m:b, fg}), 1 started, 0 paused, 1 scheduled, 2 pending: manifests:emoji-20 @ * {m:b, fg}, manifests:next-word-predictor-20180920 * {m:b, bg}
+12-28 10:51:32.586  2508  7284 I SuperDelight: SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 20190203, required 2019100102
+12-28 10:51:32.586  2508  7286 I SuperDelight: SuperDelightManager#syncOverridesLanguageModels(): Superpack delight_overrides not found or negative version provided
+12-28 10:51:32.586  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/emoji/20190401132437/superpacks_manifest.zip to emoji-20.zip.fetched (constraints: m:b)
+12-28 10:51:32.587  2508  3006 I SP      : Sync for bundled_delight succeeded in 1024 ms: no changes
+12-28 10:51:32.596  1897  2004 I system_server: Starting a blocking GC Alloc
+12-28 10:51:32.596  1897  2004 I system_server: Starting a blocking GC Alloc
+12-28 10:51:32.603  1897  2004 I system_server: Alloc young concurrent copying GC freed 4122(490KB) AllocSpace objects, 6(120KB) LOS objects, 29% free, 11MB/16MB, paused 21us total 7.398ms
+12-28 10:51:32.615  2508  3006 I SP      : Registering emoji-predictor.20190205, url: https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20190205.json, constraints: *:*, flags: *, requested: 20190205, current: -1
+12-28 10:51:32.622  1731  7386 I AudioFlinger: AudioFlinger's thread 0x701fde83ad40 tid=7386 ready to run
+12-28 10:51:32.623  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:32.628  3131  3299 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:32.628  1897  5045 I AudioService.RecordingActivityMonitor: rec update riid:143 uid:10122 session:129 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:51:32.661  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E']].
+12-28 10:51:32.661  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:32.667  2044  7377 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:32.667  2044  7377 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:32.671  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 2 candidates
+12-28 10:51:32.676  3131  6533 W SpeechLevelGenerator: Really low audio levels detected. The audio input may have issues.
+12-28 10:51:32.676  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:51:32.677  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:32.682  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:32.687  2044  2044 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:32.688  2508  3006 I SP      : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 3 pending: manifests:emoji-20 @ {m:b, fg}, manifests:next-word-predictor-20180920 * {m:b, bg}, manifests:emoji-predictor-20190205 * {m:b, bg}
+12-28 10:51:32.689  2508  3006 I SP      : Registering delight.2019100102, url: https://www.gstatic.com/android/keyboard/dictionarypack/Wheelharp-normal/metadata_for_launch_noac.json, constraints: m:*, flags: *, requested: 2019100102, current: 20190203
+12-28 10:51:32.737  2508  2541 I putmethod.lati: Background concurrent copying GC freed 29208(2390KB) AllocSpace objects, 5(888KB) LOS objects, 38% free, 9886KB/15MB, paused 18us total 181.598ms
+12-28 10:51:32.768  2044  7200 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:32.785  2044  7302 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:32.794  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:32.794  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:32.801  2508  7298 I putmethod.lati: Alloc young concurrent copying GC freed 28811(2766KB) AllocSpace objects, 7(1744KB) LOS objects, 25% free, 11MB/15MB, paused 12us total 6.712ms
+12-28 10:51:32.804  2044  7377 I .gms.persisten: Alloc young concurrent copying GC freed 39602(2425KB) AllocSpace objects, 23(744KB) LOS objects, 39% free, 9034KB/14MB, paused 21us total 123.775ms
+12-28 10:51:32.804  2044  2044 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 116.247ms
+12-28 10:51:32.804  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:32.804  2044  7200 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 35.878ms
+12-28 10:51:32.804  2044  7200 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:32.804  2044  7302 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 19.104ms
+12-28 10:51:32.804  2044  7302 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:32.812  2044  7328 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10117):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2044). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: exception when setting module id
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):63)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at roo.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):71)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:51:32.813  2044  2538 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 10:51:32.833  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:32.905  1897  1935 I system_server: Starting a blocking GC Alloc
+12-28 10:51:32.905  1897  1935 I system_server: Starting a blocking GC Alloc
+12-28 10:51:32.916  1897  1935 I system_server: Alloc young concurrent copying GC freed 7079(539KB) AllocSpace objects, 1(20KB) LOS objects, 29% free, 11MB/16MB, paused 23us total 11.184ms
+12-28 10:51:32.926  2508  3006 I SP      : Pausing download manifests:emoji-20, reason: PREEMPTED
+12-28 10:51:32.926  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+12-28 10:51:33.006  2508  3006 I SP      : Scheduling: download registered, 0 started, 1 paused, 1 scheduled, 4 pending: manifests:emoji-20 @ {m:b, fg}, manifests:next-word-predictor-20180920 {m:b, bg}, manifests:emoji-predictor-20190205 {m:b, bg}, manifests:delight-2019100102 * {m:b, bg}
+12-28 10:51:33.016  2508  6996 I SuperDelight: initializeDelightSuperpacks()
+12-28 10:51:33.016  2508  6996 I SuperDelight: getDelightMetadataUriAndVersion(): Phenotype : 2019100102 : https://www.gstatic.com/android/keyboard/dictionarypack/Wheelharp-normal/metadata_for_launch_noac.json
+12-28 10:51:33.016  2508  6996 I Delight5Facilitator: Running blacklist loader
+12-28 10:51:33.016  2508  6996 I Delight5Facilitator: Running contacts language model loader
+12-28 10:51:33.017  2508  6996 I Delight5Facilitator: Running personal language model loader
+12-28 10:51:33.017  2508  6996 I Delight5Facilitator: Running user history language model loader
+12-28 10:51:33.017  2508  6996 I EmojiShortcutsLoader: Reading en_US emoji shortcuts
+12-28 10:51:33.018  2508  6996 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.018  2508  3367 I Delight5Decoder: loadLanguageModel() : MAIN, version [20180802]
+12-28 10:51:33.018  2508  3367 I native  : language-utils-delegator.cc:75 Adding en to delegate.
+12-28 10:51:33.018  2508  3367 I native  : language-utils-delegator.cc:79 language en not found, so added it.
+12-28 10:51:33.026  2508  3006 I SP      : <==== Finishing job {m:b, fg}, 1397 ms. elapsed since start
+12-28 10:51:33.046  2508  3006 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.064  2508  3367 I native  : proto-store.cc:45 File not found: '/data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat'.
+12-28 10:51:33.064  2508  3367 I native  : (This might be OK for example when a language is being loaded for the first time.)
+12-28 10:51:33.065  2508  3367 I Delight5Decoder: Loaded main LM /data/user/0/com.google.android.inputmethod.latin/files/superpacks/delight/main_en_us_20180802_1
+12-28 10:51:33.065  2508  3367 I Delight5Decoder: loadLanguageModel() : BLACKLIST, version [n/a]
+12-28 10:51:33.065  2508  3367 I native  : blacklist-assembly.cc:115 LoadBlacklist en
+12-28 10:51:33.065  2508  3367 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.068  2044  7396 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.070  2508  7298 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.071  2508  2874 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.075  2508  3329 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.077  2508  2622 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.117  2044  7397 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:51:33.118  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:33.119  2044  7395 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.125  2044  7396 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.126  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:33.127  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:33.162  2044  7328 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:51:33.170  2044  7396 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.182  2508  6996 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 164.146ms
+12-28 10:51:33.182  2508  6996 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.185  2508  3006 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 138.512ms
+12-28 10:51:33.185  2508  3006 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.185  2508  3006 I SP      : Download stopped: manifests:emoji-20, succeeded paused foreground, size: 5258
+12-28 10:51:33.188  2508  3367 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 122.768ms
+12-28 10:51:33.188  2508  3367 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.188  2508  3367 I Delight5Decoder: Loaded dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-28 10:51:33.188  2508  3367 I Delight5Decoder: loadLanguageModel() : PERSONAL_DICTIONARY, version [n/a]
+12-28 10:51:33.188  2508  3367 I Delight5Decoder: Loaded dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/Personal.en_US.dict
+12-28 10:51:33.188  2508  3367 I Delight5Decoder: loadLanguageModel() : USER_HISTORY, version [n/a]
+12-28 10:51:33.188  2508  3367 I Delight5Decoder: Loaded dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict
+12-28 10:51:33.189  2508  7298 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 118.485ms
+12-28 10:51:33.189  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.191  2508  2874 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 119.311ms
+12-28 10:51:33.191  2508  2874 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.191  2508  3329 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 115.800ms
+12-28 10:51:33.191  2508  3329 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.191  2508  2622 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 113.745ms
+12-28 10:51:33.191  2508  2622 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.192  2044  7397 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:51:33.192  2044  7397 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:51:33.202  2044  7395 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.204  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:33.205  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.206  2044  7394 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.210  2044  2044 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-28 10:51:33.210  2044  2044 I BeaconBle: BLE 'KK+' software access layer enabled [CONTEXT service_id=111 ]
+12-28 10:51:33.223  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:33.244  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+12-28 10:51:33.256  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 3 pending: manifests:next-word-predictor-20180920 {m:b, bg}, manifests:emoji-predictor-20190205 {m:b, bg}, manifests:delight-2019100102 * {m:b, bg}
+12-28 10:51:33.260  2508  7284 I SuperDelight: SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 20190203, required 2019100102
+12-28 10:51:33.266  2508  6996 I EmojiShortcutsLoader: Read en_US emoji shortcuts successfully.
+12-28 10:51:33.266  2508  6996 I EmojiShortcutsLoader: 1 emoji shortcut maps loaded.
+12-28 10:51:33.273  2508  6996 I EmojiShortcutsLoader: Finished loading emoji shortcuts
+12-28 10:51:33.273  2508  6996 I Delight5Facilitator: Running email language model loader
+12-28 10:51:33.279  2508  7298 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.281  2508  2508 I SP      : ====> Starting job {m:b, bg}
+12-28 10:51:33.288  2044  7377 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-28 10:51:33.288  2044  7377 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-28 10:51:33.288  2044  7377 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+12-28 10:51:33.288  2044  7377 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.288  2044  7377 E cklt    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:51:33.289  2044  6498 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.289  2044  6498 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.330  2044  4078 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.338  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:51:33.341  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:51:33.341  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:51:33.341  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:51:33.349  2508  3006 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.352  2508  2533 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.408  2508  7298 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 128.923ms
+12-28 10:51:33.408  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.408  2508  3006 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 59.854ms
+12-28 10:51:33.408  2508  3006 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.409  2508  2533 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 56.117ms
+12-28 10:51:33.409  2508  2533 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.453  2508  3006 I SP      : Scheduling: job start ({m:b, bg}), 1 started, 0 paused, 0 scheduled, 3 pending: manifests:next-word-predictor-20180920 {m:b, bg}, manifests:emoji-predictor-20190205 {m:b, bg}, manifests:delight-2019100102 @ * {m:b, bg}
+12-28 10:51:33.454  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dictionarypack/Wheelharp-normal/metadata_for_launch_noac.json to delight-2019100102.fetched (constraints: m:b)
+12-28 10:51:33.455  2508  6996 I EmojiPredTFLiteLoader: Using locale en_US for emoji prediction
+12-28 10:51:33.464  2044  2044 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.469  2508  3006 I SP      : Registering delight.2019100102, url: https://www.gstatic.com/android/keyboard/dictionarypack/Wheelharp-normal/metadata_for_launch_noac.json, constraints: m:*, flags: *, requested: 2019100102, current: 20190203
+12-28 10:51:33.470  2044  7200 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.471  2508  7286 I AbstractSyncResult: onFailure(): delight.sync cancelled; expected if new request supersedes pending one.
+12-28 10:51:33.473  2044  7394 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.481  2044  7398 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.482  2508  3006 I SP      : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 3 pending: manifests:next-word-predictor-20180920 {m:b, bg}, manifests:emoji-predictor-20190205 {m:b, bg}, manifests:delight-2019100102 @ {m:b, bg}
+12-28 10:51:33.490  2508  3006 I SuperpacksMgr: delight.registerManifest() cancelled
+12-28 10:51:33.499  2044  3434 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.513  2508  3006 I SP      : Successfully got manifest for emoji-manifest: manifests:emoji-20
+12-28 10:51:33.547  2044  3731 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:33.557  2508  3006 I EmojiSlicingStrategy: matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-28 10:51:33.557  2508  3006 I SP      : Syncing emoji (20) with slices: [{56f61e93403a5c80d23070b28785cecd, m:*}], metadata: false
+12-28 10:51:33.583  2044  6498 I .gms.persisten: Alloc concurrent copying GC freed 50375(2512KB) AllocSpace objects, 2(104KB) LOS objects, 41% free, 8795KB/14MB, paused 42us total 294.449ms
+12-28 10:51:33.586  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:51:33.586  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:51:33.594  2044  4078 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 263.721ms
+12-28 10:51:33.594  2044  4078 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.594  2044  2044 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 130.516ms
+12-28 10:51:33.594  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.595  2044  7200 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 124.665ms
+12-28 10:51:33.595  2044  7200 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.595  2044  7394 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 122.261ms
+12-28 10:51:33.595  2044  7394 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.604  2044  7398 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 123.237ms
+12-28 10:51:33.604  2044  7398 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.604  2044  3434 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 105.043ms
+12-28 10:51:33.604  2044  3434 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.604  2044  3731 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 57.157ms
+12-28 10:51:33.604  2044  3731 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:33.615  2508  7298 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.639  1897  1996 I system_server: Alloc young concurrent copying GC freed 10583(632KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 21us total 53.332ms
+12-28 10:51:33.642  2508  3444 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:33.666  2044  7328 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:51:33.666  2044  7328 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:33.666  2044  7328 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.679  2508  7298 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 64.268ms
+12-28 10:51:33.679  2508  7298 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.680  2508  3444 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 37.650ms
+12-28 10:51:33.680  2508  3444 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:33.721  2044  7328 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:51:33.721  2044  7328 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:33.721  2044  7328 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.815  2508  3006 I SP      : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 4 pending: manifests:next-word-predictor-20180920 {m:b, bg}, manifests:emoji-predictor-20190205 {m:b, bg}, manifests:delight-2019100102 @ {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd {m:b, bg}
+12-28 10:51:33.816  2508  3006 I SP      : <==== Finishing job {m:b, bg}, 536 ms. elapsed since start
+12-28 10:51:33.816  2508  3006 I SP      : Download stopped: manifests:delight-2019100102, succeeded, size: 268519
+12-28 10:51:33.826  2044  7397 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:51:33.826  2044  7397 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:33.826  2044  7397 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:51:33.826  2044  7397 W LogUtils:
+12-28 10:51:33.826  2044  7397 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:51:33.826  2044  7397 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:51:33.826  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.829  2044  7328 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:33.831  2508  3006 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 3 candidates
+12-28 10:51:33.842  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 3 scheduled, 3 pending: manifests:next-word-predictor-20180920 * {m:b, bg}, manifests:emoji-predictor-20190205 * {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd * {m:b, bg}
+12-28 10:51:33.871  2508  3006 I SP      : Successfully got manifest for delight-manifest: manifests:delight-2019100102
+12-28 10:51:33.969  2508  2508 I SP      : ====> Starting job {m:b, bg}
+12-28 10:51:33.990  2508  7298 I TenorApi: Fetched response from https://g.tenor.com/v1/categories with success = true
+12-28 10:51:34.008  2508  3006 I putmethod.lati: Waiting for a blocking GC Alloc
+12-28 10:51:34.061  2508  3006 I putmethod.lati: WaitForGcToComplete blocked Alloc on HeapTrim for 53.394ms
+12-28 10:51:34.061  2508  3006 I putmethod.lati: Starting a blocking GC Alloc
+12-28 10:51:34.068  2508  3006 I SuperDelight: SuperDelightDownloadMetadataParser#parse(delight): Manifest parsed with 666 packs
+12-28 10:51:34.078  2508  3006 I SP      : Scheduling: job start ({m:b, bg}), 3 started, 0 paused, 0 scheduled, 3 pending: manifests:next-word-predictor-20180920 @ * {m:b, bg}, manifests:emoji-predictor-20190205 @ * {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd @ * {m:b, bg}
+12-28 10:51:34.078  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20180920.json to next-word-predictor-20180920.fetched (constraints: m:b)
+12-28 10:51:34.079  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20190205.json to emoji-predictor-20190205.fetched (constraints: m:b)
+12-28 10:51:34.081  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20190401132437/en.zip to 56f61e93403a5c80d23070b28785cecd.zip.fetched (constraints: m:b)
+12-28 10:51:34.081  2508  7284 I SuperDelight: SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2019100102
+12-28 10:51:34.083  2508  3006 I SuperDelight: DownloadSlicing#getSlices() : Locale = [en_US]
+12-28 10:51:34.089  2508  3006 I SuperDelight: DownloadSlicing#getSlices(): result {slices=[delight:main_en_us_20180802_1], last batch=true, sync metadata=false}
+12-28 10:51:34.089  2508  3006 I SP      : Syncing delight (2019100102) with slices: [main_en_us_20180802_1], metadata: false
+12-28 10:51:34.096  2508  3006 I SuperDelight: SuperDelightMergingStrategy#merge(): selected[[main_en_us_20180802_1]] synced[[main_en_us_20180802_1]]
+12-28 10:51:34.096  2508  3006 I SP      : Sync for delight succeeded in 13 ms: no changes
+12-28 10:51:34.130  2508  3006 I SP      : Download stopped: manifests:next-word-predictor-20180920, succeeded, size: 933
+12-28 10:51:34.135  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 2 pending: manifests:emoji-predictor-20190205 @ {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd @ {m:b, bg}
+12-28 10:51:34.146  2508  3006 I SP      : Successfully got manifest for next-word-predictor-manifest: manifests:next-word-predictor-20180920
+12-28 10:51:34.149  2508  3006 I SP      : Syncing next-word-predictor (20180920) with slices: [pie-nwp-20180807, tflite-nwp-20180920], metadata: false
+12-28 10:51:34.177  2508  3006 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 3 pending: manifests:emoji-predictor-20190205 @ {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd @ {m:b, bg}, next-word-predictor:pie-nwp-20180807 @ * {m:b, bg}
+12-28 10:51:34.192  2508  3006 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 4 pending: manifests:emoji-predictor-20190205 @ {m:b, bg}, emoji:56f61e93403a5c80d23070b28785cecd @ {m:b, bg}, next-word-predictor:pie-nwp-20180807 @ {m:b, bg}, next-word-predictor:tflite-nwp-20180920 @ * {m:b, bg}
+12-28 10:51:34.193  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/pie-nwp-20180807.zip to pie-nwp-20180807.zip.fetched (constraints: m:b)
+12-28 10:51:34.193  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/tflite-nwp-20180920.zip to tflite-nwp-20180920.zip.fetched (constraints: m:b)
+12-28 10:51:34.193  2508  3006 I SP      : Download stopped: manifests:emoji-predictor-20190205, succeeded, size: 588
+12-28 10:51:34.204  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 3 pending: emoji:56f61e93403a5c80d23070b28785cecd @ {m:b, bg}, next-word-predictor:pie-nwp-20180807 @ {m:b, bg}, next-word-predictor:tflite-nwp-20180920 @ {m:b, bg}
+12-28 10:51:34.206  2508  3006 I SP      : Download stopped: emoji:56f61e93403a5c80d23070b28785cecd, succeeded, size: 61056
+12-28 10:51:34.213  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 2 pending: next-word-predictor:pie-nwp-20180807 @ {m:b, bg}, next-word-predictor:tflite-nwp-20180920 @ {m:b, bg}
+12-28 10:51:34.238  2508  3006 I SP      : Successfully got manifest for emoji-predictor-manifest: manifests:emoji-predictor-20190205
+12-28 10:51:34.256  2508  3006 I SP      : Syncing emoji-predictor (20190205) with slices: [tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6], metadata: false
+12-28 10:51:34.277  2508  3006 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 3 pending: next-word-predictor:pie-nwp-20180807 @ {m:b, bg}, next-word-predictor:tflite-nwp-20180920 @ {m:b, bg}, emoji-predictor:tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6 @ * {m:b, bg}
+12-28 10:51:34.278  2508  3006 I SP      : Sync for emoji succeeded in 721 ms: {added: [56f61e93403a5c80d23070b28785cecd], removed: [442dd7424a2b73ebe817b5223ec48db9], metadata: false
+12-28 10:51:34.284  2508  3006 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji_predictor/tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6.zip to tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6.zip.fetched (constraints: m:b)
+12-28 10:51:34.285  2508  3006 I SP      : Download stopped: next-word-predictor:pie-nwp-20180807, succeeded, size: 1842621
+12-28 10:51:34.287  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 2 pending: next-word-predictor:tflite-nwp-20180920 @ {m:b, bg}, emoji-predictor:tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6 @ {m:b, bg}
+12-28 10:51:34.294  2508  2990 I EmojiSuperpacksManager: processPackSet() : isBundled = false
+12-28 10:51:34.297  2508  6996 I EmojiShortcutsLoader: Reading en_US emoji shortcuts
+12-28 10:51:34.297  2508  6996 I EmojiShortcutsLoader: Read en_US emoji shortcuts successfully.
+12-28 10:51:34.297  2508  6996 I EmojiShortcutsLoader: 1 emoji shortcut maps loaded.
+12-28 10:51:34.297  2508  6996 I EmojiShortcutsLoader: Finished loading emoji shortcuts
+12-28 10:51:34.427  2508  3006 I SP      : Download stopped: next-word-predictor:tflite-nwp-20180920, succeeded, size: 1847381
+12-28 10:51:34.434  2508  3006 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: emoji-predictor:tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6 @ {m:b, bg}
+12-28 10:51:34.468  2508  3006 I SP      : <==== Finishing job {m:b, bg}, 499 ms. elapsed since start
+12-28 10:51:34.469  2508  3006 I SP      : Download stopped: emoji-predictor:tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6, succeeded, size: 1036909
+12-28 10:51:34.512  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.527  2508  3006 I SP      : Sync for next-word-predictor succeeded in 379 ms: {added: [pie-nwp-20180807, tflite-nwp-20180920], metadata: false
+12-28 10:51:34.534  2508  3006 I SP      : Sync for emoji-predictor succeeded in 278 ms: {added: [tflite-emoji-pred-a69f4f3dd1a865206f8a5f8cdcd9f6d6], metadata: false
+12-28 10:51:34.613  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.617  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.717  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.722  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.822  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.828  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.928  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:34.933  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.033  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.037  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.137  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.142  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.242  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.246  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:35.348  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:36.029  1897  1904 I system_server: Starting a blocking GC Alloc
+12-28 10:51:36.029  1897  1904 I system_server: Starting a blocking GC Alloc
+12-28 10:51:36.085  1897  1904 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:51:36.085  1897  1904 I system_server: Alloc concurrent copying GC freed 30079(1324KB) AllocSpace objects, 3(124KB) LOS objects, 29% free, 11MB/16MB, paused 21us total 56.014ms
+12-28 10:51:36.604  2044  3389 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:36.604  2044  3389 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:36.605  2044  2044 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:36.605  2044  3434 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:36.610  2044  3389 I .gms.persisten: Alloc young concurrent copying GC freed 86726(3964KB) AllocSpace objects, 0(0B) LOS objects, 39% free, 8991KB/14MB, paused 10us total 6.271ms
+12-28 10:51:36.610  2044  2044 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 5.815ms
+12-28 10:51:36.610  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:36.613  2044  3434 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 7.176ms
+12-28 10:51:36.613  2044  3434 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:36.626  1897  2179 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:36.627  1897  2179 I chatty  : uid=1000(system) Binder:1897_5 identical 38 lines
+12-28 10:51:36.627  1897  2179 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:36.628  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@353d68d
+12-28 10:51:36.645  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: PRE_ON_CREATE
+12-28 10:51:36.666  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:36.727  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:36.738  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: CREATED
+12-28 10:51:36.742  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:36.742  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: STARTED
+12-28 10:51:36.742  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: RESUMED
+12-28 10:51:36.743  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:36.789  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:36.790  1698  1723 I chatty  : uid=1000(system) HwBinder:1698_2 identical 1 line
+12-28 10:51:36.791  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:36.796  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:51:36.828  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDue now\E'].
+12-28 10:51:36.859  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:36.859  1897  2370 I chatty  : uid=1000(system) Binder:1897_9 identical 8 lines
+12-28 10:51:36.859  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:36.860  1897  1926 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity: +235ms
+12-28 10:51:36.899  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:36.909  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:51:36.984  3131  3269 I MicroDetector: Keeping mic open: false
+12-28 10:51:36.985  3131  6530 I DeviceStateChecker: DeviceStateChecker cancelled
+12-28 10:51:36.988  3131  3275 I MicroRecognitionRunner: Stopping hotword detection.
+12-28 10:51:37.013  3131  3613 I AudioController: internalShutdown
+12-28 10:51:37.016  3131  3322 I PBSessionCacheImpl: Deleted sessionId[86704027654] from persistence.
+12-28 10:51:37.022  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:51:37.031  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:51:37.036  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:37.042  3131  3613 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:37.042  3131  3613 E AudioSource: Stop listening is called on already closed AudioSource
+12-28 10:51:37.045  3131  6533 I MicroRecognitionRunner: Detection finished
+12-28 10:51:37.470  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QAmoxicillin at 10:05 AM\E']].
+12-28 10:51:37.470  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QAmoxicillin at 10:05 AM\E'].
+12-28 10:51:38.068  6348  6367 D UiObject2: Clicking on (540, 1543).
+12-28 10:51:38.068  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7f0f56; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1454 - 985, 1633); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Amoxicillin at 10:05 AM; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:38.082  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:38.098  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:38.116  6348  6367 W GestureController: Gestures took longer than expected (48ms >> 16ms), device might be in a busy state.
+12-28 10:51:38.117  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDid you take this dose?\E']].
+12-28 10:51:38.117  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QDid you take this dose?\E'].
+12-28 10:51:38.713  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QYes, I took it\E']].
+12-28 10:51:38.713  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QYes, I took it\E'].
+12-28 10:51:38.716  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:51:38.716  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@227b2; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(404, 1938 - 676, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Yes, I took it; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:38.740  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:38.751  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:38.782  6348  6367 W GestureController: Gestures took longer than expected (66ms >> 16ms), device might be in a busy state.
+12-28 10:51:38.782  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWhen did you take it?\E']].
+12-28 10:51:38.782  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWhen did you take it?\E'].
+12-28 10:51:39.354  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave this time\E']].
+12-28 10:51:39.354  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave this time\E'].
+12-28 10:51:39.357  6348  6367 D UiObject2: Clicking on (540, 1959).
+12-28 10:51:39.357  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@22a9a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(373, 1929 - 707, 1989); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Save this time; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:39.368  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:39.380  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:39.383  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:51:39.383  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:51:39.390  1897  1991 I system_server: Alloc young concurrent copying GC freed 5927(481KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 18us total 6.650ms
+12-28 10:51:39.395  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:39.413  6348  6367 W GestureController: Gestures took longer than expected (56ms >> 16ms), device might be in a busy state.
+12-28 10:51:39.413  6348  6367 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [TEXT='^\QNext alarm\E.*$']].
+12-28 10:51:39.413  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\QNext alarm\E.*$'].
+12-28 10:51:39.419  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:39.433  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:40.143  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/07-moved.png
+12-28 10:51:40.168  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:40.178  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:40.178  7418  7418 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:40.182  7418  7418 D HostConnection: createUnique: call
+12-28 10:51:40.182  7418  7418 D HostConnection: HostConnection::get() New Host Connection established 0x7e63af86f5a0, tid 7418
+12-28 10:51:40.185  7418  7418 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:40.186  7418  7418 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:40.186  7418  7418 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:40.200  7418  7418 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:40.201  7418  7418 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:40.304  3261  7427 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/07-moved.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:40.320  3261  7427 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/07-moved.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/07-moved.png
+12-28 10:51:40.321  3261  7427 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/07-moved.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:40.294  3261  3261 W IntentService[M: type=1400 audit(0.0:133): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:40.314  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:40.314  3261  3261 W IntentService[M: type=1400 audit(0.0:135): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:40.350  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QOK\E']].
+12-28 10:51:40.350  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QOK\E'].
+12-28 10:51:40.356  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:51:40.356  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@23333; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(508, 1938 - 573, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: OK; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.314  3261  3261 W IntentService[M: type=1400 audit(0.0:136): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:40.391  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.414  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.445  6348  6367 W GestureController: Gestures took longer than expected (89ms >> 16ms), device might be in a busy state.
+12-28 10:51:40.445  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E']].
+12-28 10:51:40.445  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E'].
+12-28 10:51:40.460  6348  6367 D UiObject2: Clicking on (337, 2215).
+12-28 10:51:40.461  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@23124; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(268, 2193 - 407, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Calendar; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.467  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.487  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.522  6348  6367 W GestureController: Gestures took longer than expected (62ms >> 16ms), device might be in a busy state.
+12-28 10:51:40.522  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E']].
+12-28 10:51:40.522  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E'].
+12-28 10:51:40.563  6348  6367 D UiObject2: Clicking on (781, 190).
+12-28 10:51:40.563  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2342b; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(712, 162 - 850, 218); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: History; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.576  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.584  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.608  6348  6367 W GestureController: Gestures took longer than expected (45ms >> 16ms), device might be in a busy state.
+12-28 10:51:40.608  6348  6367 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [TEXT='^.*\Qmin late\E$']].
+12-28 10:51:40.608  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^.*\Qmin late\E$'].
+12-28 10:51:40.686  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@236b6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 529 - 474, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.686  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.686  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.686  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.686  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23713; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 529 - 607, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.687  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23770; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(607, 529 - 740, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.687  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@237cd; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(740, 529 - 873, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2382a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(873, 529 - 1006, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.688  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.698  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@238a6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(74, 650 - 208, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.698  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.698  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.698  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.699  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23903; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(208, 650 - 341, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.699  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.699  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.699  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.699  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23960; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 650 - 474, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.699  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.699  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.700  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.700  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@239bd; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 650 - 607, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.700  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.703  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.703  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23a1a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(607, 650 - 740, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23a77; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(740, 650 - 873, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.704  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.706  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23ad4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(873, 650 - 1006, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.706  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.706  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.707  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.709  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23b50; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(74, 771 - 208, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.709  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.709  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.709  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23bad; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(208, 771 - 341, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23c0a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 771 - 474, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.710  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23c67; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 771 - 607, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23523; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 454 - 1027, 1168); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (23 of 38)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (24 of 38)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (25 of 38)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (26 of 38)
+12-28 10:51:40.711  6348  6367 W ByMatcher: Skipping null child (27 of 38)
+12-28 10:51:40.717  6348  6367 W ByMatcher: Skipping null child (28 of 38)
+12-28 10:51:40.724  6348  6367 W ByMatcher: Skipping null child (29 of 38)
+12-28 10:51:40.724  6348  6367 W ByMatcher: Skipping null child (30 of 38)
+12-28 10:51:40.724  6348  6367 W ByMatcher: Skipping null child (31 of 38)
+12-28 10:51:40.724  6348  6367 W ByMatcher: Skipping null child (32 of 38)
+12-28 10:51:40.724  6348  6367 W ByMatcher: Skipping null child (33 of 38)
+12-28 10:51:40.725  6348  6367 W ByMatcher: Skipping null child (34 of 38)
+12-28 10:51:40.725  6348  6367 W ByMatcher: Skipping null child (35 of 38)
+12-28 10:51:40.725  6348  6367 W ByMatcher: Skipping null child (36 of 38)
+12-28 10:51:40.725  6348  6367 W ByMatcher: Skipping null child (37 of 38)
+12-28 10:51:40.726  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@236b6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 529 - 474, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.726  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.726  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.726  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.726  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23713; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 529 - 607, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.726  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23770; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(607, 529 - 740, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@237cd; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(740, 529 - 873, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.727  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2382a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(873, 529 - 1006, 650); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@238a6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(74, 650 - 208, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.728  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23903; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(208, 650 - 341, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.728  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.729  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.729  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.729  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23960; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 650 - 474, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.729  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.729  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.729  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@239bd; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 650 - 607, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23a1a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(607, 650 - 740, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.730  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23a77; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(740, 650 - 873, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23ad4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(873, 650 - 1006, 771); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.731  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23b50; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(74, 771 - 208, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.731  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23bad; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(208, 771 - 341, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23c0a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(341, 771 - 474, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.732  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23c67; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(474, 771 - 607, 892); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: true; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@23523; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 454 - 1027, 1168); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (23 of 38)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (24 of 38)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (25 of 38)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (26 of 38)
+12-28 10:51:40.733  6348  6367 W ByMatcher: Skipping null child (27 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (28 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (29 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (30 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (31 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (32 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (33 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (34 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (35 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (36 of 38)
+12-28 10:51:40.734  6348  6367 W ByMatcher: Skipping null child (37 of 38)
+12-28 10:51:40.735  6348  6367 D UiDevice: Node not found with selector: BySelector [TEXT='^.*\Qmin late\E$'].
+12-28 10:51:40.835  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^.*\Qmin late\E$'].
+12-28 10:51:40.841  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QMissed, 0\E']].
+12-28 10:51:40.841  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QMissed, 0\E'].
+12-28 10:51:40.843  6348  6367 D UiObject2: Clicking on (911, 385).
+12-28 10:51:40.852  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.861  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.877  6348  6367 W GestureController: Gestures took longer than expected (34ms >> 16ms), device might be in a busy state.
+12-28 10:51:40.877  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNo missed doses.\E']].
+12-28 10:51:40.877  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QNo missed doses.\E'].
+12-28 10:51:40.893  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QLate, 1\E']].
+12-28 10:51:40.893  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QLate, 1\E'].
+12-28 10:51:40.896  6348  6367 D UiObject2: Clicking on (415, 385).
+12-28 10:51:40.913  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.923  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:40.946  6348  6367 W GestureController: Gestures took longer than expected (49ms >> 16ms), device might be in a busy state.
+12-28 10:51:40.946  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^.*\Qmin late\E$'].
+12-28 10:51:41.026  6348  6359 I medicationalar: Background young concurrent copying GC freed 76596(3434KB) AllocSpace objects, 0(0B) LOS objects, 32% free, 7113KB/10MB, paused 8us total 100.718ms
+12-28 10:51:41.145  2470  7428 I Vision  : Requesting optional module download of ocr.
+12-28 10:51:41.145  2470  7428 I Vision  : Checking for download completion for 217721 -- ocr
+12-28 10:51:41.530  6348  6367 D UiObject2: Clicking on (565, 695).
+12-28 10:51:41.531  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@249b9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(315, 671 - 815, 719); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Taken at 10:51 AM, 46 min late; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:41.551  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:41.561  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:41.583  6348  6367 W GestureController: Gestures took longer than expected (52ms >> 16ms), device might be in a busy state.
+12-28 10:51:41.583  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRemove the mark\E']].
+12-28 10:51:41.583  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRemove the mark\E'].
+12-28 10:51:42.033  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:51:42.033  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:51:42.040  1897  1933 I system_server: Alloc young concurrent copying GC freed 4308(450KB) AllocSpace objects, 7(268KB) LOS objects, 28% free, 11MB/16MB, paused 156us total 6.759ms
+12-28 10:51:42.057  2044  7328 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:42.058  2044  7328 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:42.064  2044  7397 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-28 10:51:42.064  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:51:42.065  2044  2044 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-28 10:51:42.067  2044  7397 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:51:42.068  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:42.078  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:42.078  2044  7328 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:42.097  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:42.170  6348  6367 D UiObject2: Clicking on (540, 2137).
+12-28 10:51:42.170  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@24aef; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(354, 2111 - 727, 2164); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Remove the mark; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:42.189  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:42.214  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:42.235  6348  6367 W GestureController: Gestures took longer than expected (65ms >> 16ms), device might be in a busy state.
+12-28 10:51:42.239  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:42.258  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:42.439  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:42.440  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:42.976  6348  6367 D UiDevice: Pressing home button.
+12-28 10:51:42.995  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:51:42.995  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:42.995  1897  1919 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:51:42.995  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:42.997  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:42.997  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.004  1897  2370 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.013  1897  1922 I system_server: Alloc young concurrent copying GC freed 7865(569KB) AllocSpace objects, 1(20KB) LOS objects, 28% free, 11MB/16MB, paused 24us total 16.175ms
+12-28 10:51:43.013  1897  2370 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.735ms
+12-28 10:51:43.013  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.015  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: PAUSED
+12-28 10:51:43.023  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:43.024  1698  1723 I chatty  : uid=1000(system) HwBinder:1698_2 identical 1 line
+12-28 10:51:43.024  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:43.026  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:51:43.040  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:43.093  1698  1723 I chatty  : uid=1000(system) HwBinder:1698_2 identical 1 line
+12-28 10:51:43.094  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:43.094  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:51:43.107  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:43.107  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:51:43.107  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:43.108  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:51:43.144  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:51:43.149  3131  3131 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:51:43.150  3131  3269 W SessionLifecycleManager: Handover failed. Creating new session controller.
+12-28 10:51:43.157  6348  6367 I TestRunner: finished: aLateDoseMovesTheRealAlarmAndShowsInHistory(com.krys006.medicationalarm.PhoneTest)

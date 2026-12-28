@@ -1,0 +1,176 @@
+12-28 10:52:12.894  6348  6367 I TestRunner: started: restartAndUpdateSetTheAlarmAgain(com.krys006.medicationalarm.PhoneTest)
+12-28 10:52:12.903  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: DESTROYED
+12-28 10:52:12.905  3131  3614 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:52:12.906  1897  5247 I AudioService.RecordingActivityMonitor: rec update riid:159 uid:10122 session:145 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:52:12.921  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:52:12.948  3131  3312 W SpeechLevelGenerator: Really low audio levels detected. The audio input may have issues.
+12-28 10:52:12.948  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:52:12.949  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:52:12.949  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:52:12.960  2044  7377 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10117):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2044). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-28 10:52:12.983  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: exception when setting module id
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at rok.g(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at sdr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at scr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at sci.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at scl.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):28)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:13.012  2044  2538 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 10:52:13.014  2044  7662 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.016  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:13.019  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:52:13.023  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:13.025  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:13.026  2044  7663 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:52:13.027  2044  7661 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.032  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:13.042  2044  7654 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.042  2044  7654 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.043  2044  7665 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.043  2044  7666 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.045  2044  7628 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.046  2044  7661 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.048  2044  7662 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.048  2044  2497 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.048  2044  7661 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.048  2044  7377 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.048  2044  7673 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.049  2044  7672 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:13.049  6348  6367 D UiDevice: Turning on screen.
+12-28 10:52:13.049  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:52:13.061  1897  2799 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.061  1897  2799 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.062  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.064  2044  7654 I .gms.persisten: Alloc young concurrent copying GC freed 32030(1939KB) AllocSpace objects, 2(104KB) LOS objects, 39% free, 9105KB/14MB, paused 37us total 17.606ms
+12-28 10:52:13.065  2044  7665 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 22.718ms
+12-28 10:52:13.065  2044  7665 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.066  2044  7665 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.066  2044  7666 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 22.945ms
+12-28 10:52:13.066  2044  7666 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.066  2044  7662 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 17.879ms
+12-28 10:52:13.066  2044  7662 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.066  2044  2497 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 18.131ms
+12-28 10:52:13.066  2044  2497 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.066  2044  7661 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 18.133ms
+12-28 10:52:13.066  2044  7661 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.066  2044  7377 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 18.223ms
+12-28 10:52:13.066  2044  7377 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.067  2044  7673 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 18.365ms
+12-28 10:52:13.067  2044  7673 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.067  2044  7672 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 18.636ms
+12-28 10:52:13.067  2044  7672 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:13.067  2044  7672 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.068  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.070  1897  1991 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:13.072  2044  7673 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-28 10:52:13.072  2044  7673 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-28 10:52:13.072  2044  7673 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+12-28 10:52:13.072  2044  7673 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.072  2044  7673 E cklt    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:52:13.073  2044  7377 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:52:13.078  1897  1996 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:13.082  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:13.087  2044  7672 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:52:13.087  2044  7672 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.087  2044  7672 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.088  2044  7662 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.094  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:13.106  1897  5947 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:13.110  2044  7672 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:52:13.110  2044  7672 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:13.110  2044  7672 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.111  1897  2000 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:13.120  1897  2799 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:13.120  1897  2799 I system_server: Alloc concurrent copying GC freed 12296(854KB) AllocSpace objects, 7(140KB) LOS objects, 30% free, 11MB/16MB, paused 29us total 58.558ms
+12-28 10:52:13.120  1897  1991 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 50.120ms
+12-28 10:52:13.120  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.120  1897  1996 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 42.252ms
+12-28 10:52:13.120  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.121  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.121  1897  5947 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.089ms
+12-28 10:52:13.121  1897  5947 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.121  1897  2000 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.156ms
+12-28 10:52:13.121  1897  2000 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.126  2044  7663 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:52:13.131  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:13.132  2044  7663 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:52:13.141  2044  2044 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-28 10:52:13.141  2044  2044 I BeaconBle: BLE 'KK+' software access layer enabled [CONTEXT service_id=111 ]
+12-28 10:52:13.142  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.142  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.142  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.143  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.160  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.160  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.164  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.175  2044  7663 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:52:13.175  2044  7663 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:13.175  2044  7663 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:52:13.175  2044  7663 W LogUtils:
+12-28 10:52:13.175  2044  7663 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:52:13.175  2044  7663 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:52:13.196  2044  7673 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.200  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:52:13.200  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:13.201  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:52:13.201  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:52:13.204  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:13.223  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.223  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:13.322  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:13.383  1683  7467 W audio_hw_generic: Not supplying enough data to HAL, expected position 1982053 , only wrote 1845512
+12-28 10:52:13.867  6348  6367 D UiDevice: Pressing home button.
+12-28 10:52:13.895  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:52:13.915  5949  6009 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@fce6942
+12-28 10:52:13.915  5949  6009 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-28 10:52:13.926  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.927  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.930  1897  2819 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:13.939  1897  1922 I system_server: Alloc young concurrent copying GC freed 10411(760KB) AllocSpace objects, 1(20KB) LOS objects, 30% free, 11MB/16MB, paused 23us total 12.152ms
+12-28 10:52:13.942  1897  2819 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.376ms
+12-28 10:52:13.942  1897  2819 I system_server: Starting a blocking GC Alloc
+12-28 10:52:13.956  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:52:13.956  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:52:14.015  2738  7073 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-28 10:52:14.016  5949  6009 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-28 10:52:14.016  5949  6009 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-28 10:52:14.020  2738  7073 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-28 10:52:14.022  2317  2583 I LocationAccessPolicy: Allowing com.android.dialer fine because it doesn't target API 29 yet. Please fix this app. Called from getServiceStateForSubscriber
+12-28 10:52:14.022  2317  2583 I LocationAccessPolicy: Allowing com.android.dialer coarse because it doesn't target API 29 yet. Please fix this app. Called from getServiceStateForSubscriber
+12-28 10:52:14.349  6348  6367 I TestRunner: finished: restartAndUpdateSetTheAlarmAgain(com.krys006.medicationalarm.PhoneTest)

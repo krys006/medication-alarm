@@ -1,0 +1,550 @@
+12-28 10:52:36.320  6348  6367 I TestRunner: started: remindsBeforeTheAlarmAndCanBeAnsweredThere(com.krys006.medicationalarm.PhoneTest)
+12-28 10:52:36.322  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:52:36.330  1683  1683 W audio_hw_generic: Not supplying enough data to HAL, expected position 2560286 , only wrote 2203113
+12-28 10:52:36.330  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.330  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.331  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.331  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.331  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.331  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.335  1897  2296 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:36.366  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:36.397  1897  1937 I system_server: Alloc young concurrent copying GC freed 1413(337KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 27us total 66.443ms
+12-28 10:52:36.397  1897  2296 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 62.292ms
+12-28 10:52:36.397  1897  2296 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.400  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:52:36.402  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.402  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.414  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:52:36.427  1897  3706 W system_server: Long monitor contention with owner Binder:1897_4 (2135) at java.lang.String com.android.server.am.ActivityManagerService.checkContentProviderAccess(java.lang.String, int)(ActivityManagerService.java:6492) waiters=2 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiver(android.app.IApplicationThread, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 113ms
+12-28 10:52:36.439  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.439  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.472  2625  2636 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 1553(152KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3276KB/6553KB, paused 11us total 202.717ms
+12-28 10:52:36.477  2057  2072 I ndroid.systemu: NativeAlloc concurrent copying GC freed 7759(437KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 6105KB/11MB, paused 12us total 229.128ms
+12-28 10:52:36.499  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:52:36.507  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.507  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.554  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.554  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.555  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:52:36.641  3131  3269 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-28 10:52:36.644  3131  3269 I AudioController: Created new AudioSource
+12-28 10:52:36.645  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:52:36.653  6348  6367 D UiDevice: Turning on screen.
+12-28 10:52:36.653  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:52:36.654  3131  6530 I MicroRecognitionRunner: Starting detection.
+12-28 10:52:36.654  3131  6530 I MultipleReaderAudioSrc: Using micInputStream
+12-28 10:52:36.655  3131  3613 I MicrophoneInputStream: mic_starting  SR : 16000 CC : 16 SO : 1999
+12-28 10:52:36.674  3131  3311 W LocationOracle: No location history returned by ContextManager
+12-28 10:52:36.681  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:36.681  1737  1737 E Layer   : [Surface(name=AppWindowToken{bf369e7 token=Token{fa67ba6 ActivityRecord{b9dd101 u0 com.krys006.medicationalarm/.MainActivity t18}}})/@0xc33e3e1 - animation-leash#0] No local sync point found
+12-28 10:52:36.685  1731  7801 I AudioFlinger: AudioFlinger's thread 0x701fdea15140 tid=7801 ready to run
+12-28 10:52:36.712  1897  2358 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.712  1897  2358 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.719  3131  3613 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:52:36.746  1897  3706 I AudioService.RecordingActivityMonitor: rec update riid:175 uid:10122 session:161 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:52:36.764  1897  2221 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:36.773  1897  2358 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:36.773  1897  2358 I system_server: Alloc concurrent copying GC freed 4595(550KB) AllocSpace objects, 6(120KB) LOS objects, 29% free, 11MB/16MB, paused 20us total 60.994ms
+12-28 10:52:36.773  1897  2221 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.243ms
+12-28 10:52:36.773  1897  2221 I system_server: Starting a blocking GC Alloc
+12-28 10:52:36.779  2044  7666 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10117):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2044). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-28 10:52:36.796  3131  6530 W SpeechLevelGenerator: Really low audio levels detected. The audio input may have issues.
+12-28 10:52:36.797  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:52:36.842  1897  3677 D skia    : libjpeg error 105 <  Ss=0, Se=63, Ah=0, Al=0> from Incomplete image data
+12-28 10:52:36.842  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1662976
+12-28 10:52:36.850  1897  6576 D HostConnection: HostConnection::get() New Host Connection established 0x7d3de54e48c0, tid 6576
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: exception when setting module id
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at rok.g(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at sdr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at scr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at sci.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at scl.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):28)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:36.859  2044  2538 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 10:52:36.890  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:36.909  1897  6576 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:36.918  1897  6576 D EGL_emulation: eglCreateContext: 0x7d3de54e8600: maj 3 min 0 rcv 3
+12-28 10:52:36.919  1897  6576 D EGL_emulation: eglMakeCurrent: 0x7d3de54e8600: ver 3 0 (tinfo 0x7d3df02fd960)
+12-28 10:52:36.955  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:36.959  2044  7803 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:36.967  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:36.967  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:36.975  2044  2044 I .gms.persisten: Alloc young concurrent copying GC freed 21842(1427KB) AllocSpace objects, 2(104KB) LOS objects, 36% free, 9524KB/14MB, paused 23us total 8.096ms
+12-28 10:52:36.981  2044  7808 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:52:36.981  2044  7803 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:36.983  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:36.983  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:36.985  2044  7809 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:36.991  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[hasObject=BySelector [PKG='\Qcom.android.settings\E']].
+12-28 10:52:36.991  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:37.000  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:37.022  2044  7809 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.022  2044  7810 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.022  2044  7805 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.034  2044  7666 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:52:37.038  2044  7812 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.040  2044  7805 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:52:37.040  2044  7805 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:37.040  2044  7805 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:37.042  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:37.047  2044  7808 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:52:37.047  2044  7808 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:52:37.049  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:37.049  2044  2044 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-28 10:52:37.049  2044  2044 I BeaconBle: BLE 'KK+' software access layer enabled [CONTEXT service_id=111 ]
+12-28 10:52:37.059  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:52:37.060  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:37.060  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:52:37.060  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:52:37.061  2044  7805 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:52:37.061  2044  7805 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:52:37.061  2044  7805 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:37.093  2044  7808 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:52:37.093  2044  7808 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:37.093  2044  7808 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:52:37.093  2044  7808 W LogUtils:
+12-28 10:52:37.093  2044  7808 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:52:37.093  2044  7808 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:52:37.093  2044  7803 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.094  2044  7812 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:37.646  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:37.904  1897  3706 D WificondControl: Scan result ready event
+12-28 10:52:38.928  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:39.651  6348  6367 I chatty  : uid=10146(com.krys006.medicationalarm) roidJUnitRunner identical 7 lines
+12-28 10:52:39.765  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:41.108  1897  5247 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:41.108  1897  5247 I chatty  : uid=1000(system) Binder:1897_1E identical 38 lines
+12-28 10:52:41.108  1897  5247 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:41.110  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.110  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.112  6626  6626 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@cd086f6
+12-28 10:52:41.112  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.112  1897  1926 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.112  1897  1919 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.113  1897  1921 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.114  1897  2135 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.137  1897  1922 I system_server: Alloc young concurrent copying GC freed 14343(815KB) AllocSpace objects, 6(248KB) LOS objects, 29% free, 11MB/16MB, paused 111us total 27.602ms
+12-28 10:52:41.138  1897  1922 E system_server: Invalid ID 0x00000000.
+12-28 10:52:41.139  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.189ms
+12-28 10:52:41.139  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.140  1897  1926 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.493ms
+12-28 10:52:41.140  1897  1926 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.140  1897  1919 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.585ms
+12-28 10:52:41.140  1897  1919 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.140  1897  1921 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.583ms
+12-28 10:52:41.140  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.140  1897  2135 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.862ms
+12-28 10:52:41.140  1897  2135 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.147  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:41.173  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.TopLevelNetworkEntryPreferenceController
+12-28 10:52:41.175  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:41.180  6626  6626 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:41.190  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController
+12-28 10:52:41.190  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.TopLevelBatteryPreferenceController
+12-28 10:52:41.190  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.TopLevelDisplayPreferenceController
+12-28 10:52:41.190  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.TopLevelStoragePreferenceController
+12-28 10:52:41.190  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.TopLevelLocationPreferenceController
+12-28 10:52:41.212  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.TopLevelSecurityEntryPreferenceController
+12-28 10:52:41.213  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accounts.TopLevelAccountEntryPreferenceController
+12-28 10:52:41.213  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TopLevelAccessibilityPreferenceController
+12-28 10:52:41.213  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.aboutphone.TopLevelAboutDevicePreferenceController
+12-28 10:52:41.213  6626  6626 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.support.SupportPreferenceController
+12-28 10:52:41.213  6626  6626 W InstrumentedPrefFrag: Screen title missing for fragment com.android.settings.homepage.TopLevelSettings
+12-28 10:52:41.216  3131  3269 I MicroDetector: Keeping mic open: false
+12-28 10:52:41.218  3131  3312 I DeviceStateChecker: DeviceStateChecker cancelled
+12-28 10:52:41.218  3131  3299 I AudioController: internalShutdown
+12-28 10:52:41.218  3131  3322 I MicroRecognitionRunner: Stopping hotword detection.
+12-28 10:52:41.219  2044  3420 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:41.219  2044  3420 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:41.248  3131  3299 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-28 10:52:41.248  3131  3299 E AudioSource: Stop listening is called on already closed AudioSource
+12-28 10:52:41.248  6626  6626 D AdaptiveHomepageIcon: Setting background color -15043608
+12-28 10:52:41.249  6626  6626 D TopLevelSettings: All preferences added, reporting fully drawn
+12-28 10:52:41.249  1897  1926 I ActivityTaskManager: Fully drawn com.android.settings/.homepage.SettingsHomepageActivity: +155ms
+12-28 10:52:41.251  6626  6626 D ConditionManager: Already listening to condition state changes, skipping monitor setup
+12-28 10:52:41.253  3131  6530 I MicroRecognitionRunner: Detection finished
+12-28 10:52:41.258  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:41.258  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:41.258  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:41.260  2044  3420 I .gms.persisten: Alloc young concurrent copying GC freed 23886(1467KB) AllocSpace objects, 2(104KB) LOS objects, 35% free, 9690KB/14MB, paused 12us total 40.819ms
+12-28 10:52:41.265  6626  7729 D ContextualCardLoader: Skipping - in legacy suggestion mode
+12-28 10:52:41.276  2470  7832 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:41.276  2470  7832 I Vision  : Checking for download completion for 277852 -- ocr
+12-28 10:52:41.279  6626  6626 D AvatarViewMixin: Feature disabled by config. Skipping
+12-28 10:52:41.280  1897  2029 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.280  1897  2029 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.280  1897  1923 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.286  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:41.291  6626  6626 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:41.308  1897  2221 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.309  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.311  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:41.327  1897  2029 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:41.327  1897  2029 I system_server: Alloc concurrent copying GC freed 4659(454KB) AllocSpace objects, 1(20KB) LOS objects, 29% free, 11MB/16MB, paused 17us total 47.225ms
+12-28 10:52:41.327  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:41.328  1897  1923 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 48.151ms
+12-28 10:52:41.328  1897  1923 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.328  1897  2221 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 20.644ms
+12-28 10:52:41.328  1897  2221 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.328  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 18.955ms
+12-28 10:52:41.328  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.344  6348  6367 D UiDevice: Searching for node with selector: BySelector [PKG='\Qcom.android.settings\E'].
+12-28 10:52:41.378  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:52:41.387  1897  2006 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.387  1897  2006 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.389  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:41.389  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.CellularDataConditionController$Receiver.onReceive(CellularDataConditionController.java:111)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0$LoadedApk$ReceiverDispatcher$Args(LoadedApk.java:1550)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.app.-$$Lambda$LoadedApk$ReceiverDispatcher$Args$_BumDX2UKsnxLVrE6UJsJZkotuA.run(Unknown Source:2)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.os.Handler.handleCallback(Handler.java:883)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:41.389  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:41.389  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.391  1897  1933 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.391  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:52:41.399  1897  2006 I system_server: Alloc young concurrent copying GC freed 2687(423KB) AllocSpace objects, 3(76KB) LOS objects, 29% free, 11MB/16MB, paused 16us total 11.778ms
+12-28 10:52:41.399  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.246ms
+12-28 10:52:41.399  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.399  1897  1933 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.779ms
+12-28 10:52:41.399  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.407  6626  6626 D ContextualCardManager: Total loading time = 142
+12-28 10:52:41.424  1664  1664 I netd    : trafficSwapActiveStatsMap() <45.64ms>
+12-28 10:52:41.424  1664  1664 I netd    : tetherGetStats() <0.41ms>
+12-28 10:52:41.426  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:41.426  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.426  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.431  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.431  1897  5148 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.432  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.434  1897  4755 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.435  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.440  1897  1937 I system_server: Alloc young concurrent copying GC freed 573(328KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 12us total 14.012ms
+12-28 10:52:41.440  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.027ms
+12-28 10:52:41.440  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.441  1897  5148 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 9.364ms
+12-28 10:52:41.441  1897  5148 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.442  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.120ms
+12-28 10:52:41.442  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.442  1897  4755 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.042ms
+12-28 10:52:41.442  1897  4755 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.442  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.855ms
+12-28 10:52:41.442  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.452  1664  7834 E ResolverController: No valid NAT64 prefix (101, <unspecified>/0)
+12-28 10:52:41.460  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:41.462  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:41.463  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:41.468  6626  7729 D BatteryInfo: time for getStats: 189ms
+12-28 10:52:41.468  6626  7729 D BatteryInfo: time for regular BatteryInfo: 0ms
+12-28 10:52:41.468  6626  7729 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:41.473  6626  6646 D EGL_emulation: eglMakeCurrent: 0x7d3df254cae0: ver 3 0 (tinfo 0x7d3ecd81e460)
+12-28 10:52:41.494  1664  1664 I netd    : trafficSwapActiveStatsMap() <34.88ms>
+12-28 10:52:41.494  1664  1664 I netd    : tetherGetStats() <0.20ms>
+12-28 10:52:41.503  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:41.503  6626  6626 D ConditionManager: Already listening to condition state changes, skipping monitor setup
+12-28 10:52:41.513  1897  5947 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.513  1897  5947 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.513  1897  5043 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.518  1897  1994 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.532  1897  1923 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.533  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:41.533  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:41.533  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:41.554  6626  6626 I chatty  : uid=1000(system) com.android.settings identical 1 line
+12-28 10:52:41.576  6626  6626 W ConditionManager: Failed to get displayable state for card, likely timeout. Skipping
+12-28 10:52:41.576  6626  6626 W ConditionManager: java.util.concurrent.TimeoutException
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at java.util.concurrent.FutureTask.get(FutureTask.java:206)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.getDisplayableCards(ConditionManager.java:73)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onConditionsChanged(ConditionContextualCardController.java:108)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.onConditionChanged(ConditionManager.java:138)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionManager.startMonitoringStateChange(ConditionManager.java:116)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.conditional.ConditionContextualCardController.onStart(ConditionContextualCardController.java:78)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardManager.onWindowFocusChanged(ContextualCardManager.java:279)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.ContextualCardsFragment.onWindowFocusChanged(ContextualCardsFragment.java:88)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.settings.homepage.contextualcards.FocusRecyclerView.onWindowFocusChanged(FocusRecyclerView.java:25)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.View.dispatchWindowFocusChanged(View.java:13688)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1480)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1484)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:2870)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl.access$1100(ViewRootImpl.java:142)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:4533)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-28 10:52:41.576  6626  6626 W ConditionManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-28 10:52:41.578  6626  6626 D BatteryInfo: time for callback: 0ms
+12-28 10:52:41.578  1897  1933 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.579  6626  6667 D BatteryTipLoader: BatteryInfoLoader post query: 0ms
+12-28 10:52:41.579  6626  6667 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:41.579  6626  6667 D BatteryTipLoader: BatteryInfoLoader.loadInBackground: 0ms
+12-28 10:52:41.590  1897  1926 I ActivityTaskManager: Displayed com.android.settings/.homepage.SettingsHomepageActivity: +409ms
+12-28 10:52:41.626  1897  2221 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.628  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.631  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.642  1897  3433 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.654  1897  3013 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:41.666  1897  5947 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:41.666  1897  5947 I system_server: Alloc concurrent copying GC freed 6124(594KB) AllocSpace objects, 4(400KB) LOS objects, 29% free, 11MB/16MB, paused 21us total 153.110ms
+12-28 10:52:41.666  1897  5043 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 153.055ms
+12-28 10:52:41.666  1897  5043 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.666  1897  1994 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 147.990ms
+12-28 10:52:41.666  1897  1994 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.666  1897  1923 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 134.515ms
+12-28 10:52:41.666  1897  1923 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.666  1897  1933 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 87.760ms
+12-28 10:52:41.666  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.667  1897  2221 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 41.071ms
+12-28 10:52:41.667  1897  2221 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.667  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 38.448ms
+12-28 10:52:41.667  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.667  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 36.307ms
+12-28 10:52:41.667  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.667  1897  3433 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 25.293ms
+12-28 10:52:41.667  1897  3433 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.667  1897  3013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.397ms
+12-28 10:52:41.667  1897  3013 I system_server: Starting a blocking GC Alloc
+12-28 10:52:41.668  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.DEFERRED_SETUP
+12-28 10:52:41.668  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.668  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.HIGH_PRIORITY
+12-28 10:52:41.673  2044  6168 W GLSUser : [AppCertManager] Failed to get security token.
+12-28 10:52:41.673  2044  6168 W GLSUser : java.io.IOException: Invalid scope
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at adiw.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):23)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at adiw.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at adiw.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):11)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at hwy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at hww.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):45)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at hwr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at hwu.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at gbi.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.673  2044  6168 W GLSUser : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:52:41.674  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.674  6668  6714 D SuggestionParser: Day 0 for com.android.settings.suggested.category.FIRST_IMPRESSION
+12-28 10:52:41.683  3131  3275 I PBSessionCacheImpl: Deleted sessionId[86704028299] from persistence.
+12-28 10:52:41.714  6626  7757 D SugstStatusProvider: Suggestion com.android.settings/com.android.settings.notification.ZenSuggestionActivity complete: true
+12-28 10:52:41.717  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:52:41.723  6668  7733 D CandidateSuggestionFilter: Suggestion state result Bundle[{candidate_is_complete=true}]
+12-28 10:52:41.723  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 29
+12-28 10:52:41.723  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.724  6668  6714 I chatty  : uid=10103(com.android.settings.intelligence) Binder:6668_4 identical 1 line
+12-28 10:52:41.726  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.726  6668  6714 D CandidateSuggestion: Metadata null or has no info about summary_uri
+12-28 10:52:41.727  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.728  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.730  6668  6714 I AccountEligibility: com.google.android.googlequicksearchbox/com.google.android.apps.gsa.speech.setupwizard.HotwordOptionalStep requires unavailable account type com.google
+12-28 10:52:41.730  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.730  6668  6714 I chatty  : uid=10103(com.android.settings.intelligence) Binder:6668_4 identical 1 line
+12-28 10:52:41.731  6668  6714 D CandidateSuggestionFilter: filterCandidates duration: 0
+12-28 10:52:41.731  6626  6667 D LegacySuggestCardCtrl: Loaded suggests: 1
+12-28 10:52:41.734  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:41.735  1897  1934 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:52:41.748  2044  6168 W GLSUser : [AppCertManager] IOException while requesting key:
+12-28 10:52:41.748  2044  6168 W GLSUser : java.io.IOException: Invalid device key response.
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at hwy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):49)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at hww.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):45)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at hwr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at hwu.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at gbi.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:52:41.748  2044  6168 W GLSUser : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:52:41.750  6626  6626 D ControllerRendererPool: Renderer is already there.
+12-28 10:52:41.804  1664  1664 I netd    : trafficSwapActiveStatsMap() <38.82ms>
+12-28 10:52:41.811  1664  1664 I netd    : tetherGetStats() <0.40ms>
+12-28 10:52:41.852  6626  6667 D BatteryTipLoader: BatteryInfoLoader post query: 24ms
+12-28 10:52:41.852  6626  6667 D BatteryInfo: time for getBatteryInfo: 0ms
+12-28 10:52:41.852  6626  6667 D BatteryTipLoader: BatteryInfoLoader.loadInBackground: 24ms
+12-28 10:52:42.345  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:52:42.345  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:52:42.381  1897  3856 I system_server: Alloc young concurrent copying GC freed 13199(727KB) AllocSpace objects, 3(228KB) LOS objects, 29% free, 11MB/16MB, paused 22us total 35.932ms
+12-28 10:52:42.681  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:42.683  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:42.699  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:46.694  2044  7803 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.694  2044  7803 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.695  2044  7809 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:46.695  2044  7836 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:46.696  2044  7808 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:46.697  2044  7810 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:52:46.698  2044  3626 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:46.715  2044  7803 I .gms.persisten: Alloc concurrent copying GC freed 63322(2998KB) AllocSpace objects, 2(104KB) LOS objects, 41% free, 8757KB/14MB, paused 10us total 20.559ms
+12-28 10:52:46.715  2044  7809 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 20.215ms
+12-28 10:52:46.715  2044  7809 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.716  2044  7836 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 20.900ms
+12-28 10:52:46.716  2044  7836 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.716  2044  7808 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 19.608ms
+12-28 10:52:46.716  2044  7808 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.716  2044  7810 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 19.118ms
+12-28 10:52:46.716  2044  7810 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:52:46.716  1897  3174 I system_server: Starting a blocking GC Alloc
+12-28 10:52:46.716  1897  3174 I system_server: Starting a blocking GC Alloc
+12-28 10:52:46.724  1897  2307 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:46.725  2044  7803 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:46.736  1897  3174 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:46.736  1897  3174 I system_server: Alloc concurrent copying GC freed 8483(660KB) AllocSpace objects, 7(332KB) LOS objects, 29% free, 11MB/16MB, paused 12us total 19.669ms
+12-28 10:52:46.736  1897  2307 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.101ms
+12-28 10:52:46.736  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:52:46.738  2044  7808 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-28 10:52:46.739  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:46.740  2044  2044 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-28 10:52:46.744  2044  7808 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:52:46.745  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:52:46.754  2044  3626 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:46.754  2044  7803 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:52:46.768  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:52:51.192  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:52:51.192  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:52:51.279  2470  7838 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:51.279  2470  7838 I Vision  : Checking for download completion for 287855 -- ocr
+12-28 10:52:51.685  3131  3269 I WorkerManager: dispose()
+12-28 10:52:51.686  3131  3269 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:52:51.743  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:52:54.003  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:54.005  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:54.125  2057  2057 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-28 10:52:54.126  2057  2057 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+12-28 10:52:54.133  2057  2057 W View    : requestLayout() improperly called by android.widget.Chronometer{cd7d9e2 V.ED..... ......ID 388,44-468,87 #1020208 android:id/chronometer} during layout: running second layout pass
+12-28 10:52:54.163  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:54.164  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:54.177  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:54.205  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:54.218  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:54.819  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/23-reminder.png
+12-28 10:52:54.844  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:54.858  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:54.858  7841  7841 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:54.865  7841  7841 D HostConnection: createUnique: call
+12-28 10:52:54.865  7841  7841 D HostConnection: HostConnection::get() New Host Connection established 0x79a0437175a0, tid 7841
+12-28 10:52:54.869  7841  7841 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:54.869  7841  7841 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:54.870  7841  7841 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:54.884  7841  7841 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:54.884  7841  7841 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:54.984  3261  7850 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/23-reminder.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:54.974  3261  3261 W IntentService[M: type=1400 audit(0.0:277): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:54.984  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:54.984  3261  3261 W IntentService[M: type=1400 audit(0.0:279): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:55.010  3261  7850 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/23-reminder.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/23-reminder.png
+12-28 10:52:55.027  3261  7850 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/23-reminder.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:54.984  3261  3261 W IntentService[M: type=1400 audit(0.0:280): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:55.046  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:55.047  1897  4352 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.047  1897  4352 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.048  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:55.054  1897  3174 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:55.054  1897  5045 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:55.054  1897  2179 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:55.060  1897  4352 I system_server: Alloc young concurrent copying GC freed 11320(714KB) AllocSpace objects, 1(20KB) LOS objects, 29% free, 11MB/16MB, paused 37us total 12.960ms
+12-28 10:52:55.060  1897  3174 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.512ms
+12-28 10:52:55.060  1897  3174 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.061  1897  5045 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.720ms
+12-28 10:52:55.061  1897  5045 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.061  1897  2179 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.771ms
+12-28 10:52:55.061  1897  2179 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.243  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:55.244  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:55.869  6348  6367 D UiDevice: Pressing home button.
+12-28 10:52:55.895  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,2400} canPanelBeCollapsed(): false
+12-28 10:52:55.896  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:55.896  1897  1919 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:52:55.896  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:55.933  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:55.953  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.953  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:52:55.966  1897  1933 I system_server: Alloc young concurrent copying GC freed 2628(419KB) AllocSpace objects, 1(20KB) LOS objects, 29% free, 11MB/16MB, paused 28us total 12.988ms
+12-28 10:52:56.006  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.010  6626  6626 D ControllerRendererPool: Controller is already there.
+12-28 10:52:56.010  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.013  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.014  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.015  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:52:56.024  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.031  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:56.032  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:52:56.099  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:56.099  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:56.099  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:56.100  1698  3314 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:56.138  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:56.148  3131  3269 W SessionLifecycleManager: Handover failed. Creating new session controller.
+12-28 10:52:56.154  2057  2057 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+12-28 10:52:56.172  6626  6646 D EGL_emulation: eglMakeCurrent: 0x7d3df254cae0: ver 3 0 (tinfo 0x7d3ecd81e460)
+12-28 10:52:56.174  6348  6367 I TestRunner: finished: remindsBeforeTheAlarmAndCanBeAnsweredThere(com.krys006.medicationalarm.PhoneTest)

@@ -1,0 +1,55 @@
+12-28 10:50:50.854  6348  6367 I TestRunner: started: savedDataSurvivesClosingTheApp(com.krys006.medicationalarm.PhoneTest)
+12-28 10:50:50.859  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:50:50.862  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@7f33514 in: DESTROYED
+12-28 10:50:50.867  2044  6764 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:50.867  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:50.867  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:50.880  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:50:50.880  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:50:50.898  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:50:50.908  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:50:50.912  2044  6764 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:50.912  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:50.913  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:50.917  6348  6367 D UiDevice: Turning on screen.
+12-28 10:50:50.917  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:50:50.931  2044  6588 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:50:50.942  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:50.944  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:50.948  2044  7085 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:50:50.948  2044  7085 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:50.948  2044  7085 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:50:50.948  2044  7085 W LogUtils:
+12-28 10:50:50.948  2044  7085 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:50:50.953  2044  7085 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:50:50.953  2044  6961 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:50.954  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:50.956  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:50.959  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:50.959  2044  6961 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:50.962  2044  6764 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:50.964  2044  7085 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:50:50.965  2044  7085 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:50:50.968  2044  2044 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-28 10:50:50.968  2044  2044 I BeaconBle: BLE 'KK+' software access layer enabled [CONTEXT service_id=111 ]
+12-28 10:50:50.969  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:50.976  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:50:50.977  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:50:50.978  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:50:50.978  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:50:51.288  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:50:51.288  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:50:51.327  1897  3856 I system_server: Alloc young concurrent copying GC freed 8149(714KB) AllocSpace objects, 7(140KB) LOS objects, 30% free, 11MB/16MB, paused 25us total 39.742ms
+12-28 10:50:51.471  1683  1683 W audio_hw_generic: Not supplying enough data to HAL, expected position 1257525 , only wrote 1222189
+12-28 10:50:51.623  6348  6367 D UiDevice: Pressing home button.
+12-28 10:50:51.680  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:50:51.749  6348  6367 I TestRunner: finished: savedDataSurvivesClosingTheApp(com.krys006.medicationalarm.PhoneTest)

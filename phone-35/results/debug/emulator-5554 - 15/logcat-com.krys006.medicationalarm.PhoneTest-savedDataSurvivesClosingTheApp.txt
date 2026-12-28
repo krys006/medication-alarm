@@ -1,0 +1,155 @@
+12-28 10:51:41.907  4244  4258 I TestRunner: started: savedDataSurvivesClosingTheApp(com.krys006.medicationalarm.PhoneTest)
+12-28 10:51:41.908  4244  4258 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:51:41.909   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:51:41.915  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-28 10:51:41.915  1168  2097 D OneSearchSuggestProvider: 	... 8 more
+12-28 10:51:41.916  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:41.916  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:41.916  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:41.919  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:41.919  1168  2097 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+12-28 10:51:41.921  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:41.921  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:41.924  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:41.924  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:41.924  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:41.924  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:41.924  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:41.924  1168  1618 D EGL_emulation: app_time_stats: avg=103.29ms min=25.57ms max=515.08ms count=10
+12-28 10:51:41.926  1583  1797 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-28 10:51:41.926  1583  1797 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:51:41.926  1583  1797 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:51:41.926  1583  1797 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:41.926  1583  1797 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:41.926  1583  1797 W A       : #getSuggestions failed
+12-28 10:51:41.926  1583  1797 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:51:41.926  1583  1797 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:51:41.926  1583  1797 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:51:41.926  1583  1797 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:41.926  1583  1797 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:41.926  1583  1797 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 10:51:41.927  1168  4870 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:41.931  4244  4258 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:51:41.931  4244  4258 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:51:41.962  1168  1168 D SearchTargetUtil: query= size=0
+12-28 10:51:41.965  4244  4258 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:51:41.981  4244  4258 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:51:42.003  4244  4258 D UiDevice: Turning on screen.
+12-28 10:51:42.004  4244  4258 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:51:42.081   366   366 I netd    : tetherGetStats() -> {[]} <0.36ms>
+12-28 10:51:42.094  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:42.094  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:42.094  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:42.094  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.094  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.094  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:42.094  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:42.095  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:42.095  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:42.095  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.095  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.095  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:42.099  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:42.100  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:42.100  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:42.101  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.101  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.101  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.101  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:42.111   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:42.111  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:42.111  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:42.111  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:42.111  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.112   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:42.115  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.115  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:42.116  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:42.116  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:42.116  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:42.116  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.116  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:42.116  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:42.116  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:42.116  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:42.119  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:42.120  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.120  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.120  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:42.120  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:42.130   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:42.131   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:42.957  4244  4258 D UiDevice: Pressing home button.
+12-28 10:51:42.989   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:51:42.990   919  1579 D KeyguardService: setOccluded(false)
+12-28 10:51:42.990   919  1579 D KeyguardViewMediator: setOccluded(false)
+12-28 10:51:42.991  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:51:42.991  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:51:42.992  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:51:42.992  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:51:42.995   919   919 D KeyguardViewMediator: handleSetOccluded(false)
+12-28 10:51:42.996   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:51:42.997  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:51:43.000   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:51:43.012  1168  1618 D EGL_emulation: app_time_stats: avg=217.54ms min=40.82ms max=629.98ms count=5
+12-28 10:51:43.016  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:43.016  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:43.016  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:43.016  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.016  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.016  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:43.016  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:43.017  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:43.017  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.017  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.017  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.017  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:43.018  4244  4258 I TestRunner: finished: savedDataSurvivesClosingTheApp(com.krys006.medicationalarm.PhoneTest)

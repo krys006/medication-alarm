@@ -1,0 +1,986 @@
+12-28 10:51:43.042  4244  4258 I TestRunner: started: ringsAgainForANewNotificationWhenUnanswered(com.krys006.medicationalarm.PhoneTest)
+12-28 10:51:43.047  4244  4258 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:51:43.083  4244  4258 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:51:43.083  4244  4258 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:51:43.099   497  4356 D BufferPoolAccessor2.0: bufferpool2 0x732d54156908 : 0(0 size) total buffers - 0(0 size) used buffers - 181/190 (recycle/alloc) - 9/372 (fetch/transfer)
+12-28 10:51:43.099   497  4356 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-28 10:51:43.100   505   915 D BufferPoolAccessor2.0: bufferpool2 0x7abbfca5d978 : 0(0 size) total buffers - 0(0 size) used buffers - 180/184 (recycle/alloc) - 5/180 (fetch/transfer)
+12-28 10:51:43.100   505   915 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 1
+12-28 10:51:43.101  4244  4258 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:51:43.107  1583  1902 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-28 10:51:43.107  1583  1902 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.jd(PG:29)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.a(PG:13)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.jd(PG:190)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.a(PG:13)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.jd(PG:26)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.a(PG:13)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.dw.c(PG:42)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.dw.a(PG:12)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.aj.jd(PG:99)
+12-28 10:51:43.107  1583  1902 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:43.107  1583  1902 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:43.107  1583  1902 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:43.107  1583  1902 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:43.108  1583  1902 W A       : #getSuggestions failed
+12-28 10:51:43.108  1583  1902 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.jd(PG:29)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.a(PG:13)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.jd(PG:190)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.a(PG:13)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.jd(PG:26)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.a(PG:13)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.dw.c(PG:42)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.dw.a(PG:12)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.aj.jd(PG:99)
+12-28 10:51:43.108  1583  1902 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:43.108  1583  1902 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:43.108  1583  1902 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:43.108  1583  1902 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 10:51:43.122  1168  4870 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:43.124  1168  1168 D SearchTargetUtil: query= size=0
+12-28 10:51:43.126  4244  4258 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:51:43.137  4244  4258 D UiDevice: Turning on screen.
+12-28 10:51:43.137  4244  4258 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:51:43.176  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:43.176  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:43.176  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:43.176  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.177  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.177  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:43.177  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:43.177  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:43.177  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:43.177  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.177  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:43.177  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:43.182  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:43.182  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:43.182  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:43.182  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.182  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.182  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:43.182  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:43.192   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:43.196   366   366 I netd    : tetherGetStats() -> {[]} <0.41ms>
+12-28 10:51:43.203   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:44.049  4244  4258 D UiDevice: Pressing home button.
+12-28 10:51:44.069   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:51:44.074   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:51:44.074   919  2511 D KeyguardService: setOccluded(false)
+12-28 10:51:44.075   919  2511 D KeyguardViewMediator: setOccluded(false)
+12-28 10:51:44.075   919   919 D KeyguardViewMediator: handleSetOccluded(false)
+12-28 10:51:44.075   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:51:44.075  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:51:44.077  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:51:44.077  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:51:44.077  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:51:44.082   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-28 10:51:44.083  1168  2097 D OneSearchSuggestProvider: 	... 8 more
+12-28 10:51:44.084  1168  2097 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+12-28 10:51:44.085  4244  4258 D UiDevice: Turning off screen.
+12-28 10:51:44.086  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:51:44.086  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:44.087  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:44.087  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:44.087  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:44.087  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:44.087  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:44.092  1583  1902 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-28 10:51:44.092  1583  1902 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.jd(PG:29)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.jd(PG:190)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.jd(PG:26)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.dw.c(PG:42)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.dw.a(PG:12)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.aj.jd(PG:99)
+12-28 10:51:44.092  1583  1902 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:44.092  1583  1902 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:44.092  1583  1902 W A       : #getSuggestions failed
+12-28 10:51:44.092  1583  1902 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.jd(PG:29)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.af.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.jd(PG:190)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ak.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.e.b.a(PG:14)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.m.a(PG:54)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.jd(PG:26)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.ah.a(PG:13)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.dw.c(PG:42)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.dw.a(PG:12)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.search.ab.b.e.aj.jd(PG:99)
+12-28 10:51:44.092  1583  1902 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:44.092  1583  1902 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:44.092  1583  1902 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:44.092  1583  1902 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 10:51:44.113  1168  4870 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:44.116  1168  1168 D SearchTargetUtil: query= size=0
+12-28 10:51:44.126  1168  1618 D EGL_emulation: app_time_stats: avg=278.50ms min=37.12ms max=663.58ms count=4
+12-28 10:51:44.127  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-28 10:51:44.129  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:51:44.135   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: NOTIFY_STARTED_GOING_TO_SLEEP
+12-28 10:51:44.139   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:51:44.139   919   919 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
+12-28 10:51:44.139   919  1036 D KeyguardTransitionRepository: (Internal) Setting current transition info: TransitionInfo(ownerName=FromGoneTransitionInteractor(Sleep transition triggered), from=GONE, to=DOZING, animated)
+12-28 10:51:44.156   919   919 I KeyguardTransitionRepository: STARTED transition: TransitionStep(from=GONE, to=DOZING, value=0.0, transitionState=STARTED, ownerName=FromGoneTransitionInteractor(Sleep transition triggered))
+12-28 10:51:44.161   919   919 I KeyguardTransitionRepository: FINISHED transition: TransitionStep(from=GONE, to=DOZING, value=1.0, transitionState=FINISHED, ownerName=FromGoneTransitionInteractor(Sleep transition triggered))
+12-28 10:51:44.200  1168  1618 D EGL_emulation: app_time_stats: avg=499.34ms min=3.14ms max=8305.85ms count=18
+12-28 10:51:44.254   564   619 E EGL_emulation: eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-28 10:51:44.254   564   619 E EGL_emulation: tid 619: eglQueryContext(2161): error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-28 10:51:44.279  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:44.485  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:44.485  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:44.485  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:44.485  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:44.485  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:44.813   402   402 I lights_service_exampl..: main::lights: Lights setting state for id=1 to color ff000000
+12-28 10:51:44.817   564   619 E Surface : freeAllBuffers: 1 buffers were freed while being dequeued!
+12-28 10:51:44.820   564   619 E Surface : getSlotFromBufferLocked: unknown buffer: 0x0
+12-28 10:51:44.829   919   919 D CentralSurfaces: !shouldBeKeyguard mStatusBarStateController.isKeyguardRequested() false keyguardForDozing false wakeAndUnlocking false isWakingAndOccluded false
+12-28 10:51:44.829   919   919 D CentralSurfaces: hideKeyguardImpl false
+12-28 10:51:44.902   366   366 I netd    : tetherGetStats() -> {[]} <0.29ms>
+12-28 10:51:44.904  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:51:44.904  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:51:44.906   435   435 D SurfaceFlinger: Setting power mode 0 on display 4619827259835644672
+12-28 10:51:44.907   435   435 D SurfaceFlinger: Finished setting power mode 0 on display 4619827259835644672
+12-28 10:51:44.914   564   655 W SurfaceControl: Invalid layer stack -1
+12-28 10:51:44.915   564   589 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: false
+12-28 10:51:44.918   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:44.920  1168  1168 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 10:51:44.923   564   686 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+12-28 10:51:44.923   564   686 I InputReader: Disabling virtio_input_multi_touch_1 (device 12) because the associated viewport is not active
+12-28 10:51:44.923   564   686 I InputReader: Device reconfigured: id=12, name='virtio_input_multi_touch_1', size 32768x32768, orientation Rotation0, mode DISABLED, display id 0
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.924   564   686 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:44.933  1168  1168 D BaseDepthController: setSurface:
+12-28 10:51:44.933  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:51:44.933  1168  1168 D BaseDepthController: 	mSurface: null
+12-28 10:51:44.933  1168  1168 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-28 10:51:44.933  1168  1168 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-28 10:51:44.933  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-28 10:51:44.933  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-28 10:51:44.933  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-28 10:51:44.934  1168  1168 D StatsLog: LAUNCHER_ONSTOP
+12-28 10:51:44.938   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: NOTIFY_FINISHED_GOING_TO_SLEEP
+12-28 10:51:44.938   919   919 D CentralSurfaces: !shouldBeKeyguard mStatusBarStateController.isKeyguardRequested() false keyguardForDozing false wakeAndUnlocking false isWakingAndOccluded false
+12-28 10:51:44.938   919   919 D CentralSurfaces: hideKeyguardImpl false
+12-28 10:51:44.939  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+12-28 10:51:44.940  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+12-28 10:51:44.940  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+12-28 10:51:44.941  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:361 SetScanParameters: in shim layer
+12-28 10:51:44.941  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+12-28 10:51:44.941  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+12-28 10:51:44.941  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+12-28 10:51:44.941  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+12-28 10:51:44.942  1268  1268 I NearbyDiscovery: FastPairDisplayObserver: STATE_ON -> STATE_OFF [CONTEXT service_id=265 ]
+12-28 10:51:44.944  1268  2813 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+12-28 10:51:44.944   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:44.945  1168  2097 D OneSearchSuggestProvider: Shut down the binder channel
+12-28 10:51:44.945  1168  1168 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-28 10:51:44.945  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-28 10:51:44.945  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:44.945  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-28 10:51:44.945  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:44.945  1268  2813 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-28 10:51:44.945  1268  2813 I NearbyDiscovery: FastPairScanner: Stopping scan, scan-mode=balanced [CONTEXT service_id=265 ]
+12-28 10:51:44.945  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:44.947  1168  1416 I IPCThreadState: oneway function results for code 2 on binder at 0x7a5f88a8b570 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-28 10:51:44.952   919   919 D DisplayRepository: combining enabled=[0], connectedExternalDisplayIds=[], ignored=[]
+12-28 10:51:44.956  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+12-28 10:51:44.956  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+12-28 10:51:44.956  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+12-28 10:51:44.958  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:44.959  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:44.959   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:44.959   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:44.960  1060  1241 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:173 Unregister: in shim layer, scanner_id:1
+12-28 10:51:44.963   919  1033 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_1
+12-28 10:51:44.965  1168  1168 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-28 10:51:44.965  1168  1168 D StateManager: 	at com.android.launcher3.Launcher.onScreenOnChanged(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:20)
+12-28 10:51:44.965  1168  1168 D StateManager: 	at com.android.launcher3.a0.onScreenOnChanged(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:3)
+12-28 10:51:44.965  1168  1168 D StateManager: 	at com.android.launcher3.util.ScreenOnTracker.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:3)
+12-28 10:51:44.967  1363  1756 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():123 onReceive() : Action = android.intent.action.SCREEN_OFF
+12-28 10:51:44.968  1363  1756 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():139 updateCountryInfo(), notifyAnyway = false
+12-28 10:51:44.968  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:51:44.973  1363  1363 I PeriodicTaskWorker: PeriodicTaskWorker.maybeScheduleOneTimeWork():149 Schedule PeriodicTask for only one time.
+12-28 10:51:44.973  1363  1363 W ModuleManager: ModuleManager.loadModule():473 Module gqr is not available
+12-28 10:51:44.973  1363  1363 I InputBundle: InputBundle.consumeEvent():880 Skip consuming an event as imeStatus is 0
+12-28 10:51:44.981   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+12-28 10:51:44.984  1268  2692 I ActivityScheduler: nextTriggerTime: 433465, in 223817ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 30000
+12-28 10:51:44.985  1268  2692 I ActivityScheduler: nextTriggerTime: 373465, in 163817ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 22500
+12-28 10:51:44.990  1268  2813 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+12-28 10:51:44.991  1268  2813 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_OFF, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+12-28 10:51:44.991  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:44.991  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:44.991  1268  2813 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-28 10:51:44.991  1268  2813 I NearbyDiscovery: FastPairController: onSystemStateChanged: skip due to flag disabled [CONTEXT service_id=265 ]
+12-28 10:51:44.995  1268  4022 I NearbySharing: Screen is locked [CONTEXT service_id=194 ]
+12-28 10:51:44.995  1268  4022 I NearbySharing: Stopping scanning because the screen is locked. [CONTEXT service_id=194 ]
+12-28 10:51:44.995  1268  4022 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-28 10:51:44.995  1268  4022 I NearbySharing: Stopping advertising because the screen is locked. [CONTEXT service_id=194 ]
+12-28 10:51:44.995  1268  4022 I NearbySharing: Stopping FastInitiation scanning because the screen is locked. [CONTEXT service_id=194 ]
+12-28 10:51:44.996  1268  4022 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
+12-28 10:51:44.996  1268  4022 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-28 10:51:45.020  1363  1656 I PeriodicTaskWorker: PeriodicTaskWorker.call():208 call()
+12-28 10:51:45.056  1363  1656 I putmethod.latin: Explicit concurrent mark compact GC freed 6148KB AllocSpace bytes, 31(65MB) LOS objects, 49% free, 12MB/24MB, paused 183us,734us total 35.229ms
+12-28 10:51:45.088  1363  1656 I PeriodicTaskWorker: PeriodicTaskWorker.reportResult():237 call() : Success in 68 ms
+12-28 10:51:45.091  1363  1789 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=22a146e5-5338-493a-ae8c-966d8e3ccbc3, tags={ com.google.android.apps.inputmethod.libs.latin5.PeriodicTaskWorker } ]
+12-28 10:51:48.390   564   839 D ConnectivityService: releasing NetworkRequest [ REQUEST id=135, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Forbidden: LOCAL_NETWORK Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-28 10:51:48.390   564   839 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-28 10:51:48.392   366   366 I netd    : networkSetPermissionForNetwork(101, 1) <2.46ms>
+12-28 10:51:48.404  1268  2692 I ActivityScheduler: nextTriggerTime: 388367, in 175300ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 22500
+12-28 10:51:48.762  1268  1268 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-28 10:51:50.013   366   366 I netd    : tetherGetStats() -> {[]} <0.23ms>
+12-28 10:51:50.018  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk' with 1 weak references
+12-28 10:51:50.018  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk' with 1 weak references
+12-28 10:51:50.018  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk' with 1 weak references
+12-28 10:51:50.018  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TelephonyProvider/TelephonyProvider.apk' with 1 weak references
+12-28 10:51:50.018  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TelephonyProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CalendarProvider/CalendarProvider.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GoogleExtShared/GoogleExtShared.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk' with 1 weak references
+12-28 10:51:50.019  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/HTMLViewer/HTMLViewer.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CompanionDeviceManager/CompanionDeviceManager.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProvider/DownloadProvider.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.mediaprovider/priv-app/MediaProviderGoogle@350820300/MediaProviderGoogle.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~YhRS30YUXzRVK8L-oT5SRg==/com.krys006.medicationalarm-oTnXajqPyfUoowYa3P0g4g==/base.apk' with 1 weak references
+12-28 10:51:50.020  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProviderUi/DownloadProviderUi.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/app/OsuLoginGoogle@350820300/OsuLoginGoogle.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PacProcessor/PacProcessor.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/SimAppDialog/SimAppDialog.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SimAppDialog__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.adservices/priv-app/AdServicesApkGoogle@350820260/AdServicesApkGoogle.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CertInstaller/CertInstaller.apk' with 1 weak references
+12-28 10:51:50.021  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Camera2/Camera2.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/EasterEgg/EasterEgg.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MtpService/MtpService.apk' with 1 weak references
+12-28 10:51:50.022  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@AE3A.240806.043/NfcNciApexGoogle.apk' with 1 weak references
+12-28 10:51:50.023  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Stk/Stk.apk' with 1 weak references
+12-28 10:51:50.023  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+12-28 10:51:50.023  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode2Button/NavigationBarMode2ButtonOverlay.apk' with 1 weak references
+12-28 10:51:50.023  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk' with 1 weak references
+12-28 10:51:50.023  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GooglePermissionController@350820360/GooglePermissionController.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/GooglePermissionControllerOverlay.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.btservices/app/BluetoothGoogle@342010060/BluetoothGoogle.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SettingsProvider/SettingsProvider.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/LargeScreenSettingsProviderOverlay.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PrintSpooler/PrintSpooler.apk' with 1 weak references
+12-28 10:51:50.024  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BasicDreams/BasicDreams.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/InputDevices/InputDevices.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.devicelock/priv-app/DeviceLockControllerGoogle@AE3A.240806.043/DeviceLockControllerGoogle.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/BuiltInPrintService__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle.apk' with 1 weak references
+12-28 10:51:50.025  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MusicFX/MusicFX.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Drive/Drive.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Maps/Maps.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationEmu01/DisplayCutoutEmulationEmu01Overlay.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/AvatarPickerGoogle/AvatarPickerGoogle.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/MarkupGoogle_v2/MarkupGoogle_v2.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.rkpd/priv-app/rkpdapp.google@350820300/rkpdapp.google.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Telecom/Telecom.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/Telecom__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/KeyChain/KeyChain.apk' with 1 weak references
+12-28 10:51:50.026  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6olbqB5IcE8rgmx8XB167A==/com.android.chrome-PynvIX5Fm2ilJX4Ufy7esg==/Chrome.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7-9FY07ihhMxON0fPPbs0Q==/com.google.android.trichromelibrary_636771938-ZboeHPsKD00dwkQFfcatLQ==/TrichromeLibrary.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PixelThemesStub/PixelThemesStub.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TagGoogle/TagGoogle.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CallLogBackup/CallLogBackup.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/NexusWallpapersStubPrebuilt2018/NexusWallpapersStubPrebuilt2018.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CarrierDefaultApp/CarrierDefaultApp.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CredentialManager/CredentialManager.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ProxyHandler/ProxyHandler.apk' with 1 weak references
+12-28 10:51:50.027  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GoogleSafetyCenterResources@350820360/GoogleSafetyCenterResources.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/IntentResolver/IntentResolver.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.tethering/priv-app/ServiceConnectivityResourcesGoogle@350820300/ServiceConnectivityResourcesGoogle.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/goldfish_overlay_connectivity_google.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SoundPicker/SoundPicker.apk' with 1 weak references
+12-28 10:51:50.028  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleTelemetryTvp/PrebuiltGoogleTelemetryTvp.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/DeviceDiagnostics__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleAdservicesTvp/PrebuiltGoogleAdservicesTvp.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@350820300/HealthConnectControllerGoogle.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/KidsSupervisionStub/KidsSupervisionStub.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/StorageManager/StorageManager.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/StorageManager__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.029  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BookmarkProvider/BookmarkProvider.apk' with 1 weak references
+12-28 10:51:50.030  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-28 10:51:50.030  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.030  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk' with 1 weak references
+12-28 10:51:50.030  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.uwb/priv-app/ServiceUwbResourcesGoogle@350820300/ServiceUwbResourcesGoogle.apk' with 1 weak references
+12-28 10:51:50.030  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/priv-app/ServiceWifiResourcesGoogle@350820300/ServiceWifiResourcesGoogle.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/ThemePicker/ThemePicker.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/OdadPrebuilt/OdadPrebuilt.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TeleService/TeleService.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Shell/Shell.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk' with 1 weak references
+12-28 10:51:50.031  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/FusedLocation/FusedLocation.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIEmulationPixel6/SystemUIEmulationPixel6Overlay.apk' with 1 weak references
+12-28 10:51:50.032  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+12-28 10:51:50.033  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BluetoothMidiService/BluetoothMidiService.apk' with 1 weak references
+12-28 10:51:50.033  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Traceur/Traceur.apk' with 1 weak references
+12-28 10:51:50.033  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@350820300/GoogleCellBroadcastApp.apk' with 1 weak references
+12-28 10:51:50.034  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ContactsProvider/ContactsProvider.apk' with 1 weak references
+12-28 10:51:50.034  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/ContactsProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-28 10:51:50.034  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-28 10:51:50.034  1398  1405 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleRestorePrebuilt-v526684/GoogleRestorePrebuilt-v526684.apk' with 1 weak references
+12-28 10:51:50.092  1665  4927 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-28 10:51:50.562  1665  1665 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 10:51:50.689  1665  1665 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-28 10:51:53.009  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.011  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.011  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.011  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.011  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.011  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.012  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.012  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.012  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.013  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.013  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.013  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.013  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.013  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.013  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.013  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:53.013   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:53.014  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:53.014  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:53.014   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:53.014  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:53.014  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:53.014  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.014  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.014  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.014  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:53.022  1475  2914 I MediaProvider: Filtering owner package name for com.krys006.medicationalarm, projection: null
+12-28 10:51:53.022  1475  2914 D MediaProvider: Constructed owner_package_name substitution: CASE WHEN owner_package_name IN () THEN owner_package_name ELSE NULL END AS owner_package_name
+12-28 10:51:53.023  1475  2914 W SQLiteQueryBuilder: Allowing abusive custom column: CASE WHEN owner_package_name IN () THEN owner_package_name ELSE NULL END AS owner_package_name
+12-28 10:51:53.025   366   366 I netd    : tetherGetStats() -> {[]} <0.29ms>
+12-28 10:51:53.025  1475  2914 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-28 10:51:53.026  1475  2914 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10209
+12-28 10:51:53.030   497  2519 D NuPlayerDriver: NuPlayerDriver(0x732d04159d10) created, clientPid(4244)
+12-28 10:51:53.030   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:53.032   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-28 10:51:53.032  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:53.032  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.032  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.032  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.032  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:53.032   497  2519 D MediaPlayerService: OMX service is not available
+12-28 10:51:53.036   497  4936 D GenericSource: FileSource remote
+12-28 10:51:53.043   497  4935 I GenericSource: start
+12-28 10:51:53.043   564   695 D FlashNotifController: alarm state changed: true
+12-28 10:51:53.043   564   695 D FlashNotifController: requestStartFlashNotification
+12-28 10:51:53.043   564   695 I FlashNotifController: startFlashNotification: type=2, tag=alarm
+12-28 10:51:53.043   564   695 D FlashNotifController: Flash notification is disabled
+12-28 10:51:53.046   497  4940 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-28 10:51:53.048   497  4940 I CCodec  : setting up 'default' as default (vendor) store
+12-28 10:51:53.049   497  4362 D BufferPoolAccessor2.0: bufferpool2 0x732d54156908 : 0(0 size) total buffers - 0(0 size) used buffers - 181/190 (recycle/alloc) - 9/372 (fetch/transfer)
+12-28 10:51:53.049   497  4362 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x732d54156908 cached: 0/0M, 0/0% in use; allocs: 190, 95% recycled; transfers: 372, 98% unfetched
+12-28 10:51:53.050   497  4940 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-28 10:51:53.050   497  4940 D CCodecConfig: read media type: audio/vorbis
+12-28 10:51:53.051   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-28 10:51:53.052   497  4940 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-28 10:51:53.053   564   655 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:51:53.054   497  4940 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-28 10:51:53.054   497  4940 D CCodecConfig: c2 config diff is Dict {
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-28 10:51:53.054   497  4940 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+12-28 10:51:53.054   497  4940 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-28 10:51:53.054   497  4940 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-28 10:51:53.054   497  4940 D CCodecConfig: }
+12-28 10:51:53.055   497  4940 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-28 10:51:53.056   497  4940 D CCodecConfig: no c2 equivalents for durationUs
+12-28 10:51:53.056   497  4940 D CCodecConfig: no c2 equivalents for csd-1
+12-28 10:51:53.056   497  4940 D CCodecConfig: no c2 equivalents for flags
+12-28 10:51:53.057   497  4940 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 256000
+12-28 10:51:53.057   497  4940 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+12-28 10:51:53.057   497  4940 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-28 10:51:53.057   497  4940 W Codec2Client: query -- param skipped: index = 1107298332.
+12-28 10:51:53.057   497  4940 D CCodec  : encoding statistics level = 0
+12-28 10:51:53.057   497  4940 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t bitrate = 256000
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t channel-count = 2
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t max-input-size = 32768
+12-28 10:51:53.057   497  4940 D CCodec  :   string mime = "audio/vorbis"
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t sample-rate = 44100
+12-28 10:51:53.057   497  4940 D CCodec  : }
+12-28 10:51:53.057   497  4940 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t channel-count = 2
+12-28 10:51:53.057   497  4940 D CCodec  :   string mime = "audio/raw"
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t sample-rate = 44100
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t channel-mask = 3
+12-28 10:51:53.057   497  4940 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-28 10:51:53.057   497  4940 D CCodec  : }
+12-28 10:51:53.057   497  4940 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-28 10:51:53.058   497  4940 I MediaCodec: MediaCodec will operate in async mode
+12-28 10:51:53.058   497  4939 D MediaCodec: keep callback message for reclaim
+12-28 10:51:53.059   497  4940 W Codec2Client: query -- param skipped: index = 1342179345.
+12-28 10:51:53.059   497  4940 W Codec2Client: query -- param skipped: index = 2415921170.
+12-28 10:51:53.060   497  4940 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
+12-28 10:51:53.060   505   531 D BufferPoolAccessor2.0: bufferpool2 0x7abbfca5d978 : 0(0 size) total buffers - 0(0 size) used buffers - 180/184 (recycle/alloc) - 5/180 (fetch/transfer)
+12-28 10:51:53.060   505   531 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7abbfca5d978 cached: 0/0M, 0/0% in use; allocs: 184, 98% recycled; transfers: 180, 97% unfetched
+12-28 10:51:53.061   497  4940 I CCodecBufferChannel: [c2.android.vorbis.decoder#756] Created output block pool with allocatorID 16 => poolID 44 - OK
+12-28 10:51:53.062   497  4940 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] Configured output block pool ids 44 => OK
+12-28 10:51:53.062   505   998 E Codec2-ComponentInterface: We have a failed config
+12-28 10:51:53.065   505  4941 D SimpleC2Component: Using output block pool with poolID 44 => got 44 - 0
+12-28 10:51:53.068  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=15, baseIntent=Intent { flg=0x10800000 cmp=com.krys006.medicationalarm/.alarm.AlarmActivity }
+12-28 10:51:53.071   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: NOTIFY_STARTED_WAKING_UP
+12-28 10:51:53.079   431   453 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+12-28 10:51:53.083   435   435 D SurfaceFlinger: Setting power mode 2 on display 4619827259835644672
+12-28 10:51:53.083   435   435 D SurfaceFlinger: Finished setting power mode 2 on display 4619827259835644672
+12-28 10:51:53.085   919   919 D CentralSurfaces: mShouldDelayWakeUpAnimation CLEARED
+12-28 10:51:53.086   919   919 D CentralSurfaces: !shouldBeKeyguard mStatusBarStateController.isKeyguardRequested() false keyguardForDozing false wakeAndUnlocking false isWakingAndOccluded false
+12-28 10:51:53.086   919   919 D CentralSurfaces: hideKeyguardImpl false
+12-28 10:51:53.086   431   657 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-28 10:51:53.091  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: PRE_ON_CREATE
+12-28 10:51:53.091   402   402 I lights_service_exampl..: main::lights: Lights setting state for id=1 to color ff666666
+12-28 10:51:53.094   497  4938 D AudioTrack: getTimestamp_l(20): device stall time corrected using current time 217757617870
+12-28 10:51:53.097  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: CREATED
+12-28 10:51:53.097  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: STARTED
+12-28 10:51:53.098  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: RESUMED
+12-28 10:51:53.103   564   589 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+12-28 10:51:53.104   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.106   564   686 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+12-28 10:51:53.106   564   686 I InputReader: Device reconfigured: id=12, name='virtio_input_multi_touch_1', size 1080x2400, orientation Rotation0, mode DIRECT, display id 0
+12-28 10:51:53.106   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:51:53.106   564   686 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.107   564   686 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-28 10:51:53.111   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.111  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: PAUSED
+12-28 10:51:53.112   564   589 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.113  1268  1268 I NearbyDiscovery: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=265 ]
+12-28 10:51:53.113  1268  2813 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_ON_FROM_DISPLAY_OBSERVER, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+12-28 10:51:53.113  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: RESUMED
+12-28 10:51:53.117  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:53.117  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:53.117  1268  2813 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON_FROM_DISPLAY_OBSERVER, intReq=false, scanning=false, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-28 10:51:53.117  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:53.117  1268  2813 I NearbyDiscovery: FastPairScanner: Start scanning internally, scan-mode=low-latency [CONTEXT service_id=265 ]
+12-28 10:51:53.117  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:53.120  4244  4244 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-28 10:51:53.120  1060  2510 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:166 RegisterScanner: in shim layer
+12-28 10:51:53.121  1268  2044 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+12-28 10:51:53.126   919  1050 D EGL_emulation: app_time_stats: avg=89197.08ms min=17894.80ms max=160499.34ms count=2
+12-28 10:51:53.128   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:53.133   919  1052 D KeyguardTransitionRepository: (Internal) Setting current transition info: TransitionInfo(ownerName=FromDozingTransitionInteractor, from=DOZING, to=GONE, animated)
+12-28 10:51:53.135  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.135  1268  2813 I NearbyDiscovery: FastPairScanner: Starting LOW_LATENCY_SCANNING scan for 6 seconds [CONTEXT service_id=265 ]
+12-28 10:51:53.137   919   919 I KeyguardTransitionRepository: STARTED transition: TransitionStep(from=DOZING, to=GONE, value=0.0, transitionState=STARTED, ownerName=FromDozingTransitionInteractor)
+12-28 10:51:53.139  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.139  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.139  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.139  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.139  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.139  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.139  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.139  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.139  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.139  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.139  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.139  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:53.140  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:53.142   919   919 I KeyguardTransitionRepository: FINISHED transition: TransitionStep(from=DOZING, to=GONE, value=1.0, transitionState=FINISHED, ownerName=FromDozingTransitionInteractor)
+12-28 10:51:53.142   919  1052 D ResourceTrimmer: Sending TRIM_MEMORY_UI_HIDDEN.
+12-28 10:51:53.149  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:279 ScanFilterEnable: in shim layer
+12-28 10:51:53.150  1168  1618 D EGL_emulation: app_time_stats: avg=1259.09ms min=5.02ms max=8308.82ms count=7
+12-28 10:51:53.152   919   919 D DisplayRepository: combining enabled=[0], connectedExternalDisplayIds=[], ignored=[]
+12-28 10:51:53.152   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:53.152  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:53.152  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.152  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.152  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.152  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:53.153  1363  1757 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():123 onReceive() : Action = android.intent.action.SCREEN_ON
+12-28 10:51:53.154  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+12-28 10:51:53.155  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+12-28 10:51:53.155  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:53.156  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+12-28 10:51:53.157  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+12-28 10:51:53.158  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+12-28 10:51:53.158  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+12-28 10:51:53.158  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+12-28 10:51:53.158  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:361 SetScanParameters: in shim layer
+12-28 10:51:53.158  1060  1245 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+12-28 10:51:53.158  1060  1189 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+12-28 10:51:53.159   919  1033 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_1
+12-28 10:51:53.164  1363  1757 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():139 updateCountryInfo(), notifyAnyway = false
+12-28 10:51:53.170   919  1050 D EGL_emulation: app_time_stats: avg=15040.91ms min=15040.91ms max=15040.91ms count=1
+12-28 10:51:53.172   919  1050 D EGL_emulation: app_time_stats: avg=89175.01ms min=17935.41ms max=160414.61ms count=2
+12-28 10:51:53.193  1268  2692 I ActivityScheduler: nextTriggerTime: 388367, in 170510ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 22500
+12-28 10:51:53.194  1268  2428 I NearbySharing: Screen is unlocked [CONTEXT service_id=194 ]
+12-28 10:51:53.194  1268  2428 I NearbySharing: Uwb feature is off. [CONTEXT service_id=194 ]
+12-28 10:51:53.194  1268  2428 I NearbySharing: Uwb feature is off. [CONTEXT service_id=194 ]
+12-28 10:51:53.195  1268  2428 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-28 10:51:53.197  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTime for your medicine\E']].
+12-28 10:51:53.197  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTime for your medicine\E'].
+12-28 10:51:53.199  1268  2428 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-28 10:51:53.199  1268  2428 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-28 10:51:53.199  1268  2813 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_ON [CONTEXT service_id=265 ]
+12-28 10:51:53.199  1268  2813 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_ON, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+12-28 10:51:53.199  1268  2813 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-28 10:51:53.199  1268  2813 D BluetoothAdapter: isLeEnabled(): ON
+12-28 10:51:53.199  1268  2813 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-28 10:51:53.200  1268  2813 I NearbyDiscovery: FastPairController: onSystemStateChanged: skip due to flag disabled [CONTEXT service_id=265 ]
+12-28 10:51:53.200  1268  2813 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.USER_PRESENT [CONTEXT service_id=265 ]
+12-28 10:51:53.200  1268  2813 I NearbyDiscovery: FastPairController: onSystemStateChanged: skip due to flag disabled [CONTEXT service_id=265 ]
+12-28 10:51:53.200  1268  2428 I NearbySharing: Stopping FastInitiation scanning because visibility is hidden. [CONTEXT service_id=194 ]
+12-28 10:51:53.201  1268  2428 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
+12-28 10:51:53.202  1268  2428 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-28 10:51:53.213  1665  1665 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 10:51:53.213  1665  1665 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.222  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:53.222  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:53.222  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:53.223  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:53.226  1511  1809 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-28 10:51:53.226  1511  1809 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-28 10:51:53.226  1268  2428 I Nearby  : Beginning attempt #1 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-28 10:51:53.226   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:53.228  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:53.230  1268  2428 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-28 10:51:53.230  1268  2428 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-28 10:51:53.231  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:53.233  1665  1665 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-28 10:51:53.233  1665  1665 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-28 10:51:53.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:53.234  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:53.248  1268  1268 I RCNIntentOperation: RCN is disabled on this network.
+12-28 10:51:53.255   564   586 W ziparchive: Unable to open '/data/app/~~YhRS30YUXzRVK8L-oT5SRg==/com.krys006.medicationalarm-oTnXajqPyfUoowYa3P0g4g==/base.dm': No such file or directory
+12-28 10:51:53.259   564   586 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.alarm.AlarmActivity for user 0: +204ms
+12-28 10:51:53.266   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.270   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.271   919  1240 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+12-28 10:51:53.271   919  1240 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+12-28 10:51:53.276   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.277   919  1240 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+12-28 10:51:53.278   919  1240 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+12-28 10:51:53.279   919   919 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-28 10:51:53.285   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.287   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+12-28 10:51:53.298   919   919 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+12-28 10:51:53.306   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:53.318   564   692 I ImeTracker: com.krys006.medicationalarm:196f7afe: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 10:51:53.319   564   692 I ImeTracker: com.krys006.medicationalarm:196f7afe: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 10:51:53.328  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.krys006.medicationalarm, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 10:51:53.329   919  2511 D KeyguardService: setOccluded(true)
+12-28 10:51:53.330  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-28 10:51:53.330   919  2511 D KeyguardViewMediator: setOccluded(true)
+12-28 10:51:53.331  1363  1363 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 10:51:53.370   919   919 D KeyguardViewMediator: handleSetOccluded(true)
+12-28 10:51:53.376   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:51:53.559   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@8c98acb
+12-28 10:51:53.570   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.570   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.570   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@764c154
+12-28 10:51:53.570   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3c618fd
+12-28 10:51:53.570   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@7a3e9f2
+12-28 10:51:53.570   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@53e8843
+12-28 10:51:53.571   919   919 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ff69ec0
+12-28 10:51:53.571   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.571   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.571   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.571   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.571   919   919 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-28 10:51:53.617  1511  1809 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-28 10:51:53.617  1511  1809 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-28 10:51:53.630  1526  1526 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-28 10:51:53.630   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.630   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.630   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.630   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.630   919   919 D DLObserver: onDockEvent mDockState = 0
+12-28 10:51:53.635   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(62)
+12-28 10:51:53.693   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:51:53.698   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.699   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.712   919  1240 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-28 10:51:53.730   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:51:53.737   919  1033 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-28 10:51:53.760   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:51:53.760   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:51:53.760   919  1033 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-28 10:51:53.861   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(12)
+12-28 10:51:54.169   431   542 D AudioFlinger: mixer(0x70c6587518e0) throttle end: throttle time(68)
+12-28 10:51:54.242  1526  1734 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-28 10:51:54.544  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E']].
+12-28 10:51:54.544  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSkip this dose\E'].
+12-28 10:51:54.709  1665  1665 I NearbySharing: SharingTileService destroyed [CONTEXT service_id=194 ]
+12-28 10:51:54.712   497  4940 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] buffers after EOS ignored (0 us)
+12-28 10:51:54.713   497  4940 D CCodecBufferChannel: [c2.android.vorbis.decoder#756] buffers after EOS ignored (0 us)
+12-28 10:51:54.973   497  4938 D AudioTrack: stop(20): called with 91283 frames delivered
+12-28 10:51:55.142  4244  4258 D UiObject2: Clicking on (787, 2195).
+12-28 10:51:55.142  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@18f76; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(639, 2169 - 935, 2222); boundsInWindow: Rect(639, 2169 - 935, 2222); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Skip this dose; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:51:55.211  4244  4258 W GestureController: Gestures took longer than expected (70ms >> 16ms), device might be in a busy state.
+12-28 10:51:55.223  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:55.223  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:55.223  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:55.223  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.223  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.223  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:55.231  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:55.231  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:55.231  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:55.231  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.231  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.231  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:55.231  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:55.231  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:55.232   366   366 I netd    : tetherGetStats() -> {[]} <1.29ms>
+12-28 10:51:55.234  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:55.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.234  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.234  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:55.238   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:55.245  4244  4244 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-28 10:51:55.245  4244  4244 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-28 10:51:55.247   564   695 D FlashNotifController: alarm state changed: false
+12-28 10:51:55.247   564   695 I FlashNotifController: stopFlashNotification: tag=alarm
+12-28 10:51:55.248   497  2429 D NuPlayerDriver: reset(0x732d04159d10) at state 5
+12-28 10:51:55.249   564  1917 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 20
+12-28 10:51:55.250   564  1917 D WifiNl80211Manager: Scan result ready event
+12-28 10:51:55.250   564  1917 D WifiNative: Scan result ready event
+12-28 10:51:55.254   497  4955 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:51:55.255   505   531 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:51:55.255   505   531 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-28 10:51:55.257   497  4935 D NuPlayerDriver: notifyResetComplete(0x732d04159d10)
+12-28 10:51:55.261   505   531 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7abbfca5fc28 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-28 10:51:55.262   497  2429 D AudioTrack: stop(20): called with 0 frames delivered
+12-28 10:51:55.270   564   832 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-28 10:51:55.290   919   919 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-28 10:51:55.332   919  1050 D EGL_emulation: app_time_stats: avg=216.33ms min=43.57ms max=1291.40ms count=9
+12-28 10:51:55.374   431   542 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-28 10:51:55.384   919  1050 D EGL_emulation: app_time_stats: avg=553.43ms min=93.37ms max=1450.49ms count=4
+12-28 10:51:55.458   431   542 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-28 10:51:55.522   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:51:55.523   919   919 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.back.domain.interactor.BackActionInteractor$callback$2@e217afc
+12-28 10:51:55.569  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:55.569  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:55.569  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:55.569  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.569  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.570  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:55.570  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:55.570  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:55.570  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:55.570  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.570  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:55.570  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:55.570  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:51:55.570  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:55.570  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:55.570  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.570  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.570  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:55.570  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:55.572   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:51:55.608   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3c618fd
+12-28 10:51:55.613   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@7a3e9f2
+12-28 10:51:55.614   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@53e8843
+12-28 10:51:55.615   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ff69ec0
+12-28 10:51:55.617   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@8c98acb
+12-28 10:51:55.621   919   919 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@764c154
+12-28 10:51:55.628   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:51:55.628   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:51:55.629   919  1033 D ControlsListingControllerImpl: Unsubscribing callback
+12-28 10:51:55.632   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:51:56.126  4244  4258 D UiDevice: Pressing home button.
+12-28 10:51:56.156   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:51:56.160   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:51:56.166  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.alarm.AlarmActivity@660f703 in: PAUSED
+12-28 10:51:56.167  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:51:56.168  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:51:56.171   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: 	... 8 more
+12-28 10:51:56.172  1168  2097 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@bcfd0db
+12-28 10:51:56.173  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:51:56.175   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:51:56.175  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-28 10:51:56.179  1583  1583 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-28 10:51:56.185  1168  1168 D BaseDepthController: setSurface:
+12-28 10:51:56.185  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:51:56.185  1168  1168 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xb32dc73
+12-28 10:51:56.246  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:51:56.248  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-28 10:51:56.253  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:51:56.253  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:51:56.253  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:56.253  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:51:56.253  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:51:56.254  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:51:56.266  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:51:56.267  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:56.267  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:56.267  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:51:56.267  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:51:56.295  3514  3560 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=61 ]
+12-28 10:51:56.295  3514  3608 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[15331585-6065]>Handler" thread_id=67 ]
+12-28 10:51:56.299  1268  1279 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-28 10:51:56.299  1268  1279 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-28 10:51:56.307  1583  1797 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-28 10:51:56.307  1583  1797 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:51:56.307  1583  1797 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:51:56.307  1583  1797 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:56.307  1583  1797 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:56.307  1583  1797 W A       : #getSuggestions failed
+12-28 10:51:56.307  1583  1797 W A       : java.util.NoSuchElementException: Expected at least one element
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.b.cs.a(PG:104)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.b.ch.jd(PG:11)
+12-28 10:51:56.307  1583  1797 W A       : 	at n.c.b.a.a.q(PG:12)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.d.am.x(PG:7)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.a.q(PG:14)
+12-28 10:51:56.307  1583  1797 W A       : 	at n.c.b.a.a.q(PG:36)
+12-28 10:51:56.307  1583  1797 W A       : 	at kotlinx.coroutines.bh.run(PG:112)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.apps.tiktok.tracing.fl.run(PG:24)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.x.run(PG:3)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-28 10:51:56.307  1583  1797 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:56.307  1583  1797 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-28 10:51:56.316  3514  3608 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=67 ]
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 10:51:56.316  1168  4958 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-28 10:51:56.376  1168  1168 D SearchTargetUtil: query= size=0
+12-28 10:51:56.378  1168  1168 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-28 10:51:56.378  1168  1168 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-28 10:51:56.378  1168  1168 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-28 10:51:56.378  1168  1168 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-28 10:51:56.391  4244  4258 I TestRunner: finished: ringsAgainForANewNotificationWhenUnanswered(com.krys006.medicationalarm.PhoneTest)

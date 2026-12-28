@@ -1,0 +1,911 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-12-28T10:53:13.559088651Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 17
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "testAlarmRings"
+    start_time {
+      seconds: 1798454976
+      nanos: 522000000
+    }
+    end_time {
+      seconds: 1798454992
+      nanos: 760000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-testAlarmRings.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "snoozeAndTookItEarlier"
+    start_time {
+      seconds: 1798454992
+      nanos: 960000000
+    }
+    end_time {
+      seconds: 1798455005
+      nanos: 724000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-snoozeAndTookItEarlier.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "opensFullScreenByItselfWhileAnotherAppIsInUse"
+    start_time {
+      seconds: 1798455005
+      nanos: 887000000
+    }
+    end_time {
+      seconds: 1798455025
+      nanos: 152000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-opensFullScreenByItselfWhileAnotherAppIsInUse.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "backupFileCanBeSavedAndRestored"
+    start_time {
+      seconds: 1798455025
+      nanos: 154000000
+    }
+    end_time {
+      seconds: 1798455038
+      nanos: 145000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-backupFileCanBeSavedAndRestored.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "alarmRingsOverTheLockScreenAndTakenStopsIt"
+    start_time {
+      seconds: 1798455038
+      nanos: 960000000
+    }
+    end_time {
+      seconds: 1798455051
+      nanos: 429000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-alarmRingsOverTheLockScreenAndTakenStopsIt.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "savedDataSurvivesClosingTheApp"
+    start_time {
+      seconds: 1798455051
+      nanos: 914000000
+    }
+    end_time {
+      seconds: 1798455052
+      nanos: 802000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-savedDataSurvivesClosingTheApp.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "ringsAgainForANewNotificationWhenUnanswered"
+    start_time {
+      seconds: 1798455052
+      nanos: 808000000
+    }
+    end_time {
+      seconds: 1798455065
+      nanos: 100000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-ringsAgainForANewNotificationWhenUnanswered.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "twoMedicinesAreAskedOneAfterTheOther"
+    start_time {
+      seconds: 1798455065
+      nanos: 333000000
+    }
+    end_time {
+      seconds: 1798455077
+      nanos: 129000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-twoMedicinesAreAskedOneAfterTheOther.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "firstRunThenAddingAMedicineSetsARealAlarm"
+    start_time {
+      seconds: 1798455077
+      nanos: 284000000
+    }
+    end_time {
+      seconds: 1798455092
+      nanos: 800000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-firstRunThenAddingAMedicineSetsARealAlarm.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "aLateDoseMovesTheRealAlarmAndShowsInHistory"
+    start_time {
+      seconds: 1798455093
+      nanos: 236000000
+    }
+    end_time {
+      seconds: 1798455104
+      nanos: 205000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-aLateDoseMovesTheRealAlarmAndShowsInHistory.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "everyPageWorksInBothThemes"
+    start_time {
+      seconds: 1798455104
+      nanos: 285000000
+    }
+    end_time {
+      seconds: 1798455133
+      nanos: 345000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-everyPageWorksInBothThemes.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "restartAndUpdateSetTheAlarmAgain"
+    start_time {
+      seconds: 1798455133
+      nanos: 983000000
+    }
+    end_time {
+      seconds: 1798455135
+      nanos: 410000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-restartAndUpdateSetTheAlarmAgain.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "withoutThatPermissionItStillRingsAsAPopUp"
+    start_time {
+      seconds: 1798455135
+      nanos: 412000000
+    }
+    end_time {
+      seconds: 1798455157
+      nanos: 306000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-withoutThatPermissionItStillRingsAsAPopUp.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "remindsBeforeTheAlarmAndCanBeAnsweredThere"
+    start_time {
+      seconds: 1798455157
+      nanos: 388000000
+    }
+    end_time {
+      seconds: 1798455177
+      nanos: 210000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-remindsBeforeTheAlarmAndCanBeAnsweredThere.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "PhoneTest"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "skippingKeepsTheTimesAndRemembersWhy"
+    start_time {
+      seconds: 1798455177
+      nanos: 314000000
+    }
+    end_time {
+      seconds: 1798455191
+      nanos: 148000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/logcat-com.krys006.medicationalarm.PhoneTest-skippingKeepsTheTimesAndRemembersWhy.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "RestartSteps"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "before"
+    start_time {
+      seconds: 1798455191
+      nanos: 358000000
+    }
+    end_time {
+      seconds: 1798455191
+      nanos: 359000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: IGNORED
+  error {
+    error_message: "org.junit.AssumptionViolatedException: got: <false>, expected: is <true>\nat org.junit.Assume.assumeThat(Assume.java:106)\nat org.junit.Assume.assumeTrue(Assume.java:50)\nat com.krys006.medicationalarm.RestartSteps.before(RestartSteps.kt:21)\n"
+    error_type: "org.junit.AssumptionViolatedException"
+    stack_trace: "org.junit.AssumptionViolatedException: got: <false>, expected: is <true>\nat org.junit.Assume.assumeThat(Assume.java:106)\nat org.junit.Assume.assumeTrue(Assume.java:50)\nat com.krys006.medicationalarm.RestartSteps.before(RestartSteps.kt:21)\n"
+  }
+}
+test_result {
+  test_case {
+    test_class: "RestartSteps"
+    test_package: "com.krys006.medicationalarm"
+    test_method: "after"
+    start_time {
+      seconds: 1798455191
+      nanos: 361000000
+    }
+    end_time {
+      seconds: 1798455191
+      nanos: 361000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: IGNORED
+  error {
+    error_message: "org.junit.AssumptionViolatedException: got: <false>, expected: is <true>\nat org.junit.Assume.assumeThat(Assume.java:106)\nat org.junit.Assume.assumeTrue(Assume.java:50)\nat com.krys006.medicationalarm.RestartSteps.after(RestartSteps.kt:31)\n"
+    error_type: "org.junit.AssumptionViolatedException"
+    stack_trace: "org.junit.AssumptionViolatedException: got: <false>, expected: is <true>\nat org.junit.Assume.assumeThat(Assume.java:106)\nat org.junit.Assume.assumeTrue(Assume.java:50)\nat com.krys006.medicationalarm.RestartSteps.after(RestartSteps.kt:31)\n"
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/medication-alarm/medication-alarm/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 10/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

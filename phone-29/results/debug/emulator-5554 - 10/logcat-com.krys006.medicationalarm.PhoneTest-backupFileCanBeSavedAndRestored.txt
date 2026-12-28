@@ -1,0 +1,786 @@
+12-28 10:50:24.064  6348  6367 I TestRunner: started: backupFileCanBeSavedAndRestored(com.krys006.medicationalarm.PhoneTest)
+12-28 10:50:24.065  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:50:24.065  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:50:24.115  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.115  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.177  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:50:24.180  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:50:24.181  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:24.182  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.182  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.234  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:50:24.262  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.262  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.269  2057  2072 I ndroid.systemu: NativeAlloc concurrent copying GC freed 4877(344KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5952KB/11MB, paused 13us total 238.917ms
+12-28 10:50:24.282  2044  6494 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10117):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2044). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: exception when setting module id
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):63)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at roo.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):71)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:50:24.282  2044  2538 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 10:50:24.286  2044  6697 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.292  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:50:24.296  3131  3311 I MicroRecognitionRunner: Starting detection.
+12-28 10:50:24.296  3131  3311 I MultipleReaderAudioSrc: Using micInputStream
+12-28 10:50:24.296  3131  3299 I MicrophoneInputStream: mic_starting  SR : 16000 CC : 16 SO : 1999
+12-28 10:50:24.312  6348  6367 D UiDevice: Turning on screen.
+12-28 10:50:24.312  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:50:24.350  1731  6759 I AudioFlinger: AudioFlinger's thread 0x701fde75d600 tid=6759 ready to run
+12-28 10:50:24.360  1897  2799 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.360  1897  2799 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.361  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:24.362  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:24.365  1897  1991 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.368  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:24.370  3131  3299 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:50:24.372  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E']].
+12-28 10:50:24.372  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:24.373  1897  3706 I AudioService.RecordingActivityMonitor: rec update riid:79 uid:10122 session:57 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:50:24.380  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.380  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.380  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.380  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.444  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:50:24.448  3131  3146 I earchbox:searc: Background young concurrent copying GC freed 18179(963KB) AllocSpace objects, 0(0B) LOS objects, 10% free, 8866KB/9921KB, paused 20us total 143.065ms
+12-28 10:50:24.455  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:50:24.455  1737  1737 E Layer   : [Surface(name=AppWindowToken{d8267fb token=Token{4c1158a ActivityRecord{824d3f5 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}}})/@0x6937343 - animation-leash#0] No local sync point found
+12-28 10:50:24.460  3131  3311 W SpeechLevelGenerator: Really low audio levels detected. The audio input may have issues.
+12-28 10:50:24.469  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:50:24.569  2044  6494 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:50:24.582  2044  6694 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.591  1897  5043 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.598  1897  1990 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.601  1897  3706 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.601  1897  1914 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.623  1897  2799 I system_server: Clamp target GC heap from 16MB to 16MB
+12-28 10:50:24.623  1897  2799 I system_server: Alloc concurrent copying GC freed 5467(634KB) AllocSpace objects, 7(140KB) LOS objects, 31% free, 10MB/16MB, paused 26us total 262.372ms
+12-28 10:50:24.625  1897  1991 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 260.011ms
+12-28 10:50:24.625  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.625  1897  5043 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 33.573ms
+12-28 10:50:24.625  1897  5043 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.625  1897  4755 W system_server: Long monitor contention with owner AlarmManager (1991) at void com.android.server.AlarmManagerService$AlarmThread.run()(AlarmManagerService.java:4023) waiters=0 in android.app.AlarmManager$AlarmClockInfo com.android.server.AlarmManagerService.getNextAlarmClockImpl(int) for 257ms
+12-28 10:50:24.628  1897  3013 W system_server: Long monitor contention with owner AlarmManager (1991) at void com.android.server.AlarmManagerService$AlarmThread.run()(AlarmManagerService.java:4023) waiters=2 in void com.android.server.AlarmManagerService$3.remove(android.app.PendingIntent, android.app.IAlarmListener) for 195ms
+12-28 10:50:24.633  1897  1990 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 34.310ms
+12-28 10:50:24.633  1897  1990 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.635  1897  3706 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 33.924ms
+12-28 10:50:24.635  1897  3706 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.635  1897  1914 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 34.356ms
+12-28 10:50:24.635  1897  1914 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.642  2044  6745 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:50:24.644  6626  6626 D ConditionManager: Not listening to condition state changes, skipping
+12-28 10:50:24.644  2044  6408 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.644  2044  6761 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.664  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:24.679  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:50:24.679  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:50:24.687  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:24.693  2044  6745 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:50:24.693  2044  6745 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:50:24.697  2044  2044 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-28 10:50:24.697  2044  2044 I BeaconBle: BLE 'KK+' software access layer enabled [CONTEXT service_id=111 ]
+12-28 10:50:24.707  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:24.714  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:50:24.714  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:50:24.715  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:50:24.726  2044  6696 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.726  2044  6588 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.727  2044  6588 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.735  2044  3331 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:24.735  2044  3331 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:24.741  2044  2044 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:24.759  2044  3331 I .gms.persisten: Alloc young concurrent copying GC freed 27636(1764KB) AllocSpace objects, 4(208KB) LOS objects, 41% free, 8412KB/13MB, paused 23us total 23.781ms
+12-28 10:50:24.759  2044  2044 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 17.485ms
+12-28 10:50:24.759  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:24.759  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:50:24.763  2044  6696 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-28 10:50:24.763  2044  6696 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-28 10:50:24.763  2044  6696 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+12-28 10:50:24.763  2044  6696 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.763  2044  6696 E cklt    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:50:24.767  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.767  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.769  1897  5045 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:24.777  1897  1996 I system_server: Alloc young concurrent copying GC freed 5517(497KB) AllocSpace objects, 1(20KB) LOS objects, 31% free, 11MB/16MB, paused 24us total 10.399ms
+12-28 10:50:24.777  1897  5045 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.018ms
+12-28 10:50:24.777  1897  5045 I system_server: Starting a blocking GC Alloc
+12-28 10:50:24.787  2044  6764 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:24.787  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:24.787  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.803  2044  6764 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:24.803  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:24.803  2044  6764 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.834  2044  6745 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:50:24.834  2044  6745 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:24.834  2044  6745 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:50:24.834  2044  6745 W LogUtils:
+12-28 10:50:24.834  2044  6745 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:50:24.834  2044  6745 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:50:24.835  2044  6694 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:24.836  2044  6696 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:25.100  1683  1824 W audio_hw_generic: Not supplying enough data to HAL, expected position 1156923 , only wrote 847402
+12-28 10:50:25.355  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:25.457  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:25.628  1897  4755 D WificondControl: Scan result ready event
+12-28 10:50:25.844  1666  1666 I Zygote  : Process 5280 exited due to signal 9 (Killed)
+12-28 10:50:25.881  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10145 pid 5280 in 95ms
+12-28 10:50:26.506  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.606  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.610  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.711  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.715  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.815  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.820  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.920  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:26.925  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.025  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.030  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.130  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.135  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.235  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.240  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.340  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.343  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.444  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:27.515  2470  6768 I Vision  : Requesting optional module download of ocr.
+12-28 10:50:27.540  2470  6768 I Vision  : Checking for download completion for 144115 -- ocr
+12-28 10:50:27.584  2470  6768 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-28 10:50:27.667  2044  5852 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:27.669  2044  5852 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:27.669  2044  5852 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:27.692  2044  5852 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:27.692  2044  5852 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:27.692  2044  5852 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:28.074  2044  5852 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.074  2044  5852 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.094  2044  3664 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.094  2044  6588 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.107  2044  6763 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.127  2044  5852 I .gms.persisten: Alloc concurrent copying GC freed 62037(3183KB) AllocSpace objects, 3(100KB) LOS objects, 42% free, 8447KB/14MB, paused 23us total 52.358ms
+12-28 10:50:28.132  2044  3664 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 38.100ms
+12-28 10:50:28.132  2044  3664 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.142  2044  6588 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 48.187ms
+12-28 10:50:28.142  2044  6588 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.147  2044  6763 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 40.262ms
+12-28 10:50:28.147  2044  6763 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.151  2470  3645 I TelephonySpam: TelephonySpamChimeraService - Running Telephony Spam Chimera Service
+12-28 10:50:28.167  1897  2014 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.167  1897  2014 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.218  1897  2014 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:50:28.218  1897  2014 I system_server: Alloc concurrent copying GC freed 11333(728KB) AllocSpace objects, 2(104KB) LOS objects, 30% free, 11MB/16MB, paused 19us total 51.373ms
+12-28 10:50:28.280  3131  3131 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-28 10:50:28.286  2508  2508 I PhenotypeUpdate: onReceive() urgent = false
+12-28 10:50:28.287  2044  2044 E BluetoothAdapter: Bluetooth binder is null
+12-28 10:50:28.297  1665  1665 D Zygote  : Forked child process 6772
+12-28 10:50:28.301  6772  6772 W .android.gms.u: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:50:28.306  1665  1665 D Zygote  : Forked child process 6790
+12-28 10:50:28.308  2044  5852 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(13, com.google.android.gms) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-28 10:50:28.308  6790  6790 W d.configupdate: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:50:28.316  6772  6772 I .android.gms.u: The ClassLoaderContext is a special shared library.
+12-28 10:50:28.319  6772  6772 I chatty  : uid=10117 com.google.android.gms.ui identical 2 lines
+12-28 10:50:28.320  6772  6772 I .android.gms.u: The ClassLoaderContext is a special shared library.
+12-28 10:50:28.324  6790  6790 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-28 10:50:28.324  6790  6790 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-28 10:50:28.324  6790  6790 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-28 10:50:28.324  6790  6790 I d.configupdate: The ClassLoaderContext is a special shared library.
+12-28 10:50:28.335  2044  3457 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.335  2044  3457 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.335  2044  5852 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.341  4423  6109 I Bugle   : BuglePhenotypeBroadcastReceiver.onReceive
+12-28 10:50:28.341  2044  4078 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.346  2044  2547 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.346  2044  3420 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.347  2044  2420 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.349  2044  3457 I .gms.persisten: Alloc young concurrent copying GC freed 59570(3067KB) AllocSpace objects, 11(312KB) LOS objects, 36% free, 9251KB/14MB, paused 9us total 14.714ms
+12-28 10:50:28.350  2044  5852 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 14.114ms
+12-28 10:50:28.350  2044  5852 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.350  2044  4078 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 8.450ms
+12-28 10:50:28.350  2044  4078 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.350  2044  2547 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.350  2044  3420 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.350  2044  2420 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.357  6772  6772 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+12-28 10:50:28.358  6772  6772 W ProviderHelper: Unknown dynamite feature providerinstaller
+12-28 10:50:28.358  6772  6772 I DynamiteModule: Considering local module providerinstaller:0 and remote module providerinstaller:0
+12-28 10:50:28.358  6772  6772 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+12-28 10:50:28.361  6772  6772 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-28 10:50:28.367  6772  6772 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 10:50:28.368  6772  6772 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-28 10:50:28.370  6772  6772 I Safeboot: Checking safeboot...
+12-28 10:50:28.370  6772  6772 I Safeboot: Not entering safeboot; wrong process.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+12-28 10:50:28.371  3131  3312 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+12-28 10:50:28.377  2044  6783 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-28 10:50:28.377  2044  6783 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-28 10:50:28.377  2044  6783 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-28 10:50:28.382  2470  6769 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 10:50:28.382  2470  3293 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-28 10:50:28.385  2470  6825 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-28 10:50:28.386  2470  6825 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-28 10:50:28.389  2044  6828 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-28 10:50:28.413  2044  5852 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.413  2044  5852 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.413  6772  6772 I bezb    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-28 10:50:28.421  3131  3310 I ModelDownloadListener: Schdedule model download
+12-28 10:50:28.426  3131  3310 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-28 10:50:28.426  3131  3131 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+12-28 10:50:28.430  3131  6529 I ModelDownloadController: requestHotwordModelUpdate modelType-OK_HEY_GOOGLE modelLocale-en-US
+12-28 10:50:28.431  3131  6529 I ModelDownloadController: We already downloaded model from given location.
+12-28 10:50:28.431  3131  6529 I ModelDownloadController: Model download failed
+12-28 10:50:28.433  2044  2420 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.435  2044  4078 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.437  2470  2776 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-28 10:50:28.438  2470  3223 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-28 10:50:28.438  2044  3457 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.442  2044  2547 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:28.452  2044  5852 I .gms.persisten: Alloc young concurrent copying GC freed 27494(1967KB) AllocSpace objects, 30(1612KB) LOS objects, 31% free, 10052KB/14MB, paused 8us total 39.043ms
+12-28 10:50:28.452  2044  2420 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 19.076ms
+12-28 10:50:28.452  2044  2420 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.452  2044  4078 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 17.829ms
+12-28 10:50:28.453  2044  4078 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.453  2044  3457 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 14.620ms
+12-28 10:50:28.453  2044  3457 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.453  2044  2547 I .gms.persisten: WaitForGcToComplete blocked Alloc on ProfileSaver for 11.254ms
+12-28 10:50:28.453  2044  2547 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:28.455  2470  3645 W Icing   : No valid account for uploading user actions
+12-28 10:50:28.471  2470  3223 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-28 10:50:28.483  2470  3645 I Icing   : Usage reports ok 3, Failed Usage reports 0, indexed 0, rejected 0
+12-28 10:50:28.484  2470  3645 W Icing   : No valid account for uploading user actions
+12-28 10:50:28.491  4423  4423 I BugleRcs: RcsAvailability: updating
+12-28 10:50:28.492  4423  6842 I BugleRcs: RcsAvailability: No minimum Cs.apk version is set, not checking Cs.apk version
+12-28 10:50:28.499  2470  3645 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-28 10:50:28.500  2470  3645 W Icing   : No valid account for uploading user actions
+12-28 10:50:28.502  2470  3645 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-28 10:50:28.505  4423  6843 I BugleRcs: MCCMNC is NOT RCS enabled
+12-28 10:50:28.505  4423  6843 I BugleRcs: Prod Fi device disabled - Not a Fi device
+12-28 10:50:28.505  4423  6842 I BugleRcs: RcsAvailability: config server url unavailable - Carrier is not RCS enabled
+12-28 10:50:28.681  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:28.781  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:28.786  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:28.807  1897  2307 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:28.807  1897  2307 I chatty  : uid=1000(system) Binder:1897_8 identical 38 lines
+12-28 10:50:28.807  1897  2307 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:28.808  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@e21b7b9
+12-28 10:50:28.839  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: PRE_ON_CREATE
+12-28 10:50:28.843  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: CREATED
+12-28 10:50:28.853  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:28.890  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:50:28.895  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: STARTED
+12-28 10:50:28.896  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: RESUMED
+12-28 10:50:28.895  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:28.936  3131  3269 I MicroDetector: Keeping mic open: false
+12-28 10:50:28.940  3131  3614 I MicroRecognitionRunner: Stopping hotword detection.
+12-28 10:50:28.940  3131  6530 I DeviceStateChecker: DeviceStateChecker cancelled
+12-28 10:50:28.941  3131  3613 I AudioController: internalShutdown
+12-28 10:50:28.943  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:28.945  1897  2358 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.945  1897  2358 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.947  1897  2033 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.947  1897  3677 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.952  1897  3013 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.952  3131  3613 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-28 10:50:28.952  3131  3613 E AudioSource: Stop listening is called on already closed AudioSource
+12-28 10:50:28.952  1897  4146 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.952  1897  2307 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.954  1897  5045 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:28.960  1897  2358 I system_server: Alloc young concurrent copying GC freed 11097(881KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 11MB/16MB, paused 22us total 15.274ms
+12-28 10:50:28.960  1897  2033 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.014ms
+12-28 10:50:28.960  1897  2033 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.960  1897  3677 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.932ms
+12-28 10:50:28.960  1897  3677 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.961  1897  3013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.607ms
+12-28 10:50:28.961  1897  3013 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.961  1897  4146 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.697ms
+12-28 10:50:28.961  1897  4146 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.961  1897  2307 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.613ms
+12-28 10:50:28.961  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.961  1897  5045 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.576ms
+12-28 10:50:28.961  1897  5045 I system_server: Starting a blocking GC Alloc
+12-28 10:50:28.972  3131  3311 I MicroRecognitionRunner: Detection finished
+12-28 10:50:29.014  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:29.019  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:29.019  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:50:29.019  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:29.021  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:29.022  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:29.027  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:29.131  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:50:29.138  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:50:29.146  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:50:29.208  6348  6359 I medicationalar: Background young concurrent copying GC freed 74279(3255KB) AllocSpace objects, 0(0B) LOS objects, 35% free, 5610KB/8751KB, paused 228us total 237.138ms
+12-28 10:50:29.248  1897  1926 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity: +444ms
+12-28 10:50:29.297  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:50:29.374  3131  3299 I PBSessionCacheImpl: Deleted sessionId[86704026976] from persistence.
+12-28 10:50:29.376  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:50:29.376  3131  3269 I chatty  : uid=10122(com.google.android.googlequicksearchbox) EventBus0 identical 1 line
+12-28 10:50:29.377  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:50:30.352  1897  1927 I system_server: Starting a blocking GC Alloc
+12-28 10:50:30.352  1897  1927 I system_server: Starting a blocking GC Alloc
+12-28 10:50:30.357  1897  1991 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:30.357  1897  1897 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:30.359  1897  1927 I system_server: Alloc young concurrent copying GC freed 3038(444KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 11MB/16MB, paused 16us total 7.388ms
+12-28 10:50:30.359  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:50:30.359  1897  1897 I system_server: Starting a blocking GC Alloc
+12-28 10:50:30.369  2044  3664 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:30.369  2044  3664 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:30.380  2044  6694 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:50:30.389  2044  3664 I .gms.persisten: Alloc concurrent copying GC freed 92861(4426KB) AllocSpace objects, 35(1388KB) LOS objects, 42% free, 8394KB/14MB, paused 9us total 19.884ms
+12-28 10:50:30.389  2044  6694 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 8.432ms
+12-28 10:50:30.389  2044  6694 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:30.441  2044  6694 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:30.441  2044  6694 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:30.441  2044  6694 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:30.458  2044  6694 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:50:30.458  2044  6694 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:30.458  2044  6694 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:30.460  6348  6367 D UiObject2: Clicking on (957, 2215).
+12-28 10:50:30.460  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@128a0; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(895, 2193 - 1019, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Settings; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:50:30.465  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:30.477  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:30.496  6348  6367 W GestureController: Gestures took longer than expected (36ms >> 16ms), device might be in a busy state.
+12-28 10:50:30.496  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave backup\E']].
+12-28 10:50:30.496  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave backup\E'].
+12-28 10:50:30.534  6348  6354 I medicationalar: Compiler allocated 4266KB to compile void com.krys006.medicationalarm.MainActivityKt.Root(com.krys006.medicationalarm.App, com.krys006.medicationalarm.domain.AppData, androidx.compose.runtime.Composer, int)
+12-28 10:50:30.605  2044  6694 I aopq    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-28 10:50:31.093  6348  6367 D UiObject2: Clicking on (311, 1718).
+12-28 10:50:31.093  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@12df4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(176, 1692 - 447, 1745); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Save backup; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:50:31.098  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:31.122  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:31.149  6348  6367 W GestureController: Gestures took longer than expected (56ms >> 16ms), device might be in a busy state.
+12-28 10:50:31.166  6348  6367 D UiDevice: Waiting 20000ms for SearchCondition[findObject=BySelector [TEXT='(?i)save', CLICKABLE='true']].
+12-28 10:50:31.166  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)save', CLICKABLE='true'].
+12-28 10:50:31.180  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: PAUSED
+12-28 10:50:31.180  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.180  1897  5045 I chatty  : uid=1000(system) Binder:1897_1C identical 18 lines
+12-28 10:50:31.180  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.203  1897  1922 E system_server: Invalid ID 0x00000000.
+12-28 10:50:31.221  1665  1665 D Zygote  : Forked child process 6856
+12-28 10:50:31.225  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:31.250  6348  6367 D UiDevice: Node not found with selector: BySelector [TEXT='(?i)save', CLICKABLE='true'].
+12-28 10:50:31.255  6856  6856 W oid.documentsu: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:50:31.262  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.263  1897  5045 I chatty  : uid=1000(system) Binder:1897_1C identical 28 lines
+12-28 10:50:31.263  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.269  6856  6856 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-28 10:50:31.269  6856  6856 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-28 10:50:31.269  6856  6856 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-28 10:50:31.278  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.278  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.281  1897  1921 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:31.283  6856  6856 I oid.documentsu: The ClassLoaderContext is a special shared library.
+12-28 10:50:31.286  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:31.294  1897  3856 I system_server: Alloc young concurrent copying GC freed 6483(548KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 24us total 15.951ms
+12-28 10:50:31.294  1897  1921 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.461ms
+12-28 10:50:31.294  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.295  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.661ms
+12-28 10:50:31.295  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.296  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.297  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:50:31.297  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:31.306  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:31.351  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)save', CLICKABLE='true'].
+12-28 10:50:31.367  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:50:31.411  1665  1665 D Zygote  : Forked child process 6877
+12-28 10:50:31.416  1737  1758 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-28 10:50:31.416  1737  1758 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-28 10:50:31.422  6877  6877 W droid.apps.doc: Unexpected CPU variant for X86 using defaults: x86_64
+12-28 10:50:31.424  6856  6886 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-28 10:50:31.432  6877  6877 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:50:31.437  6877  6877 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:50:31.440  6856  6886 W libc    : Unable to set property "qemu.gles" to "1": error code: 0x18
+12-28 10:50:31.443  6856  6886 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-28 10:50:31.443  6856  6886 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-28 10:50:31.448  6856  6886 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-28 10:50:31.450  6856  6856 D PickActivity: Created new state object: State{action=4, acceptMimes=[application/json], allowMultiple=false, localOnly=false, showDeviceStorageOption=true, showAdvanced=false, stack=DocumentStack{root=null, docStack=[], stackTouched=false}, dirConfigs={}, excludedAuthorities=[], openableOnly=false, sortModel=SortModel{dimensions={16908304=SortDimension{id=16908304, labelId=2131755268, dataType=0, sortCapability=0, defaultSortDirection=1, sortDirection=0, visibility=4}, 16908310=SortDimension{id=16908310, labelId=2131755262, dataType=0, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}, 2131296377=SortDimension{id=2131296377, labelId=2131755255, dataType=1, sortCapability=3, defaultSortDirection=2, sortDirection=0, visibility=0}, 2131296425=SortDimension{id=2131296425, labelId=2131755259, dataType=0, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}, 2131296571=SortDimension{id=2131296571, labelId=2131755265, dataType=1, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}}, defaultDimensionId=0, sortedDimension=null}}
+12-28 10:50:31.450  6856  6856 D DrawerController: Calculated drawer width:280.0
+12-28 10:50:31.453  6856  6856 D PickerActionHandler: Load last accessed stack.
+12-28 10:50:31.453  6856  6856 D PickerActionHandler: Attempting to load last used stack for calling package.
+12-28 10:50:31.475  6856  6856 D DocumentsApplication: OverlayManager.setEnabled() result: true
+12-28 10:50:31.500  6856  6884 D HostConnection: HostConnection::get() New Host Connection established 0x7d3e4004ac20, tid 6884
+12-28 10:50:31.512  6856  6884 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:50:31.537  6856  6884 D EGL_emulation: eglCreateContext: 0x7d3e4004af40: maj 3 min 0 rcv 3
+12-28 10:50:31.542  6856  6884 D EGL_emulation: eglMakeCurrent: 0x7d3e4004af40: ver 3 0 (tinfo 0x7d3e400be320)
+12-28 10:50:31.549  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:31.550  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:50:31.550  6856  6884 W Gralloc3: mapper 3.x is not supported
+12-28 10:50:31.550  6856  6884 D HostConnection: createUnique: call
+12-28 10:50:31.551  6856  6884 D HostConnection: HostConnection::get() New Host Connection established 0x7d3e4004a220, tid 6884
+12-28 10:50:31.551  6856  6884 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:50:31.573  6877  6906 I GAv4    : Google Analytics 17.7.78 is starting up. To enable debug logging on a device run:
+12-28 10:50:31.573  6877  6906 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 10:50:31.573  6877  6906 I GAv4    :   adb logcat -s GAv4
+12-28 10:50:31.576  6877  6909 W GAv4    : CampaignTrackingReceiver is not registered, not exported or is disabled. Installation campaign tracking is not possible. See http://goo.gl/8Rd3yj for instructions.
+12-28 10:50:31.582  6877  6877 W PrimesInit: Primes instant initialization
+12-28 10:50:31.582  6877  6912 W Primes  : background initialization
+12-28 10:50:31.584  6856  6884 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:50:31.584  6856  6884 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff609000 size 0x2000
+12-28 10:50:31.587  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:31.588  6856  6884 D EGL_emulation: eglMakeCurrent: 0x7d3e4004af40: ver 3 0 (tinfo 0x7d3e400be320)
+12-28 10:50:31.588  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:31.602  6877  6877 W FieldDefinition: [main] Ignoring isIndexed constraint as field also has uniqueness constraint (on just this field, and therefore SQLite will have to create an index on that. For field: czz$a@ac73e96
+12-28 10:50:31.641  6877  6877 E DocsApplication: [main] No default account found during application creation.
+12-28 10:50:31.645  6877  6877 W ComponentDiscovery: Application info not found.
+12-28 10:50:31.645  6877  6877 W ComponentDiscovery: Could not retrieve metadata, returning empty list of registrars.
+12-28 10:50:31.660  2044  2044 W SystemServiceRegistry: No service published for: persistent_data_block
+12-28 10:50:31.668  6877  6922 I droid.apps.doc: Starting a blocking GC Alloc
+12-28 10:50:31.668  6877  6922 I droid.apps.doc: Starting a blocking GC Alloc
+12-28 10:50:31.674  6877  6923 I droid.apps.doc: Waiting for a blocking GC Alloc
+12-28 10:50:31.677  6877  6910 I droid.apps.doc: Waiting for a blocking GC Alloc
+12-28 10:50:31.677  6856  6874 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:50:31.678  6856  6902 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:31.680  6877  6922 I droid.apps.doc: Alloc concurrent copying GC freed 18830(2327KB) AllocSpace objects, 7(140KB) LOS objects, 49% free, 2661KB/5323KB, paused 17us total 11.804ms
+12-28 10:50:31.680  2044  3457 E aoob    : Phenotype API error. Event # ccoz@ba2b07b2, EventCode: 32 [CONTEXT service_id=51 ]
+12-28 10:50:31.680  2044  3457 E aoob    : aonf: 29503
+12-28 10:50:31.680  2044  3457 E aoob    : 	at aopg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:31.680  2044  3457 E aoob    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: serviceID=51, operation=SetAppSpecificPropertiesOperationCall
+12-28 10:50:31.681  2044  3457 E AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:50:31.681  2044  3457 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:50:31.681  6877  6923 I droid.apps.doc: WaitForGcToComplete blocked Alloc on ClassLinker for 7.336ms
+12-28 10:50:31.681  6877  6923 I droid.apps.doc: Starting a blocking GC Alloc
+12-28 10:50:31.682  6877  6910 I droid.apps.doc: Starting a blocking GC Alloc
+12-28 10:50:31.683  6856  6883 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:31.954  1897  1926 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +797ms
+12-28 10:50:31.958  6856  6856 I ProvidersCache: Updating roots due to change at content://com.google.android.apps.docs.storage/root
+12-28 10:50:31.962  6856  6902 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:31.964  6856  6930 D LoadRootTask: Loading root: content://com.android.providers.downloads.documents/root/downloads
+12-28 10:50:31.974  6856  6856 D LoadRootTask: Loaded root: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-28 10:50:31.974  6856  6856 W ActionModeController: Tried to finish a null action mode.
+12-28 10:50:31.974  6856  6856 D DocumentStack: Root changed to: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-28 10:50:31.978  6856  6883 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-28 10:50:31.979  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.979  1897  1933 I system_server: Starting a blocking GC Alloc
+12-28 10:50:31.998  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:32.021  1897  1933 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:50:32.021  1897  1933 I system_server: Alloc concurrent copying GC freed 9952(787KB) AllocSpace objects, 3(124KB) LOS objects, 29% free, 11MB/16MB, paused 25us total 42.630ms
+12-28 10:50:32.022  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 23.441ms
+12-28 10:50:32.022  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.092  6856  6856 D DocumentStack: Adding doc to stack: DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:32.092  6856  6902 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:32.093  6856  6856 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:32.093  6856  6856 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:32.148  6856  6856 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:32.197  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: STOPPED
+12-28 10:50:32.210  6856  6856 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:32.211  6856  6856 I Model   : Updating model with new result set.
+12-28 10:50:32.211  6856  6856 D DirectoryFragment: Received model update. Loading=false
+12-28 10:50:32.830  6348  6367 D UiObject2: Clicking on (927, 2211).
+12-28 10:50:32.843  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:32.852  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:32.878  6348  6367 W GestureController: Gestures took longer than expected (48ms >> 16ms), device might be in a busy state.
+12-28 10:50:32.900  1731  1731 D AF::TrackHandle: OpPlayAudio: track:62 usage:13 not muted
+12-28 10:50:32.901  1897  2018 W AudioTrack: createTrack_l(640034342): AUDIO_OUTPUT_FLAG_FAST denied by server; frameCount 0 -> 4512
+12-28 10:50:32.902  1683  6442 W audio_hw_generic: Not supplying enough data to HAL, expected position 847405 , only wrote 847402
+12-28 10:50:32.958  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:32.958  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:32.958  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:32.958  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:32.958  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:32.958  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:32.958  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:32.958  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:32.958  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:32.958  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:32.962  1897  1927 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.962  1897  1927 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.964  1897  1897 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:32.964  1897  1937 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:32.965  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:32.971  1897  1927 I system_server: Alloc young concurrent copying GC freed 5541(531KB) AllocSpace objects, 2(104KB) LOS objects, 29% free, 11MB/16MB, paused 21us total 8.980ms
+12-28 10:50:32.971  1897  1897 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.966ms
+12-28 10:50:32.971  1897  1897 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.971  1897  1937 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.972ms
+12-28 10:50:32.971  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.971  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.985ms
+12-28 10:50:32.971  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:32.988  6856  6856 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/6]
+12-28 10:50:33.015  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.015  1897  2370 I chatty  : uid=1000(system) Binder:1897_9 identical 8 lines
+12-28 10:50:33.015  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.016  6856  6856 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:33.016  6856  6856 I Model   : Updating model with new result set.
+12-28 10:50:33.017  6856  6856 D DirectoryFragment: Received model update. Loading=false
+12-28 10:50:33.019  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.019  1897  2370 I chatty  : uid=1000(system) Binder:1897_9 identical 28 lines
+12-28 10:50:33.019  1897  2370 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.023  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: RESTARTED
+12-28 10:50:33.028  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: STARTED
+12-28 10:50:33.028  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: RESUMED
+12-28 10:50:33.030  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:33.049  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:33.049  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:50:33.061  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:33.066  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:33.067  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:33.078  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:50:33.122  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.123  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:50:33.123  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:33.124  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:33.139  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:33.153  1897  1994 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.153  1897  1994 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.154  1897  1937 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.154  1897  1919 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.154  1897  2307 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.162  1897  5045 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.162  1897  2370 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.165  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:33.178  1897  1994 I system_server: Alloc young concurrent copying GC freed 4061(491KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 26us total 24.366ms
+12-28 10:50:33.181  1897  1937 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.376ms
+12-28 10:50:33.181  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.181  1897  1919 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.425ms
+12-28 10:50:33.181  1897  1919 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.182  1897  2307 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.567ms
+12-28 10:50:33.182  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.182  1897  5045 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 19.625ms
+12-28 10:50:33.182  1897  5045 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.191  1897  2370 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 29.145ms
+12-28 10:50:33.191  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.194  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 28.612ms
+12-28 10:50:33.194  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.207  1665  1665 I Zygote  : Process 4929 exited due to signal 9 (Killed)
+12-28 10:50:33.234  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10141 pid 4929 in 85ms
+12-28 10:50:33.235  3261  6938 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///storage/emulated/0/Download/medication-alarm-backup-2026-12-28.json flg=0x1000010 cmp=com.android.providers.media/.MediaService }
+12-28 10:50:33.238  3261  6938 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///storage/emulated/0/Download/medication-alarm-backup-2026-12-28.json flg=0x1000010 cmp=com.android.providers.media/.MediaService }
+12-28 10:50:33.314  2044  3664 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:33.314  2044  3664 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:50:33.324  2044  3664 I .gms.persisten: Alloc young concurrent copying GC freed 83444(4665KB) AllocSpace objects, 0(0B) LOS objects, 38% free, 8883KB/14MB, paused 16us total 9.917ms
+12-28 10:50:33.358  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:33.358  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:33.401  6856  6884 D EGL_emulation: eglMakeCurrent: 0x7d3e4004af40: ver 3 0 (tinfo 0x7d3e400be320)
+12-28 10:50:33.410  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:33.410  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:33.410  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:33.410  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:33.410  6856  6856 D DirectoryLoader: Directory content updated.
+12-28 10:50:33.410  6856  6856 D ContentLock: run when unlock, is locked : false
+12-28 10:50:33.696  1897  4694 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.696  1897  4694 I system_server: Starting a blocking GC Alloc
+12-28 10:50:33.714  1666  1666 I Zygote  : Process 5693 exited due to signal 9 (Killed)
+12-28 10:50:33.717  1897  4694 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:50:33.717  1897  4694 I system_server: Alloc concurrent copying GC freed 9356(768KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 11MB/16MB, paused 14us total 20.376ms
+12-28 10:50:33.724  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10129 pid 5693 in 42ms
+12-28 10:50:34.378  6348  6367 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [TEXT='^\QLast backup: today\E.*$']].
+12-28 10:50:34.378  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\QLast backup: today\E.*$'].
+12-28 10:50:34.383  6348  6367 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Downloads, id=19, type=TYPE_APPLICATION, layer=1, bounds=Rect(0, 0 - 1080, 2400), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-28 10:50:34.390  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestore\E']].
+12-28 10:50:34.390  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:34.390  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestore\E'].
+12-28 10:50:34.396  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:34.433  6348  6367 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Downloads, id=19, type=TYPE_APPLICATION, layer=1, bounds=Rect(0, 0 - 1080, 2400), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-28 10:50:34.445  6348  6367 D UiObject2: Clicking on (769, 1718).
+12-28 10:50:34.445  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@12e32; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(689, 1692 - 849, 1745); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Restore; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:50:34.459  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:34.496  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:34.525  6348  6367 W GestureController: Gestures took longer than expected (80ms >> 16ms), device might be in a busy state.
+12-28 10:50:34.526  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestore a backup?\E']].
+12-28 10:50:34.527  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestore a backup?\E'].
+12-28 10:50:34.564  2044  6694 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:34.567  2044  6764 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:34.572  2044  6745 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-28 10:50:34.573  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:50:34.573  2044  2044 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-28 10:50:34.577  2044  6745 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:50:34.584  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:50:34.609  2044  6694 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:34.609  2044  6408 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:50:34.624  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:50:34.650  6877  6913 W DynamiteModule: Local module descriptor class for providerinstaller not found.
+12-28 10:50:34.650  2044  3661 W ProviderHelper: Unknown dynamite feature providerinstaller
+12-28 10:50:34.651  6877  6913 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+12-28 10:50:34.653  6877  6913 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:50:34.653  6877  6913 I chatty  : uid=10136(com.google.android.apps.docs) TaskSchedulerLo identical 1 line
+12-28 10:50:34.655  6877  6913 I droid.apps.doc: The ClassLoaderContext is a special shared library.
+12-28 10:50:34.657  6877  6913 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-28 10:50:34.662  6877  6913 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 10:50:34.663  6877  6913 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-28 10:50:35.173  6348  6367 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Downloads, id=19, type=TYPE_APPLICATION, layer=1, bounds=Rect(0, 0 - 1080, 2400), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-28 10:50:35.176  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QChoose file\E']].
+12-28 10:50:35.176  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QChoose file\E'].
+12-28 10:50:35.178  6348  6367 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Downloads, id=19, type=TYPE_APPLICATION, layer=1, bounds=Rect(0, 0 - 1080, 2400), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+12-28 10:50:35.180  6348  6367 D UiObject2: Clicking on (540, 2137).
+12-28 10:50:35.180  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1307f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(423, 2111 - 657, 2164); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Choose file; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:50:35.181  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:35.190  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:35.196  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.196  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.196  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.197  1897  6208 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.201  1897  2412 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.207  1897  1921 I system_server: Alloc young concurrent copying GC freed 7201(598KB) AllocSpace objects, 1(20KB) LOS objects, 30% free, 11MB/16MB, paused 23us total 11.525ms
+12-28 10:50:35.207  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.406ms
+12-28 10:50:35.207  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.207  1897  6208 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 10.205ms
+12-28 10:50:35.207  1897  6208 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.208  1897  2412 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.554ms
+12-28 10:50:35.208  1897  2412 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.215  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: PAUSED
+12-28 10:50:35.216  1897  6208 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:35.216  1897  6208 I chatty  : uid=1000(system) Binder:1897_20 identical 48 lines
+12-28 10:50:35.216  1897  6208 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:35.222  6856  6856 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@f32d06c
+12-28 10:50:35.223  6348  6367 W GestureController: Gestures took longer than expected (43ms >> 16ms), device might be in a busy state.
+12-28 10:50:35.223  6348  6367 D UiDevice: Waiting 20000ms for SearchCondition[findObject=BySelector [TEXT='^\Qmedication-alarm-backup\E.*$']].
+12-28 10:50:35.223  6348  6367 D UiDevice: Retrieving node with selector: BySelector [TEXT='^\Qmedication-alarm-backup\E.*$'].
+12-28 10:50:35.229  6856  6856 D PickActivity: Created new state object: State{action=3, acceptMimes=[*/*], allowMultiple=false, localOnly=false, showDeviceStorageOption=true, showAdvanced=false, stack=DocumentStack{root=null, docStack=[], stackTouched=false}, dirConfigs={}, excludedAuthorities=[], openableOnly=false, sortModel=SortModel{dimensions={16908304=SortDimension{id=16908304, labelId=2131755268, dataType=0, sortCapability=0, defaultSortDirection=1, sortDirection=0, visibility=4}, 16908310=SortDimension{id=16908310, labelId=2131755262, dataType=0, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}, 2131296377=SortDimension{id=2131296377, labelId=2131755255, dataType=1, sortCapability=3, defaultSortDirection=2, sortDirection=0, visibility=0}, 2131296425=SortDimension{id=2131296425, labelId=2131755259, dataType=0, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}, 2131296571=SortDimension{id=2131296571, labelId=2131755265, dataType=1, sortCapability=3, defaultSortDirection=1, sortDirection=0, visibility=0}}, defaultDimensionId=0, sortedDimension=null}}
+12-28 10:50:35.231  6856  6856 D DrawerController: Calculated drawer width:280.0
+12-28 10:50:35.254  6856  6856 D PickerActionHandler: Load last accessed stack.
+12-28 10:50:35.254  6856  6856 D PickerActionHandler: Attempting to load last used stack for calling package.
+12-28 10:50:35.256  6856  6883 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:35.259  6856  6947 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-28 10:50:35.313  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:35.320  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:35.328  6856  6884 D EGL_emulation: eglMakeCurrent: 0x7d3e4004af40: ver 3 0 (tinfo 0x7d3e400be320)
+12-28 10:50:35.344  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:35.360  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:35.361  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:50:35.361  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:35.363  1897  1926 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +166ms
+12-28 10:50:35.373  6856  6856 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-28 10:50:35.377  6856  6856 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:35.377  6856  6856 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:35.403  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:50:35.417  6856  6856 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:35.499  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: STOPPED
+12-28 10:50:35.516  6856  6856 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-28 10:50:35.516  6856  6856 I Model   : Updating model with new result set.
+12-28 10:50:35.516  6856  6856 D DirectoryFragment: Received model update. Loading=false
+12-28 10:50:35.531  1897  1920 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.531  1897  1920 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.534  1897  3013 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.534  1897  4694 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.543  1897  5947 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:35.549  1897  1920 I system_server: Alloc young concurrent copying GC freed 2160(394KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 11MB/16MB, paused 73us total 18.370ms
+12-28 10:50:35.549  1897  3013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.099ms
+12-28 10:50:35.549  1897  3013 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.549  1897  4694 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 15.191ms
+12-28 10:50:35.549  1897  4694 I system_server: Starting a blocking GC Alloc
+12-28 10:50:35.549  1897  5947 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 6.001ms
+12-28 10:50:35.549  1897  5947 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.035  1683  1683 W audio_hw_generic: Not supplying enough data to HAL, expected position 1121862 , only wrote 985551
+12-28 10:50:36.160  6348  6367 D UiObject2: Clicking on (346, 1038).
+12-28 10:50:36.161  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@35418; boundsInParent: Rect(0, 0 - 303, 51); boundsInScreen: Rect(195, 1013 - 498, 1064); packageName: com.android.documentsui; className: android.widget.TextView; text: medication-alarm-backup-2026-12-28.json; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: android:id/title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:50:36.173  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:36.183  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:50:36.185  6856  6856 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/6]
+12-28 10:50:36.185  1897  3013 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.187  1897  3013 I chatty  : uid=1000(system) Binder:1897_F identical 38 lines
+12-28 10:50:36.187  1897  3013 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.188  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: RESTARTED
+12-28 10:50:36.207  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: STARTED
+12-28 10:50:36.207  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: RESUMED
+12-28 10:50:36.210  6348  6367 W GestureController: Gestures took longer than expected (49ms >> 16ms), device might be in a busy state.
+12-28 10:50:36.230  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:36.264  1698  1698 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-28 10:50:36.264  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:36.271  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:50:36.311  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.312  1897  1922 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-28 10:50:36.312  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.350  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:36.353  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:36.367  1897  1929 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.367  1897  1929 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.375  1897  2004 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:36.376  6856  6884 D EGL_emulation: eglMakeCurrent: 0x7d3e4004af40: ver 3 0 (tinfo 0x7d3e400be320)
+12-28 10:50:36.394  1897  1926 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:36.398  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:50:36.406  1897  1929 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:50:36.406  1897  1929 I system_server: Alloc concurrent copying GC freed 4460(478KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 11MB/16MB, paused 21us total 39.142ms
+12-28 10:50:36.408  1897  2004 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 32.445ms
+12-28 10:50:36.408  1897  2004 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.411  1897  1926 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 16.850ms
+12-28 10:50:36.411  1897  1926 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.411  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestored. Your alarms are set.\E']].
+12-28 10:50:36.411  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QRestored. Your alarms are set.\E'].
+12-28 10:50:36.411  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.851ms
+12-28 10:50:36.411  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.423  1665  1665 I Zygote  : Process 5797 exited due to signal 9 (Killed)
+12-28 10:50:36.445  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 5797 in 37ms
+12-28 10:50:36.964  6348  6367 D UiDevice: Pressing home button.
+12-28 10:50:36.965  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:50:36.967  2057  2057 D KeyguardClockSwitch: Updating clock: 1050
+12-28 10:50:36.993  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.995  1897  1919 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:50:36.995  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:50:36.997  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... .......D 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:50:36.998  1897  2819 I system_server: Starting a blocking GC Alloc
+12-28 10:50:36.998  1897  2819 I system_server: Starting a blocking GC Alloc
+12-28 10:50:37.006  1897  2819 I system_server: Alloc young concurrent copying GC freed 2801(435KB) AllocSpace objects, 5(228KB) LOS objects, 30% free, 11MB/16MB, paused 25us total 7.843ms
+12-28 10:50:37.008  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@33f498 in: PAUSED
+12-28 10:50:37.037  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:37.048  1698  1698 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-28 10:50:37.060  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:50:37.061  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:50:37.104  6348  6367 I TestRunner: finished: backupFileCanBeSavedAndRestored(com.krys006.medicationalarm.PhoneTest)

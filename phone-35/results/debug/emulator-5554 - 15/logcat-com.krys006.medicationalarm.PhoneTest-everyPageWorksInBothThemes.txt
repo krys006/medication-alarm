@@ -1,0 +1,868 @@
+12-28 10:52:33.086  4244  4258 I TestRunner: started: everyPageWorksInBothThemes(com.krys006.medicationalarm.PhoneTest)
+12-28 10:52:33.087  4244  4258 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:52:33.099  4244  4258 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:52:33.099  4244  4258 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:52:33.102  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@864f8de in: DESTROYED
+12-28 10:52:33.102  4244  4244 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a87c718
+12-28 10:52:33.104   564   655 W InputManager-JNI: Input channel object 'b49b288 com.krys006.medicationalarm/com.krys006.medicationalarm.MainActivity (client)' was disposed without first being removed with the input manager!
+12-28 10:52:33.129  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=18
+12-28 10:52:33.129  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=18
+12-28 10:52:33.129  4244  4258 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:52:33.253  4244  4258 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:52:33.272  4244  4258 D UiDevice: Turning on screen.
+12-28 10:52:33.272  4244  4258 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:52:33.313   564  2493 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:52:33.324   919  1012 D SplashScreenView: Build android.window.SplashScreenView{bd64d8 V.E...... ......ID 0,0-0,0}
+12-28 10:52:33.324   919  1012 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-28 10:52:33.324   919  1012 D SplashScreenView: Branding: view: android.view.View{c6df031 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-28 10:52:33.327  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E']].
+12-28 10:52:33.328  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:33.329   366   413 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-28 10:52:33.331  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:52:33.331  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:52:33.335   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:52:33.338  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=19, baseIntent=Intent { flg=0x10008000 cmp=com.krys006.medicationalarm/.MainActivity }
+12-28 10:52:33.353  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: PRE_ON_CREATE
+12-28 10:52:33.369  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: CREATED
+12-28 10:52:33.382   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:33.389  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:33.389  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.389  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:33.389  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:33.389  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:33.392  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:33.392  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.392  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.392  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.392  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:33.402   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:33.438  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:33.438  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:33.438  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:33.438  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.438  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.439  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: STARTED
+12-28 10:52:33.440  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: RESUMED
+12-28 10:52:33.442  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:33.442  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:33.442  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:33.442  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:33.442  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.442  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:33.442  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:33.442  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:33.442  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:33.510  4244  4244 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-28 10:52:33.526  1168  1618 D EGL_emulation: app_time_stats: avg=136.01ms min=36.10ms max=453.40ms count=8
+12-28 10:52:33.533   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:33.555  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:33.555  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.555  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.555  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:33.555  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:33.568   564   655 W system_server: Long monitor contention with owner android.anim (590) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=0 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getRootTaskInfo(int, int) for 127ms
+12-28 10:52:33.681  1168  1168 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 10:52:33.682  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-28 10:52:33.741  1168  1618 D EGL_emulation: app_time_stats: avg=118.34ms min=22.08ms max=449.81ms count=10
+12-28 10:52:33.783   919  1050 D EGL_emulation: app_time_stats: avg=557.99ms min=73.79ms max=1042.19ms count=2
+12-28 10:52:33.785   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:33.803  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cc0; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.google.android.apps.nexuslauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-28 10:52:33.803  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:33.886  4244  4249 W medicationalarm: Suspending all threads took: 47.499ms
+12-28 10:52:33.894  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cc0; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.google.android.apps.nexuslauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-28 10:52:33.894  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:33.913   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:34.006  4244  4249 I medicationalarm: Background concurrent mark compact GC freed 6781KB AllocSpace bytes, 3(72KB) LOS objects, 49% free, 7616KB/14MB, paused 54.766ms,48.516ms total 439.455ms
+12-28 10:52:34.107  4244  4258 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:34.157  4244  4244 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-28 10:52:34.161   564   586 W ziparchive: Unable to open '/data/app/~~YhRS30YUXzRVK8L-oT5SRg==/com.krys006.medicationalarm-oTnXajqPyfUoowYa3P0g4g==/base.dm': No such file or directory
+12-28 10:52:34.162   564   586 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity for user 0: +848ms
+12-28 10:52:34.201  1168  1168 D BaseDepthController: setSurface:
+12-28 10:52:34.201  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:52:34.201  1168  1168 D BaseDepthController: 	mSurface: null
+12-28 10:52:34.201  1168  1168 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-28 10:52:34.201  1168  1168 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-28 10:52:34.201  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-28 10:52:34.201  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-28 10:52:34.201  1168  1168 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-28 10:52:34.201  1168  1168 D StatsLog: LAUNCHER_ONSTOP
+12-28 10:52:34.202  1168  1168 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-28 10:52:34.202  1168  2097 D OneSearchSuggestProvider: Shut down the binder channel
+12-28 10:52:34.205  4244  4281 I HWUI    : Davey! duration=788ms; Flags=1, FrameTimelineVsyncId=56958, IntendedVsync=258036657213, Vsync=258169990541, InputEventId=0, HandleInputStart=258172469359, AnimationStart=258172470421, PerformTraversalsStart=258172470932, DrawStart=258712878704, FrameDeadline=258053323879, FrameInterval=258172320491, FrameStartTime=16666666, SyncQueued=258765981117, SyncStart=258768920974, IssueDrawCommandsStart=258768976197, SwapBuffers=258792216767, FrameCompleted=258827652297, DequeueBufferDuration=2824, QueueBufferDuration=423030, GpuCompleted=258827652297, SwapBuffersCompleted=258819280682, DisplayPresentTime=0, CommandSubmissionCompleted=258792216767,
+12-28 10:52:34.211   919  1009 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@2ca6333
+12-28 10:52:34.212   564  1644 W InputManager-JNI: Input channel object '96735b5 Splash Screen com.krys006.medicationalarm (client)' was disposed without first being removed with the input manager!
+12-28 10:52:34.214  1168  4372 I IPCThreadState: oneway function results for code 2 on binder at 0x7a5f88a6d1e0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-28 10:52:34.215  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:34.215   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:34.227   564   692 I ImeTracker: com.krys006.medicationalarm:c3744af3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 10:52:34.227   564   692 I ImeTracker: com.krys006.medicationalarm:c3744af3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 10:52:34.236  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-28 10:52:34.237  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:52:34.237  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.krys006.medicationalarm, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 10:52:34.238  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-28 10:52:34.239  1363  1363 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 10:52:35.452  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/10-today-light.png
+12-28 10:52:35.507  5202  5202 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:35.507  5202  5202 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:35.516   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:35.516  5202  5205 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:35.697   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:35.699   564  2493 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:35.701   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:35.702  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:35.710  4244  4258 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QVitamin D at\E.*$'].
+12-28 10:52:35.704  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:317): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:35.708  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:318): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:35.717  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/10-today-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/10-today-light.png
+12-28 10:52:35.718  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:35.719  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:35.708  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:319): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:35.708  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:320): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:35.708  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:321): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:35.735  4244  4258 D UiObject2: Clicking on (540, 1834).
+12-28 10:52:35.736  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7f7aa3; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1745 - 985, 1924); boundsInWindow: Rect(95, 1745 - 985, 1924); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Vitamin D at 11:58 PM; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:35.777  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:35.777  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:35.789  4244  4258 W GestureController: Gestures took longer than expected (53ms >> 16ms), device might be in a busy state.
+12-28 10:52:35.789  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E']].
+12-28 10:52:35.789  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E'].
+12-28 10:52:35.821  4244  4304 D EGL_emulation: app_time_stats: avg=832.96ms min=596.13ms max=1069.79ms count=2
+12-28 10:52:37.127  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/11-double-light.png
+12-28 10:52:37.181  5210  5210 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:37.181  5210  5210 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:37.194   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:37.195  5210  5213 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:37.373   564  2493 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:37.375   564  1644 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:37.378   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:37.379  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:37.376  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:328): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:37.390  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E']].
+12-28 10:52:37.390  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E'].
+12-28 10:52:37.390  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/11-double-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/11-double-light.png
+12-28 10:52:37.380  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:329): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:37.391  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:37.392  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:37.380  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:330): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:37.396  4244  4258 D UiObject2: Clicking on (540, 2027).
+12-28 10:52:37.396  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@29226; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(345, 2001 - 735, 2054); boundsInWindow: Rect(345, 2001 - 735, 2054); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Wait for the alarm; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:37.380  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:331): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:37.380  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:332): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:37.436  4244  4258 W GestureController: Gestures took longer than expected (40ms >> 16ms), device might be in a busy state.
+12-28 10:52:37.437  4244  4258 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QAmoxicillin at\E.*$'].
+12-28 10:52:37.450  4244  4304 D EGL_emulation: app_time_stats: avg=322.68ms min=33.47ms max=1432.23ms count=5
+12-28 10:52:38.040  4244  4258 D UiObject2: Clicking on (540, 1470).
+12-28 10:52:38.040  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7f78d2; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1381 - 985, 1560); boundsInWindow: Rect(95, 1381 - 985, 1560); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Amoxicillin at 9:52 AM; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:38.114  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:38.114  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:38.116  4244  4258 W GestureController: Gestures took longer than expected (75ms >> 16ms), device might be in a busy state.
+12-28 10:52:38.116  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E']].
+12-28 10:52:38.117  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E'].
+12-28 10:52:38.190  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E']].
+12-28 10:52:38.190  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E'].
+12-28 10:52:38.311  4244  4258 D UiObject2: Clicking on (540, 2027).
+12-28 10:52:38.311  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2935c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(465, 2001 - 615, 2054); boundsInWindow: Rect(465, 2001 - 615, 2054); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Keep it; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:38.421  4244  4258 W GestureController: Gestures took longer than expected (109ms >> 16ms), device might be in a busy state.
+12-28 10:52:38.422  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E']].
+12-28 10:52:38.422  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E'].
+12-28 10:52:38.422  1363  1656 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():140 shutdownVoiceInternal()
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 1ms
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:38.937   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={20142} in 1ms
+12-28 10:52:38.957  4244  4258 D UiObject2: Clicking on (337, 2278).
+12-28 10:52:38.958  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@29017; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(268, 2256 - 407, 2301); boundsInWindow: Rect(268, 2256 - 407, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Calendar; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:39.020  4244  4258 W GestureController: Gestures took longer than expected (62ms >> 16ms), device might be in a busy state.
+12-28 10:52:39.021  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:39.021  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:39.037  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:39.037  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:39.077  4244  4304 D EGL_emulation: app_time_stats: avg=200.58ms min=39.98ms max=646.06ms count=8
+12-28 10:52:39.216   366   413 I netd    : tetherGetStats() -> {[]} <0.55ms>
+12-28 10:52:39.810  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/12-calendar-light.png
+12-28 10:52:39.862  5218  5218 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:39.863  5218  5218 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:39.878   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:39.878  5218  5221 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:40.060   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:40.062   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:40.064   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:40.065  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:40.067  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/12-calendar-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/12-calendar-light.png
+12-28 10:52:40.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:339): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:40.073  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 7ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:40.074  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:40.076  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E']].
+12-28 10:52:40.076  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E'].
+12-28 10:52:40.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:340): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:40.081  4244  4258 D UiObject2: Clicking on (781, 255).
+12-28 10:52:40.081  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@29454; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(712, 227 - 850, 283); boundsInWindow: Rect(712, 227 - 850, 283); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: History; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:40.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:341): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:40.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:342): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:40.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:343): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:40.123  4244  4304 D EGL_emulation: app_time_stats: avg=251.86ms min=13.93ms max=928.23ms count=4
+12-28 10:52:40.160  4244  4258 W GestureController: Gestures took longer than expected (78ms >> 16ms), device might be in a busy state.
+12-28 10:52:40.163  4244  4258 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [DESC='^\QLate, \E.*$']].
+12-28 10:52:40.164  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='^\QLate, \E.*$'].
+12-28 10:52:40.962  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/17-history-light.png
+12-28 10:52:41.016  5226  5226 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:41.016  5226  5226 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:41.027   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:41.027  5226  5229 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:41.214   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:41.215   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:41.219   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:41.220  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:41.233  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E']].
+12-28 10:52:41.234  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E'].
+12-28 10:52:41.236  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/17-history-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/17-history-light.png
+12-28 10:52:41.240  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 4ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:41.220  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:350): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:41.247  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:41.232  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:351): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:41.249  4244  4258 D UiObject2: Clicking on (299, 255).
+12-28 10:52:41.249  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2a909; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(239, 227 - 360, 283); boundsInWindow: Rect(239, 227 - 360, 283); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Month; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:41.232  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:352): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:41.232  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:353): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:41.232  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:354): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:41.308  4244  4258 W GestureController: Gestures took longer than expected (60ms >> 16ms), device might be in a busy state.
+12-28 10:52:41.309  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:41.309  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:41.359  4244  4304 D EGL_emulation: app_time_stats: avg=407.11ms min=39.49ms max=1114.50ms count=3
+12-28 10:52:41.369  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2af17; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1263 - 985, 1426); boundsInWindow: Rect(95, 1263 - 985, 1426); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - Change]; isTextSelectable: false
+12-28 10:52:41.369  4244  4258 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:52:41.374  4244  4258 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:52:41.383  4244  4258 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:52:41.400  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2aed9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 1258 - 1027, 1597); boundsInWindow: Rect(53, 1258 - 1027, 1597); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.400  4244  4258 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:41.401  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2b0c9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 1708 - 1027, 2047); boundsInWindow: Rect(53, 1708 - 1027, 2047); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.401  4244  4258 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:41.404  4244  4258 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:41.405  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2b2b9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 2158 - 1027, 2211); boundsInWindow: Rect(53, 2158 - 1027, 2211); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.405  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:41.419  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2af17; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1263 - 985, 1426); boundsInWindow: Rect(95, 1263 - 985, 1426); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_CLICK - Change]; isTextSelectable: false
+12-28 10:52:41.419  4244  4258 W ByMatcher: Skipping null child (0 of 3)
+12-28 10:52:41.423  4244  4258 W ByMatcher: Skipping null child (1 of 3)
+12-28 10:52:41.424  4244  4258 W ByMatcher: Skipping null child (2 of 3)
+12-28 10:52:41.425  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2aed9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 1258 - 1027, 1597); boundsInWindow: Rect(53, 1258 - 1027, 1597); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.425  4244  4258 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:41.426  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2b0c9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 1708 - 1027, 2047); boundsInWindow: Rect(53, 1708 - 1027, 2047); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.426  4244  4258 W ByMatcher: Skipping null child (0 of 2)
+12-28 10:52:41.427  4244  4258 W ByMatcher: Skipping null child (1 of 2)
+12-28 10:52:41.430  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2b2b9; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 2158 - 1027, 2211); boundsInWindow: Rect(53, 2158 - 1027, 2211); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:41.430  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:41.433  4244  4258 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:41.533  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:41.548  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QNext month\E']].
+12-28 10:52:41.548  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QNext month\E'].
+12-28 10:52:41.550  4244  4258 D UiObject2: Clicking on (964, 424).
+12-28 10:52:41.551  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2b506; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(935, 395 - 993, 453); boundsInWindow: Rect(935, 395 - 993, 453); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Next month; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:41.611  4244  4258 W GestureController: Gestures took longer than expected (60ms >> 16ms), device might be in a busy state.
+12-28 10:52:42.812  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/13-next-month-light.png
+12-28 10:52:42.865  5234  5234 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:42.865  5234  5234 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:42.877   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:42.877  5234  5237 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:43.060   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:43.062   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:43.064   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:43.065  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:43.064  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:361): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:43.068  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:362): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:43.068  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:363): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:43.068  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:364): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:43.086  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E']].
+12-28 10:52:43.086  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E'].
+12-28 10:52:43.088  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/13-next-month-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/13-next-month-light.png
+12-28 10:52:43.089  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:43.089  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:43.068  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:365): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:43.102  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@2b67a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 677 - 1027, 1391); boundsInWindow: Rect(53, 677 - 1027, 1391); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-28 10:52:43.102  4244  4258 W ByMatcher: Skipping null child (7 of 38)
+12-28 10:52:43.102  4244  4258 W ByMatcher: Skipping null child (8 of 38)
+12-28 10:52:43.103  4244  4258 W ByMatcher: Skipping null child (9 of 38)
+12-28 10:52:43.146  4244  4258 D UiObject2: Clicking on (743, 2278).
+12-28 10:52:43.146  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@290d1; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(667, 2256 - 819, 2301); boundsInWindow: Rect(667, 2256 - 819, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Medicines; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:43.188  4244  4304 D EGL_emulation: app_time_stats: avg=299.76ms min=23.39ms max=1422.41ms count=6
+12-28 10:52:43.218  4244  4258 W GestureController: Gestures took longer than expected (73ms >> 16ms), device might be in a busy state.
+12-28 10:52:43.219  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E']].
+12-28 10:52:43.219  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E'].
+12-28 10:52:43.916   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:43.917   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:43.917   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 1ms
+12-28 10:52:44.196  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/14-medicines-light.png
+12-28 10:52:44.255  5242  5242 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:44.255  5242  5242 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:44.270   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:44.270  5242  5245 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:44.452   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:44.454   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:44.456   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:44.457  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:44.456  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:372): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:44.468  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/14-medicines-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/14-medicines-light.png
+12-28 10:52:44.472  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 4ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:44.472  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:44.473  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QEdit Amoxicillin\E']].
+12-28 10:52:44.473  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QEdit Amoxicillin\E'].
+12-28 10:52:44.464  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:373): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:44.464  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:374): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:44.464  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:375): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:44.489  4244  4258 D UiObject2: Clicking on (911, 631).
+12-28 10:52:44.489  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7fbeb1; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(838, 568 - 985, 694); boundsInWindow: Rect(838, 568 - 985, 694); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Edit Amoxicillin; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:44.464  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:376): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:44.534  4244  4304 D EGL_emulation: app_time_stats: avg=268.69ms min=26.23ms max=1046.83ms count=5
+12-28 10:52:44.568  4244  4258 W GestureController: Gestures took longer than expected (79ms >> 16ms), device might be in a busy state.
+12-28 10:52:44.568  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E']].
+12-28 10:52:44.568  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E'].
+12-28 10:52:44.575  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:44.575  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:45.385  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/15-edit-light.png
+12-28 10:52:45.438  5250  5250 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:45.438  5250  5250 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:45.455   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:45.456  5250  5253 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:45.641   564  1008 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:45.643   564  2494 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:45.645   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:45.648  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:45.658  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:52:45.658  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:52:45.659  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/15-edit-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/15-edit-light.png
+12-28 10:52:45.659  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:45.660  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:45.648  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:383): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:45.652  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:384): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:45.652  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:385): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:45.652  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:386): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:45.679  4244  4258 D UiObject2: Clicking on (84, 212).
+12-28 10:52:45.679  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2d7c7; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 181 - 116, 244); boundsInWindow: Rect(53, 181 - 116, 244); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Back; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:45.652  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:387): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:45.740  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:45.740  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:45.837  4244  4304 D EGL_emulation: app_time_stats: avg=430.92ms min=32.29ms max=1186.19ms count=3
+12-28 10:52:45.857  4244  4258 W GestureController: Gestures took longer than expected (178ms >> 16ms), device might be in a busy state.
+12-28 10:52:45.858  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E']].
+12-28 10:52:45.858  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:52:45.904  1268  4664 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-28 10:52:45.934  4244  4258 D UiObject2: Clicking on (957, 2278).
+12-28 10:52:45.935  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2ec00; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(895, 2256 - 1019, 2301); boundsInWindow: Rect(895, 2256 - 1019, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Settings; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:45.989  4244  4258 W GestureController: Gestures took longer than expected (53ms >> 16ms), device might be in a busy state.
+12-28 10:52:45.989  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E']].
+12-28 10:52:46.006  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E'].
+12-28 10:52:46.758  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/16-settings-light.png
+12-28 10:52:46.812  5258  5258 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:46.812  5258  5258 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:46.832   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:46.832  5258  5261 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:47.017   564  2494 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:47.019   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:47.021   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:47.023  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:47.020  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:394): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:47.032  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/16-settings-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/16-settings-light.png
+12-28 10:52:47.033  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:47.033  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:47.020  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:395): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:47.020  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:396): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:47.020  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:397): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:47.061   564  1008 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:52:47.066   919  1012 D SplashScreenView: Build android.window.SplashScreenView{ddb962 V.E...... ......ID 0,0-0,0}
+12-28 10:52:47.066   919  1012 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-28 10:52:47.066   919  1012 D SplashScreenView: Branding: view: android.view.View{affaf3 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-28 10:52:47.069  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E']].
+12-28 10:52:47.069  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:47.088   366   413 I netd    : tetherGetStats() -> {[]} <0.83ms>
+12-28 10:52:47.090   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:52:47.091   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:47.103  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:47.103  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.103  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:47.103  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:47.103  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.103  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.104  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:47.104  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:47.020  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:398): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:47.117  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:47.121  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:47.121  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.121  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.121  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.121  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:47.132   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:47.132   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:47.136  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: PAUSED
+12-28 10:52:47.185  4244  4304 D EGL_emulation: app_time_stats: avg=222.98ms min=29.27ms max=1060.60ms count=6
+12-28 10:52:47.189  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@568dae9 in: PRE_ON_CREATE
+12-28 10:52:47.196  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@568dae9 in: CREATED
+12-28 10:52:47.202  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@568dae9 in: STARTED
+12-28 10:52:47.203  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@568dae9 in: RESUMED
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:47.208  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:52:47.208  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:52:47.208  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:52:47.237  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:52:47.237  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:52:47.244   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:52:47.251  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:52:47.251  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.251  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.251  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:52:47.251  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:52:47.273  4244  4244 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-28 10:52:47.298   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:52:47.341  1168  1618 D EGL_emulation: app_time_stats: avg=1355.98ms min=13.15ms max=13216.52ms count=10
+12-28 10:52:47.498   564   586 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity for user 0: +442ms
+12-28 10:52:47.505  4244  4244 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 10:52:47.517   919  1009 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d66c7e5
+12-28 10:52:47.521   490   541 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:47.529   564   581 W InputManager-JNI: Input channel object '34e7ac3 Splash Screen com.krys006.medicationalarm (client)' was disposed without first being removed with the input manager!
+12-28 10:52:47.535   564   692 I ImeTracker: com.krys006.medicationalarm:937f5838: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 10:52:47.538  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: STOPPED
+12-28 10:52:47.542   564   692 I ImeTracker: com.krys006.medicationalarm:937f5838: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 10:52:47.547  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-28 10:52:47.547  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@df8ebb8 in: DESTROYED
+12-28 10:52:47.547  4244  4244 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7b8032b
+12-28 10:52:47.555  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-28 10:52:47.555  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.krys006.medicationalarm, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 10:52:47.564  1363  1363 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-28 10:52:47.565  1363  1363 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 10:52:47.569   564  1917 W InputManager-JNI: Input channel object 'b8efc69 com.krys006.medicationalarm/com.krys006.medicationalarm.MainActivity (client)' was disposed without first being removed with the input manager!
+12-28 10:52:47.762   919  1050 D EGL_emulation: app_time_stats: avg=4659.55ms min=20.80ms max=13877.43ms count=3
+12-28 10:52:47.831  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cde; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-28 10:52:47.831  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:47.834  4244  4258 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cde; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-28 10:52:47.834  4244  4258 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:52:47.834  4244  4258 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:47.917   919   926 I ndroid.systemui: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 8(160KB) LOS objects, 50% free, 22MB/45MB, paused 573us,1.249ms total 103.063ms
+12-28 10:52:47.935  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:48.782  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/10-today-dark.png
+12-28 10:52:48.834  5271  5271 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:48.834  5271  5271 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:48.850   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:48.850  5271  5274 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:49.037   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:49.039   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:49.042   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:49.044  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:49.046  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/10-today-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/10-today-dark.png
+12-28 10:52:49.047  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:49.044  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:405): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:49.052  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:49.055  4244  4258 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QVitamin D at\E.*$'].
+12-28 10:52:49.044  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:406): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:49.044  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:407): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:49.044  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:408): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:49.044  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:409): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:49.075  4244  4258 D UiObject2: Clicking on (540, 1834).
+12-28 10:52:49.075  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f800dc6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1745 - 985, 1924); boundsInWindow: Rect(95, 1745 - 985, 1924); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Vitamin D at 11:58 PM; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:49.131  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:49.131  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:49.140  4244  4258 W GestureController: Gestures took longer than expected (65ms >> 16ms), device might be in a busy state.
+12-28 10:52:49.141  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E']].
+12-28 10:52:49.141  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E'].
+12-28 10:52:49.168  4244  4304 D EGL_emulation: app_time_stats: avg=840.39ms min=598.43ms max=1082.34ms count=2
+12-28 10:52:50.486  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/11-double-dark.png
+12-28 10:52:50.542  5279  5279 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:50.542  5279  5279 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:50.555   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:50.556  5279  5282 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:50.732   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:50.734   564  1917 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:50.735   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:50.736  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:50.736  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:416): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:50.743  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E']].
+12-28 10:52:50.744  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E'].
+12-28 10:52:50.740  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:417): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:50.744  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:418): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:50.754  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/11-double-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/11-double-dark.png
+12-28 10:52:50.755  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:50.755  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:50.744  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:419): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:50.744  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:420): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:50.766  4244  4258 D UiObject2: Clicking on (540, 2027).
+12-28 10:52:50.766  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@32549; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(345, 2001 - 735, 2054); boundsInWindow: Rect(345, 2001 - 735, 2054); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Wait for the alarm; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:50.825  4244  4304 D EGL_emulation: app_time_stats: avg=328.43ms min=34.57ms max=1462.78ms count=5
+12-28 10:52:50.866  4244  4258 W GestureController: Gestures took longer than expected (99ms >> 16ms), device might be in a busy state.
+12-28 10:52:50.866  4244  4258 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QAmoxicillin at\E.*$'].
+12-28 10:52:51.407  4244  4258 D UiObject2: Clicking on (540, 1470).
+12-28 10:52:51.408  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f800bf5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1381 - 985, 1560); boundsInWindow: Rect(95, 1381 - 985, 1560); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Amoxicillin at 9:52 AM; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:51.466  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:51.466  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:51.484  4244  4258 W GestureController: Gestures took longer than expected (77ms >> 16ms), device might be in a busy state.
+12-28 10:52:51.488  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E']].
+12-28 10:52:51.489  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E'].
+12-28 10:52:51.612  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E']].
+12-28 10:52:51.617  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E'].
+12-28 10:52:51.683  4244  4258 D UiObject2: Clicking on (540, 2027).
+12-28 10:52:51.683  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3267f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(465, 2001 - 615, 2054); boundsInWindow: Rect(465, 2001 - 615, 2054); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Keep it; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:51.802  4244  4258 W GestureController: Gestures took longer than expected (120ms >> 16ms), device might be in a busy state.
+12-28 10:52:51.808  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E']].
+12-28 10:52:51.808  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E'].
+12-28 10:52:51.853  4244  4304 D EGL_emulation: app_time_stats: avg=111.43ms min=32.53ms max=603.95ms count=9
+12-28 10:52:52.306   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:52.306   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:52.306   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 2ms
+12-28 10:52:52.307   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:52.307   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:52.307   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={20142} in 1ms
+12-28 10:52:52.364  4244  4258 D UiObject2: Clicking on (337, 2278).
+12-28 10:52:52.364  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3233a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(268, 2256 - 407, 2301); boundsInWindow: Rect(268, 2256 - 407, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Calendar; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:52.425  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:52.425  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:52.427  4244  4258 W GestureController: Gestures took longer than expected (62ms >> 16ms), device might be in a busy state.
+12-28 10:52:52.427  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:52.427  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:53.215  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/12-calendar-dark.png
+12-28 10:52:53.268  5287  5287 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:53.269  5287  5287 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:53.283   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:53.283  5287  5290 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:53.465   564  2493 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:53.467   564  1917 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:53.469   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:53.470  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:53.468  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:427): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:53.476  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:428): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:53.487  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/12-calendar-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/12-calendar-dark.png
+12-28 10:52:53.488  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:53.488  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:53.490  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E']].
+12-28 10:52:53.490  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E'].
+12-28 10:52:53.476  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:429): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:53.496  4244  4258 D UiObject2: Clicking on (781, 255).
+12-28 10:52:53.496  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@32777; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(712, 227 - 850, 283); boundsInWindow: Rect(712, 227 - 850, 283); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: History; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:53.476  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:430): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:53.476  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:431): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:53.522   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.523   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.524  1268  1280 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-28 10:52:53.524  1268  1280 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-28 10:52:53.524   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.524   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.525   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.526   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.526   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.526   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:53.533  3514  3608 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[15331585-6065]>Handler" thread_id=67 ]
+12-28 10:52:53.533  3514  3560 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=61 ]
+12-28 10:52:53.536  3514  3608 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=67 ]
+12-28 10:52:53.539  4244  4304 D EGL_emulation: app_time_stats: avg=277.60ms min=24.11ms max=960.04ms count=6
+12-28 10:52:53.564  4244  4258 W GestureController: Gestures took longer than expected (69ms >> 16ms), device might be in a busy state.
+12-28 10:52:53.565  4244  4258 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [DESC='^\QLate, \E.*$']].
+12-28 10:52:53.566  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='^\QLate, \E.*$'].
+12-28 10:52:53.572  4244  4249 I medicationalarm: Background concurrent mark compact GC freed 5949KB AllocSpace bytes, 3(112KB) LOS objects, 49% free, 7620KB/14MB, paused 362us,13.650ms total 73.792ms
+12-28 10:52:54.242  1526  1724 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-28 10:52:54.366  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/17-history-dark.png
+12-28 10:52:54.422  5295  5295 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:54.422  5295  5295 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:54.439   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:54.439  5295  5298 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:54.623   564  1644 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:54.625   564  2493 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:54.627   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:54.628  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:54.628  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:438): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:54.632  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:439): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:54.642  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E']].
+12-28 10:52:54.642  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E'].
+12-28 10:52:54.632  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:440): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:54.643  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/17-history-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/17-history-dark.png
+12-28 10:52:54.643  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:54.644  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:54.632  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:441): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:54.650  4244  4258 D UiObject2: Clicking on (299, 255).
+12-28 10:52:54.650  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@33c2c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(239, 227 - 360, 283); boundsInWindow: Rect(239, 227 - 360, 283); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Month; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:54.632  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:442): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:54.687  4244  4304 D EGL_emulation: app_time_stats: avg=380.29ms min=39.32ms max=1020.05ms count=3
+12-28 10:52:54.717  4244  4258 W GestureController: Gestures took longer than expected (66ms >> 16ms), device might be in a busy state.
+12-28 10:52:54.717  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:54.718  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:54.805  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QNext month\E']].
+12-28 10:52:54.805  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QNext month\E'].
+12-28 10:52:54.809  4244  4258 D UiObject2: Clicking on (964, 424).
+12-28 10:52:54.809  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@34829; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(935, 395 - 993, 453); boundsInWindow: Rect(935, 395 - 993, 453); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Next month; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:54.856  4244  4258 W GestureController: Gestures took longer than expected (46ms >> 16ms), device might be in a busy state.
+12-28 10:52:55.248   564  2493 D WifiNl80211Manager: Scan result ready event
+12-28 10:52:55.249   564  2493 D WifiNative: Scan result ready event
+12-28 10:52:55.251   564   832 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-28 10:52:56.057  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/13-next-month-dark.png
+12-28 10:52:56.109  5303  5303 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:56.109  5303  5303 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:56.125   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:56.125  5303  5306 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:56.305   564  2493 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:56.308   564   581 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:56.310   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:56.311  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:56.308  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:449): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:56.316  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:450): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:56.325  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/13-next-month-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/13-next-month-dark.png
+12-28 10:52:56.326  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:56.326  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:56.329  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E']].
+12-28 10:52:56.329  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E'].
+12-28 10:52:56.316  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:451): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:56.316  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:452): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:56.316  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:453): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:56.397  4244  4258 D UiObject2: Clicking on (743, 2278).
+12-28 10:52:56.398  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@323f4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(667, 2256 - 819, 2301); boundsInWindow: Rect(667, 2256 - 819, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Medicines; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:56.458  4244  4258 W GestureController: Gestures took longer than expected (61ms >> 16ms), device might be in a busy state.
+12-28 10:52:56.459  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E']].
+12-28 10:52:56.459  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E'].
+12-28 10:52:56.491  4244  4304 D EGL_emulation: app_time_stats: avg=252.23ms min=24.27ms max=1490.71ms count=7
+12-28 10:52:56.562   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.563   564   839 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 10:52:56.565  3514  3608 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[15331585-6065]>Handler" thread_id=67 ]
+12-28 10:52:56.581  3514  3560 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=61 ]
+12-28 10:52:56.618  1268  2260 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-28 10:52:56.618  1268  2260 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-28 10:52:56.621  3514  3608 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=67 ]
+12-28 10:52:57.296  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/14-medicines-dark.png
+12-28 10:52:57.351  5311  5311 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:57.351  5311  5311 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:57.354   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 10:52:57.354   564   839 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 10:52:57.355   564   839 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 1ms
+12-28 10:52:57.371   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:57.372  5311  5314 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:57.562   564  2493 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:57.563   564   581 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:57.565   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:57.566  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:57.578  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/14-medicines-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/14-medicines-dark.png
+12-28 10:52:57.578  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QEdit Amoxicillin\E']].
+12-28 10:52:57.578  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QEdit Amoxicillin\E'].
+12-28 10:52:57.564  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:460): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:57.583  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 7ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:57.572  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:461): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:57.586  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:57.589  4244  4258 D UiObject2: Clicking on (911, 631).
+12-28 10:52:57.589  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f8051d4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(838, 568 - 985, 694); boundsInWindow: Rect(838, 568 - 985, 694); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Edit Amoxicillin; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:57.572  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:462): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:57.572  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:463): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:57.572  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:464): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.603  1475  1486 W System  : A resource failed to call AbstractCursor.close.
+12-28 10:52:57.642  4244  4304 D EGL_emulation: app_time_stats: avg=286.86ms min=30.29ms max=1018.36ms count=4
+12-28 10:52:57.671  4244  4258 W GestureController: Gestures took longer than expected (81ms >> 16ms), device might be in a busy state.
+12-28 10:52:57.671  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E']].
+12-28 10:52:57.671  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E'].
+12-28 10:52:57.702  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:57.702  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:58.476  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/15-edit-dark.png
+12-28 10:52:58.529  5319  5319 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:58.529  5319  5319 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:58.545   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:58.545  5319  5322 I Gralloc4: mapper 4.x is not supported
+12-28 10:52:58.729   564  1917 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:52:58.731   564  1008 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:52:58.733   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:52:58.734  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:58.741  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/15-edit-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/15-edit-dark.png
+12-28 10:52:58.742  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-28 10:52:58.742  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:52:58.732  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:471): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:58.746  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:52:58.747  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:52:58.736  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:472): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:58.759  4244  4258 D UiObject2: Clicking on (84, 212).
+12-28 10:52:58.759  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@36aea; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 181 - 116, 244); boundsInWindow: Rect(53, 181 - 116, 244); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Back; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:58.736  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:473): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:58.736  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:474): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:58.736  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:475): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:52:58.817  4244  4304 D EGL_emulation: app_time_stats: avg=389.85ms min=24.15ms max=1025.57ms count=3
+12-28 10:52:58.836  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:52:58.836  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:52:58.855  4244  4258 W GestureController: Gestures took longer than expected (96ms >> 16ms), device might be in a busy state.
+12-28 10:52:58.855  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E']].
+12-28 10:52:58.855  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:52:58.939  4244  4258 D UiObject2: Clicking on (957, 2278).
+12-28 10:52:58.939  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@37f23; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(895, 2256 - 1019, 2301); boundsInWindow: Rect(895, 2256 - 1019, 2301); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Settings; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:52:59.021  4244  4258 W GestureController: Gestures took longer than expected (82ms >> 16ms), device might be in a busy state.
+12-28 10:52:59.021  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E']].
+12-28 10:52:59.021  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E'].
+12-28 10:52:59.739  4244  4258 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/16-settings-dark.png
+12-28 10:52:59.791  5327  5327 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 10:52:59.791  5327  5327 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 10:52:59.808   153   153 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-28 10:52:59.808  5327  5330 I Gralloc4: mapper 4.x is not supported
+12-28 10:53:00.003   564  1008 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-28 10:53:00.005   564  1644 W JobInfo : Job 'com.google.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 10:53:00.008   564   586 I ActivityManager: Broadcast completed: result=0
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:00.010  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:00.010  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.010  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:00.010  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:00.011  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:00.011  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:00.011  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.011  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.011  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.011  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:00.011  1475  1994 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:53:00.022   919  1050 D EGL_emulation: app_time_stats: avg=6129.80ms min=48.72ms max=12210.87ms count=2
+12-28 10:53:00.008  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:482): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:53:00.023  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QLight\E']].
+12-28 10:53:00.023  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QLight\E'].
+12-28 10:53:00.016  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:483): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:53:00.029  1475  1994 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/16-settings-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/16-settings-dark.png
+12-28 10:53:00.030  1475  1994 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-28 10:53:00.030  1475  1994 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-28 10:53:00.016  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:484): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:53:00.036   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:00.016  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:485): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:53:00.016  1475  1475 W com.google.android.providers.media.module: type=1400 audit(0.0:486): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-46" ino=65538 scontext=u:r:mediaprovider_app:s0:c200,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+12-28 10:53:00.608  4244  4258 D UiObject2: Clicking on (288, 660).
+12-28 10:53:00.608  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@38059; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(79, 631 - 498, 690); boundsInWindow: Rect(79, 631 - 498, 690); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Light; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:53:00.655  4244  4304 D EGL_emulation: app_time_stats: avg=303.76ms min=27.72ms max=1533.06ms count=6
+12-28 10:53:00.678  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:00.678  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:00.678  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:00.678  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.678  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.679  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:00.679  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:00.679  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:00.679  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:00.679  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.679  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:00.679  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:00.679  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:00.679  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:00.679   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:00.679  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:00.680  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.680  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.680  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:00.680  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:00.688  4244  4258 W GestureController: Gestures took longer than expected (73ms >> 16ms), device might be in a busy state.
+12-28 10:53:00.689  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QAdd medicine\E']].
+12-28 10:53:00.689  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QAdd medicine\E'].
+12-28 10:53:00.693   366   413 I netd    : tetherGetStats() -> {[]} <0.35ms>
+12-28 10:53:00.710   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:00.831  4244  4258 D UiObject2: Clicking on (541, 2243).
+12-28 10:53:00.831  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@37e69; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(507, 2209 - 575, 2277); boundsInWindow: Rect(507, 2209 - 575, 2277); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Add medicine; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:53:00.897  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:53:00.897  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:53:00.908  4244  4258 W GestureController: Gestures took longer than expected (77ms >> 16ms), device might be in a busy state.
+12-28 10:53:00.909  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave and set alarms\E']].
+12-28 10:53:00.909  4244  4258 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave and set alarms\E'].
+12-28 10:53:00.915  1168  1618 D EGL_emulation: app_time_stats: avg=1128.24ms min=10.82ms max=13100.19ms count=12
+12-28 10:53:01.096  4244  4258 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:53:01.096  4244  4258 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:53:01.105  4244  4258 D UiObject2: Clicking on (84, 212).
+12-28 10:53:01.106  4244  4258 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@38667; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 181 - 116, 244); boundsInWindow: Rect(53, 181 - 116, 244); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Back; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-28 10:53:01.135  4244  4244 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 10:53:01.135  4244  4244 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 10:53:01.142  4244  4258 W GestureController: Gestures took longer than expected (36ms >> 16ms), device might be in a busy state.
+12-28 10:53:01.171  4244  4258 D UiDevice: Pressing home button.
+12-28 10:53:01.229  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:01.229  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:01.229  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:01.229  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.229  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.229  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:01.229  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:01.229  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:01.229  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:01.229  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.230   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:53:01.230  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.230  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:01.230  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:01.230  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:01.231  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:01.231  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:01.231  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:01.231  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:01.231  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:01.242   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:53:01.245  4244  4244 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@568dae9 in: PAUSED
+12-28 10:53:01.246  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:53:01.246  1168  1168 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=false newVisibility=true
+12-28 10:53:01.246  1168  1168 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-28 10:53:01.246  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:53:01.248   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:01.248   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:01.249   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:53:01.251  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-28 10:53:01.252  1168  2097 D OneSearchSuggestProvider: 	... 8 more
+12-28 10:53:01.253  1168  2097 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=41, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@1030f5b
+12-28 10:53:01.257  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:01.257  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:01.257  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:01.257  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.258  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:01.258  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:01.258   435   435 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 10:53:01.263  1168  1168 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-28 10:53:01.271  1168  1168 D BaseDepthController: setSurface:
+12-28 10:53:01.271  1168  1168 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 10:53:01.271  1168  1168 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xb32dc73
+12-28 10:53:01.284  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:01.284  4244  4258 I TestRunner: finished: everyPageWorksInBothThemes(com.krys006.medicationalarm.PhoneTest)

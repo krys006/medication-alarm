@@ -1,0 +1,929 @@
+12-28 10:51:43.223  6348  6367 I TestRunner: started: everyPageWorksInBothThemes(com.krys006.medicationalarm.PhoneTest)
+12-28 10:51:43.229  6348  6367 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:51:43.254  3131  3310 W LocationOracle: No location history returned by ContextManager
+12-28 10:51:43.260  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@8114abc in: DESTROYED
+12-28 10:51:43.300  1897  6445 D EGL_emulation: eglMakeCurrent: 0x7d3df015d1c0: ver 3 0 (tinfo 0x7d3df0214760)
+12-28 10:51:43.301  1737  1737 E Layer   : [Surface(name=AppWindowToken{34d83bd token=Token{b901f14 ActivityRecord{64f4567 u0 com.krys006.medicationalarm/.MainActivity t16}}})/@0x503361 - animation-leash#0] No local sync point found
+12-28 10:51:43.301  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:51:43.303  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:43.320  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.320  1897  3856 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.335  1737  1737 E Layer   : [Surface(name=AppWindowToken{34d83bd token=Token{b901f14 ActivityRecord{64f4567 u0 com.krys006.medicationalarm/.MainActivity t16}}})/@0x503361 - animation-leash#0] No local sync point found
+12-28 10:51:43.335  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:51:43.355  2625  2636 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 8258(515KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3297KB/6595KB, paused 12us total 215.981ms
+12-28 10:51:43.359  2625  2638 W System  : A resource failed to call release.
+12-28 10:51:43.359  2625  2638 W System  : A resource failed to call release.
+12-28 10:51:43.428  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.428  2044  2044 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.431  2044  2497 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:43.431  2044  3434 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:43.432  3131  3269 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-28 10:51:43.438  2044  7200 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:43.439  1737  1737 E Layer   : [Surface(name=AppWindowToken{34d83bd token=Token{b901f14 ActivityRecord{64f4567 u0 com.krys006.medicationalarm/.MainActivity t16}}})/@0x503361 - animation-leash#0] No local sync point found
+12-28 10:51:43.439  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:51:43.446  2044  7429 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:43.465  2044  3389 I .gms.persisten: Waiting for a blocking GC Alloc
+12-28 10:51:43.476  3131  3269 I AudioController: Created new AudioSource
+12-28 10:51:43.492  1737  1737 E Layer   : [Surface(name=AppWindowToken{34d83bd token=Token{b901f14 ActivityRecord{64f4567 u0 com.krys006.medicationalarm/.MainActivity t16}}})/@0x503361 - animation-leash#0] No local sync point found
+12-28 10:51:43.492  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:51:43.508  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:51:43.515  1897  1920 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.528  6337  6342 I app_process: Background concurrent copying GC freed 6799(3810KB) AllocSpace objects, 0(0B) LOS objects, 89% free, 186KB/1722KB, paused 20us total 239.827ms
+12-28 10:51:43.544  3131  6533 I MicroRecognitionRunner: Starting detection.
+12-28 10:51:43.545  3131  6533 I MultipleReaderAudioSrc: Using micInputStream
+12-28 10:51:43.545  3131  3613 I MicrophoneInputStream: mic_starting  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:43.553  2057  2072 I ndroid.systemu: NativeAlloc concurrent copying GC freed 38434(1519KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 6010KB/11MB, paused 10us total 383.442ms
+12-28 10:51:43.564  6348  6367 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:51:43.564  6348  6367 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:51:43.634  6348  6367 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:51:43.727  1731  7435 I AudioFlinger: AudioFlinger's thread 0x701fde83ad40 tid=7435 ready to run
+12-28 10:51:43.748  1897  3447 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.748  1897  2358 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.749  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.756  2044  2044 I .gms.persisten: Alloc young concurrent copying GC freed 29451(1854KB) AllocSpace objects, 0(0B) LOS objects, 38% free, 9251KB/14MB, paused 14us total 327.933ms
+12-28 10:51:43.757  1897  5045 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.757  2044  2497 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 326.086ms
+12-28 10:51:43.757  2044  2497 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.757  2044  3434 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 326.331ms
+12-28 10:51:43.757  2044  3434 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.757  2044  7200 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 319.404ms
+12-28 10:51:43.757  2044  7200 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.758  2044  7429 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 312.015ms
+12-28 10:51:43.758  2044  7429 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.758  2044  3389 I .gms.persisten: WaitForGcToComplete blocked Alloc on HeapTrim for 293.072ms
+12-28 10:51:43.758  2044  3389 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:43.759  1897  2179 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.759  1897  2370 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.759  1897  2000 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:43.785  1897  3856 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:51:43.785  1897  3856 I system_server: Alloc concurrent copying GC freed 9534(662KB) AllocSpace objects, 2(40KB) LOS objects, 29% free, 11MB/16MB, paused 22us total 464.733ms
+12-28 10:51:43.786  1897  1920 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 271.745ms
+12-28 10:51:43.786  1897  1920 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.786  1897  3447 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 38.264ms
+12-28 10:51:43.786  1897  3447 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.788  6348  6367 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:51:43.795  6348  6367 D UiDevice: Turning on screen.
+12-28 10:51:43.795  6348  6367 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:51:43.800  1897  2358 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.782ms
+12-28 10:51:43.800  1897  2358 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.800  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 51.303ms
+12-28 10:51:43.800  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.800  1897  5045 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 43.261ms
+12-28 10:51:43.800  1897  5045 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.800  1897  2179 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 41.520ms
+12-28 10:51:43.800  1897  2179 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.800  1897  2370 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 41.527ms
+12-28 10:51:43.800  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.800  1897  2000 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 41.200ms
+12-28 10:51:43.800  1897  2000 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.803  1897  3447 I AudioService.RecordingActivityMonitor: rec update riid:151 uid:10122 session:137 src:HOTWORD pack:com.google.android.googlequicksearchbox
+12-28 10:51:43.803  3131  3613 I MicrophoneInputStream: mic_started  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:43.848  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:43.850  2044  7394 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10117):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2044). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: exception when setting module id
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):63)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at roo.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):71)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+12-28 10:51:43.851  2044  2538 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 10:51:43.851  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E']].
+12-28 10:51:43.851  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:43.852  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:43.855  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:43.856  3131  3269 I MicroDetectionWorker: onReady
+12-28 10:51:43.863  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.872  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:43.887  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:43.887  2044  7461 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:51:43.887  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.888  2044  7200 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.889  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:43.892  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:43.895  2044  7462 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.896  2044  7200 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.897  2044  7462 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:43.952  2044  7394 I ctxmgr  : [ProducerStatusImpl] updateStateForNewContextData: inactive, contextName=7 [CONTEXT service_id=47 ]
+12-28 10:51:43.964  2044  7377 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-28 10:51:43.964  2044  7377 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-28 10:51:43.964  2044  7377 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+12-28 10:51:43.964  2044  7377 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:43.964  2044  7377 E cklt    : 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:51:43.982  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:43.994  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:51:43.994  1897  1996 I system_server: Starting a blocking GC Alloc
+12-28 10:51:44.002  1897  1996 I system_server: Alloc young concurrent copying GC freed 5173(517KB) AllocSpace objects, 4(80KB) LOS objects, 29% free, 11MB/16MB, paused 21us total 7.837ms
+12-28 10:51:44.020  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:44.025  2044  7461 I LogUtils: [Places]: ?: PlacesBleScanner start() with priority 2 [CONTEXT service_id=253 ]
+12-28 10:51:44.025  2044  7461 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-28 10:51:44.030  2044  2044 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 1 filters, 0 clients, callingClientName=Places] [CONTEXT service_id=111 ]
+12-28 10:51:44.030  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:51:44.032  2044  7462 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:51:44.032  2044  7462 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:44.032  2044  7462 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:44.033  2044  2044 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-28 10:51:44.033  2044  2044 W Places  : BLE failure while scanning - code 5
+12-28 10:51:44.035  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:44.052  2044  7462 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-28 10:51:44.052  2044  7462 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-28 10:51:44.052  2044  7462 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:44.120  2044  7461 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+12-28 10:51:44.120  2044  7461 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-28 10:51:44.120  2044  7461 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+12-28 10:51:44.120  2044  7461 W LogUtils:
+12-28 10:51:44.120  2044  7461 W LogUtils: [CONTEXT service_id=253 ]
+12-28 10:51:44.120  2044  7461 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-28 10:51:44.123  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:44.123  2044  7462 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:44.852  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:44.852  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:45.501  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:45.501  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:45.602  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.703  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.707  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.807  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.811  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.912  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:45.917  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.017  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.021  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.121  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.126  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.226  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.230  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.330  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.335  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.435  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.439  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:46.540  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:47.865  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:47.966  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:47.970  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:47.998  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:47.998  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.023  1897  1922 I system_server: Alloc young concurrent copying GC freed 5772(480KB) AllocSpace objects, 4(144KB) LOS objects, 29% free, 11MB/16MB, paused 38us total 24.846ms
+12-28 10:51:48.026  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:48.027  1897  5045 I chatty  : uid=1000(system) Binder:1897_1C identical 38 lines
+12-28 10:51:48.027  1897  5045 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:48.028  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@6b6e8ee
+12-28 10:51:48.046  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: PRE_ON_CREATE
+12-28 10:51:48.052  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: CREATED
+12-28 10:51:48.054  2044  2547 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:48.054  2044  2547 I .gms.persisten: Starting a blocking GC Alloc
+12-28 10:51:48.059  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: STARTED
+12-28 10:51:48.059  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: RESUMED
+12-28 10:51:48.063  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:48.075  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:48.077  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:48.090  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:48.134  3131  3269 I MicroDetector: Keeping mic open: false
+12-28 10:51:48.134  3131  3299 I MicroRecognitionRunner: Stopping hotword detection.
+12-28 10:51:48.135  3131  6533 I MicroRecognitionRunner: Detection finished
+12-28 10:51:48.135  3131  3312 I DeviceStateChecker: DeviceStateChecker cancelled
+12-28 10:51:48.135  3131  3322 I AudioController: internalShutdown
+12-28 10:51:48.158  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:48.159  1698  1723 I chatty  : uid=1000(system) HwBinder:1698_2 identical 1 line
+12-28 10:51:48.159  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:48.170  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:51:48.191  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:48.209  1897  3174 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:48.209  1897  3174 I chatty  : uid=1000(system) Binder:1897_10 identical 8 lines
+12-28 10:51:48.209  1897  3174 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:48.213  1897  1926 I ActivityTaskManager: Displayed com.krys006.medicationalarm/.MainActivity: +214ms
+12-28 10:51:48.267  6348  6359 I medicationalar: Background concurrent copying GC freed 111042(4558KB) AllocSpace objects, 3(80KB) LOS objects, 49% free, 6044KB/11MB, paused 10us total 119.259ms
+12-28 10:51:48.287  2044  2547 I .gms.persisten: Alloc concurrent copying GC freed 47087(2354KB) AllocSpace objects, 0(0B) LOS objects, 41% free, 8802KB/14MB, paused 14us total 233.435ms
+12-28 10:51:48.291  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:48.314  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:51:48.328  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:51:48.329  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:48.368  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.368  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.370  3131  3322 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-28 10:51:48.370  3131  3322 E AudioSource: Stop listening is called on already closed AudioSource
+12-28 10:51:48.370  3131  3613 W earchbox:searc: Long monitor contention with owner UserFacing4 (3322) at void android.media.AudioRecord.native_stop()(AudioRecord.java:-2) waiters=0 in int com.google.android.apps.gsa.speech.audio.ar.read(byte[], int, int) for 235ms
+12-28 10:51:48.372  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:48.372  1897  2000 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:48.384  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:48.393  1897  2307 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:51:48.393  1897  2307 I system_server: Alloc concurrent copying GC freed 5607(487KB) AllocSpace objects, 0(0B) LOS objects, 29% free, 11MB/16MB, paused 57us total 25.275ms
+12-28 10:51:48.393  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 21.536ms
+12-28 10:51:48.393  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.393  1897  2000 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 21.629ms
+12-28 10:51:48.393  1897  2000 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.395  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.023ms
+12-28 10:51:48.395  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:48.398  3131  3613 I PBSessionCacheImpl: Deleted sessionId[86704027655] from persistence.
+12-28 10:51:48.414  3131  3269 W SearchServiceCore: Abort, client detached.
+12-28 10:51:48.428  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:49.565  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/10-today-light.png
+12-28 10:51:49.590  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:49.599  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:49.600  7470  7470 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:49.603  7470  7470 D HostConnection: createUnique: call
+12-28 10:51:49.604  7470  7470 D HostConnection: HostConnection::get() New Host Connection established 0x7ed00cdb25a0, tid 7470
+12-28 10:51:49.607  7470  7470 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:49.607  7470  7470 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:49.607  7470  7470 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:49.621  7470  7470 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:49.621  7470  7470 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:49.721  3261  7479 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/10-today-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:49.739  3261  7479 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/10-today-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/10-today-light.png
+12-28 10:51:49.740  3261  7479 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/10-today-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:49.704  3261  3261 W IntentService[M: type=1400 audit(0.0:141): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:49.724  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:49.724  3261  3261 W IntentService[M: type=1400 audit(0.0:143): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:49.760  6348  6367 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QVitamin D at\E.*$'].
+12-28 10:51:49.724  3261  3261 W IntentService[M: type=1400 audit(0.0:144): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:49.792  6348  6367 D UiObject2: Clicking on (540, 1769).
+12-28 10:51:49.793  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7f716e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1680 - 985, 1859); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Vitamin D at 11:58 PM; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:49.800  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:49.810  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:49.826  6348  6367 W GestureController: Gestures took longer than expected (33ms >> 16ms), device might be in a busy state.
+12-28 10:51:49.826  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E']].
+12-28 10:51:49.826  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E'].
+12-28 10:51:51.119  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/11-double-light.png
+12-28 10:51:51.144  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:51.153  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:51.153  7480  7480 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:51.157  2470  7484 I Vision  : Requesting optional module download of ocr.
+12-28 10:51:51.157  2470  7484 I Vision  : Checking for download completion for 227733 -- ocr
+12-28 10:51:51.158  7480  7480 D HostConnection: createUnique: call
+12-28 10:51:51.159  7480  7480 D HostConnection: HostConnection::get() New Host Connection established 0x7c9297f295a0, tid 7480
+12-28 10:51:51.162  7480  7480 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:51.162  7480  7480 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:51.162  7480  7480 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:51.177  7480  7480 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:51.178  7480  7480 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:51.276  3261  7490 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/11-double-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:51.264  3261  3261 W IntentService[M: type=1400 audit(0.0:149): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:51.264  3261  3261 W IntentService[M: type=1400 audit(0.0:150): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:51.306  3261  7490 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/11-double-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/11-double-light.png
+12-28 10:51:51.306  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E']].
+12-28 10:51:51.306  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E'].
+12-28 10:51:51.264  3261  3261 W IntentService[M: type=1400 audit(0.0:151): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:51.309  3261  7490 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/11-double-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:51.264  3261  3261 W IntentService[M: type=1400 audit(0.0:152): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:51.334  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:51:51.334  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@288f1; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(345, 1938 - 735, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Wait for the alarm; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:51.355  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:51.363  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:51.381  6348  6367 W GestureController: Gestures took longer than expected (47ms >> 16ms), device might be in a busy state.
+12-28 10:51:51.381  6348  6367 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QAmoxicillin at\E.*$'].
+12-28 10:51:51.976  6348  6367 D UiObject2: Clicking on (540, 1405).
+12-28 10:51:51.976  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7f6f9d; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1316 - 985, 1495); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Amoxicillin at 9:51 AM; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:51.982  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:51.990  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:52.016  6348  6367 W GestureController: Gestures took longer than expected (40ms >> 16ms), device might be in a busy state.
+12-28 10:51:52.016  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E']].
+12-28 10:51:52.016  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E'].
+12-28 10:51:52.030  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E']].
+12-28 10:51:52.030  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E'].
+12-28 10:51:52.050  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:51:52.050  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@28a27; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(466, 1938 - 615, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Keep it; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:52.070  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:52.079  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:52.090  6348  6367 W GestureController: Gestures took longer than expected (40ms >> 16ms), device might be in a busy state.
+12-28 10:51:52.090  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E']].
+12-28 10:51:52.090  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E'].
+12-28 10:51:52.689  6348  6367 D UiObject2: Clicking on (337, 2215).
+12-28 10:51:52.689  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@286e2; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(268, 2193 - 407, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Calendar; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:52.706  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:52.715  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:52.750  6348  6367 W GestureController: Gestures took longer than expected (61ms >> 16ms), device might be in a busy state.
+12-28 10:51:52.750  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:51:52.750  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:51:53.471  2044  7377 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:53.474  1897  1929 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.474  1897  1929 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.477  1897  1919 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:53.477  1897  3174 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:53.477  1897  1926 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:53.477  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:53.477  1897  2307 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:53.482  1897  1929 I system_server: Alloc young concurrent copying GC freed 4689(451KB) AllocSpace objects, 7(268KB) LOS objects, 28% free, 11MB/16MB, paused 17us total 7.299ms
+12-28 10:51:53.482  1897  1919 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.033ms
+12-28 10:51:53.482  1897  1919 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.482  1897  3174 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.482  1897  1926 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.082ms
+12-28 10:51:53.482  1897  1926 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.482  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.094ms
+12-28 10:51:53.482  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.482  1897  2307 I system_server: Starting a blocking GC Alloc
+12-28 10:51:53.483  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:53.483  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:53.484  2044  7461 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-28 10:51:53.484  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:51:53.485  2044  7461 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-28 10:51:53.485  2044  2044 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-28 10:51:53.487  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:53.491  2044  3389 W GCoreFlp: No location to return for getLastLocation()
+12-28 10:51:53.494  2044  7200 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:53.494  2044  7301 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-28 10:51:53.507  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/12-calendar-light.png
+12-28 10:51:53.514  1665  1665 I Zygote  : Process 5635 exited due to signal 9 (Killed)
+12-28 10:51:53.515  2044  2044 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-28 10:51:53.524  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 5635 in 40ms
+12-28 10:51:53.534  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:53.545  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:53.545  7492  7492 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:53.549  7492  7492 D HostConnection: createUnique: call
+12-28 10:51:53.549  7492  7492 D HostConnection: HostConnection::get() New Host Connection established 0x7854616d15a0, tid 7492
+12-28 10:51:53.552  7492  7492 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:53.553  7492  7492 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:53.553  7492  7492 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:53.566  7492  7492 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:53.567  7492  7492 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:53.671  3261  7501 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/12-calendar-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:53.688  3261  7501 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/12-calendar-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/12-calendar-light.png
+12-28 10:51:53.689  3261  7501 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/12-calendar-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:53.708  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E']].
+12-28 10:51:53.708  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E'].
+12-28 10:51:53.654  3261  3261 W IntentService[M: type=1400 audit(0.0:157): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:53.674  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:53.674  3261  3261 W IntentService[M: type=1400 audit(0.0:159): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:53.674  3261  3261 W IntentService[M: type=1400 audit(0.0:160): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:53.736  6348  6367 D UiObject2: Clicking on (781, 190).
+12-28 10:51:53.736  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@28b1f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(712, 162 - 850, 218); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: History; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:53.748  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:53.758  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:53.773  6348  6367 W GestureController: Gestures took longer than expected (37ms >> 16ms), device might be in a busy state.
+12-28 10:51:53.773  6348  6367 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [DESC='^\QLate, \E.*$']].
+12-28 10:51:53.773  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='^\QLate, \E.*$'].
+12-28 10:51:54.523  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/17-history-light.png
+12-28 10:51:54.524  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:54.524  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:54.549  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:54.558  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:54.559  7502  7502 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:54.563  7502  7502 D HostConnection: createUnique: call
+12-28 10:51:54.563  7502  7502 D HostConnection: HostConnection::get() New Host Connection established 0x75201d7825a0, tid 7502
+12-28 10:51:54.566  7502  7502 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:54.566  7502  7502 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:54.566  7502  7502 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:54.582  7502  7502 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:54.582  7502  7502 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:54.684  3261  7511 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/17-history-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:54.699  3261  7511 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/17-history-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/17-history-light.png
+12-28 10:51:54.700  3261  7511 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/17-history-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:54.674  3261  3261 W IntentService[M: type=1400 audit(0.0:165): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:54.715  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E']].
+12-28 10:51:54.715  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E'].
+12-28 10:51:54.674  3261  3261 W IntentService[M: type=1400 audit(0.0:168): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:54.748  6348  6367 D UiObject2: Clicking on (299, 190).
+12-28 10:51:54.748  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(239, 162 - 360, 218); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Month; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:54.765  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:54.774  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:54.790  6348  6367 W GestureController: Gestures took longer than expected (41ms >> 16ms), device might be in a busy state.
+12-28 10:51:54.790  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:51:54.790  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:51:54.848  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QNext month\E']].
+12-28 10:51:54.848  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QNext month\E'].
+12-28 10:51:54.868  6348  6367 D UiObject2: Clicking on (964, 359).
+12-28 10:51:54.868  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2abd1; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(935, 330 - 993, 388); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next month; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:54.883  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:54.891  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:54.906  6348  6367 W GestureController: Gestures took longer than expected (38ms >> 16ms), device might be in a busy state.
+12-28 10:51:56.107  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/13-next-month-light.png
+12-28 10:51:56.132  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:56.142  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:56.142  7512  7512 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:56.146  7512  7512 D HostConnection: createUnique: call
+12-28 10:51:56.146  7512  7512 D HostConnection: HostConnection::get() New Host Connection established 0x793dd170b5a0, tid 7512
+12-28 10:51:56.149  7512  7512 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:56.150  7512  7512 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:56.150  7512  7512 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:56.164  7512  7512 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:56.164  7512  7512 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:56.262  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:56.262  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:56.266  3261  7521 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/13-next-month-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:56.281  3261  7521 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/13-next-month-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/13-next-month-light.png
+12-28 10:51:56.282  3261  7521 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/13-next-month-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:56.254  3261  3261 W IntentService[M: type=1400 audit(0.0:173): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:56.274  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:56.274  3261  3261 W IntentService[M: type=1400 audit(0.0:175): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:56.310  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E']].
+12-28 10:51:56.310  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E'].
+12-28 10:51:56.274  3261  3261 W IntentService[M: type=1400 audit(0.0:176): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:56.344  6348  6367 D UiObject2: Clicking on (743, 2215).
+12-28 10:51:56.344  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2879c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(667, 2193 - 819, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Medicines; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:56.348  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:56.357  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:56.382  6348  6367 W GestureController: Gestures took longer than expected (37ms >> 16ms), device might be in a busy state.
+12-28 10:51:56.382  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E']].
+12-28 10:51:56.382  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E'].
+12-28 10:51:57.248  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/14-medicines-light.png
+12-28 10:51:57.273  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:57.279  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:57.279  7522  7522 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:57.284  7522  7522 D HostConnection: createUnique: call
+12-28 10:51:57.285  7522  7522 D HostConnection: HostConnection::get() New Host Connection established 0x7580c202e5a0, tid 7522
+12-28 10:51:57.288  7522  7522 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:57.288  7522  7522 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:57.289  7522  7522 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:57.303  7522  7522 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:57.304  7522  7522 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:57.402  3261  7531 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/14-medicines-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:57.384  3261  3261 W IntentService[M: type=1400 audit(0.0:181): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:57.384  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:57.384  3261  3261 W IntentService[M: type=1400 audit(0.0:183): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:57.426  3261  7531 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/14-medicines-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/14-medicines-light.png
+12-28 10:51:57.384  3261  3261 W IntentService[M: type=1400 audit(0.0:184): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:57.459  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QEdit Amoxicillin\E']].
+12-28 10:51:57.459  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QEdit Amoxicillin\E'].
+12-28 10:51:57.463  3261  7531 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/14-medicines-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:57.467  6348  6367 D UiObject2: Clicking on (911, 566).
+12-28 10:51:57.467  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f7fb57c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(838, 503 - 985, 629); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Edit Amoxicillin; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:57.482  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:57.510  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:57.539  6348  6367 W GestureController: Gestures took longer than expected (72ms >> 16ms), device might be in a busy state.
+12-28 10:51:57.539  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E']].
+12-28 10:51:57.539  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E'].
+12-28 10:51:58.318  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/15-edit-light.png
+12-28 10:51:58.343  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:58.353  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:58.353  7532  7532 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:58.357  7532  7532 D HostConnection: createUnique: call
+12-28 10:51:58.357  7532  7532 D HostConnection: HostConnection::get() New Host Connection established 0x7cabfb2c35a0, tid 7532
+12-28 10:51:58.360  7532  7532 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:58.360  7532  7532 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:58.360  7532  7532 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:58.374  7532  7532 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:58.374  7532  7532 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:58.440  3131  3269 I WorkerManager: dispose()
+12-28 10:51:58.440  3131  3269 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:51:58.475  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:58.475  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:58.478  3261  7541 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/15-edit-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:58.491  2044  2044 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-28 10:51:58.497  3261  7541 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/15-edit-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/15-edit-light.png
+12-28 10:51:58.498  3261  7541 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/15-edit-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:58.464  3261  3261 W IntentService[M: type=1400 audit(0.0:189): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:58.484  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:51:58.484  3261  3261 W IntentService[M: type=1400 audit(0.0:191): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:58.516  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:51:58.516  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:51:58.484  3261  3261 W IntentService[M: type=1400 audit(0.0:192): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:58.543  6348  6367 D UiObject2: Clicking on (84, 147).
+12-28 10:51:58.543  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2ce92; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(53, 116 - 116, 179); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Back; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:58.554  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:58.574  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:58.622  6348  6367 W GestureController: Gestures took longer than expected (78ms >> 16ms), device might be in a busy state.
+12-28 10:51:58.622  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E']].
+12-28 10:51:58.622  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:51:58.655  6348  6367 D UiObject2: Clicking on (957, 2215).
+12-28 10:51:58.655  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2e2cb; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(895, 2193 - 1019, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Settings; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:51:58.668  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:58.678  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:51:58.691  6348  6367 W GestureController: Gestures took longer than expected (35ms >> 16ms), device might be in a busy state.
+12-28 10:51:58.693  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E']].
+12-28 10:51:58.693  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E'].
+12-28 10:51:59.412  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/16-settings-light.png
+12-28 10:51:59.437  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.440  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:51:59.441  7543  7543 W Gralloc3: mapper 3.x is not supported
+12-28 10:51:59.449  7543  7543 D HostConnection: createUnique: call
+12-28 10:51:59.449  7543  7543 D HostConnection: HostConnection::get() New Host Connection established 0x743559f495a0, tid 7543
+12-28 10:51:59.452  7543  7543 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:51:59.453  7543  7543 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:51:59.453  7543  7543 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:51:59.466  7543  7543 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:51:59.467  7543  7543 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:51:59.568  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:51:59.568  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:51:59.569  3261  7553 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/16-settings-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:59.554  3261  3261 W IntentService[M: type=1400 audit(0.0:197): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:59.597  3261  7553 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/16-settings-light.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/16-settings-light.png
+12-28 10:51:59.554  3261  3261 W IntentService[M: type=1400 audit(0.0:200): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:51:59.631  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:59.634  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.634  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.634  1897  2000 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.634  1897  2000 I chatty  : uid=1000(system) Binder:1897_3 identical 8 lines
+12-28 10:51:59.634  1897  2000 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.634  1897  1937 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:59.635  1897  1919 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:59.635  1897  5247 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:59.639  1897  2000 I system_server: Waiting for a blocking GC Alloc
+12-28 10:51:59.646  1897  1922 I system_server: Alloc young concurrent copying GC freed 9149(598KB) AllocSpace objects, 6(120KB) LOS objects, 28% free, 11MB/16MB, paused 128us total 11.845ms
+12-28 10:51:59.646  1897  1937 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.292ms
+12-28 10:51:59.646  1897  1937 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.646  1897  1919 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.679ms
+12-28 10:51:59.646  1897  1919 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.646  1897  5247 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 11.570ms
+12-28 10:51:59.646  1897  5247 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.646  1897  2000 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.653ms
+12-28 10:51:59.646  1897  2000 I system_server: Starting a blocking GC Alloc
+12-28 10:51:59.648  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:59.649  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E']].
+12-28 10:51:59.649  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:59.660  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:59.666  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.684  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: PAUSED
+12-28 10:51:59.689  1897  5247 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.689  1897  5247 I chatty  : uid=1000(system) Binder:1897_1E identical 38 lines
+12-28 10:51:59.689  1897  5247 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.694  6348  6348 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@67e904a
+12-28 10:51:59.696  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: PRE_ON_CREATE
+12-28 10:51:59.698  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: CREATED
+12-28 10:51:59.712  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:51:59.713  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: STARTED
+12-28 10:51:59.713  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: RESUMED
+12-28 10:51:59.720  3261  7553 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/16-settings-light.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:51:59.735  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.736  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.736  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.739  6348  6399 D EGL_emulation: eglMakeCurrent: 0x7d3e3e0d17c0: ver 3 0 (tinfo 0x7d3e3df47140)
+12-28 10:51:59.739  2057  2057 D KeyguardClockSwitch: Updating clock: 1051
+12-28 10:51:59.778  1897  2467 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.780  1897  2467 I chatty  : uid=1000(system) Binder:1897_B identical 18 lines
+12-28 10:51:59.780  1897  2467 W InputReader: Device has associated, but no associated display id.
+12-28 10:51:59.815  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cdd; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:51:59.815  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:51:59.815  6348  6367 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cdd; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: com.krys006.medicationalarm; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-28 10:51:59.815  6348  6367 W ByMatcher: Skipping null child (0 of 1)
+12-28 10:51:59.829  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:51:59.857  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:51:59.897  6348  6367 D UiDevice: Node not found with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:51:59.934  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: STOPPED
+12-28 10:51:59.936  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@10b19a1 in: DESTROYED
+12-28 10:51:59.997  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAll doses today\E'].
+12-28 10:52:00.000  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:00.016  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:01.157  1897  2006 I system_server: Starting a blocking GC Alloc
+12-28 10:52:01.157  1897  2006 I system_server: Starting a blocking GC Alloc
+12-28 10:52:01.159  1897  1927 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:01.159  1897  1991 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:01.159  1897  1897 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:01.166  1897  2006 I system_server: Alloc young concurrent copying GC freed 3731(450KB) AllocSpace objects, 0(0B) LOS objects, 28% free, 11MB/16MB, paused 41us total 8.580ms
+12-28 10:52:01.166  1897  1927 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.151ms
+12-28 10:52:01.166  1897  1927 I system_server: Starting a blocking GC Alloc
+12-28 10:52:01.167  1897  1991 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.065ms
+12-28 10:52:01.167  1897  1991 I system_server: Starting a blocking GC Alloc
+12-28 10:52:01.167  1897  1897 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 8.141ms
+12-28 10:52:01.167  1897  1897 I system_server: Starting a blocking GC Alloc
+12-28 10:52:01.169  2470  7557 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:01.169  2470  7557 I Vision  : Checking for download completion for 237745 -- ocr
+12-28 10:52:01.321  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/10-today-dark.png
+12-28 10:52:01.346  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:01.354  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:01.354  7558  7558 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:01.359  7558  7558 D HostConnection: createUnique: call
+12-28 10:52:01.360  7558  7558 D HostConnection: HostConnection::get() New Host Connection established 0x7aba3e00f5a0, tid 7558
+12-28 10:52:01.363  7558  7558 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:01.363  7558  7558 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:01.363  7558  7558 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:01.377  7558  7558 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:01.378  7558  7558 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:01.481  3261  7566 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/10-today-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:01.464  3261  3261 W IntentService[M: type=1400 audit(0.0:205): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:01.518  3261  7566 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/10-today-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/10-today-dark.png
+12-28 10:52:01.464  3261  3261 W IntentService[M: type=1400 audit(0.0:208): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:01.528  3261  7566 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/10-today-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:01.543  6348  6367 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QVitamin D at\E.*$'].
+12-28 10:52:01.553  6348  6367 D UiObject2: Clicking on (540, 1769).
+12-28 10:52:01.553  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f800852; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1680 - 985, 1859); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Vitamin D at 11:58 PM; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:01.571  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:01.589  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:01.615  6348  6367 W GestureController: Gestures took longer than expected (62ms >> 16ms), device might be in a busy state.
+12-28 10:52:01.616  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E']].
+12-28 10:52:01.616  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QThis dose isn't due yet\E'].
+12-28 10:52:02.896  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/11-double-dark.png
+12-28 10:52:02.920  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:02.930  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:02.930  7568  7568 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:02.934  7568  7568 D HostConnection: createUnique: call
+12-28 10:52:02.934  7568  7568 D HostConnection: HostConnection::get() New Host Connection established 0x7ba1e8f6a5a0, tid 7568
+12-28 10:52:02.937  7568  7568 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:02.938  7568  7568 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:02.938  7568  7568 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:02.951  7568  7568 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:02.952  7568  7568 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:03.048  3261  7577 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/11-double-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:03.065  3261  7577 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/11-double-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/11-double-dark.png
+12-28 10:52:03.066  3261  7577 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/11-double-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:03.087  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E']].
+12-28 10:52:03.087  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QWait for the alarm\E'].
+12-28 10:52:03.034  3261  3261 W IntentService[M: type=1400 audit(0.0:213): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:03.044  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:03.044  3261  3261 W IntentService[M: type=1400 audit(0.0:215): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:03.044  3261  3261 W IntentService[M: type=1400 audit(0.0:216): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:03.119  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:52:03.119  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@31fd5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(345, 1938 - 735, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Wait for the alarm; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:03.141  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.170  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.199  6348  6367 W GestureController: Gestures took longer than expected (80ms >> 16ms), device might be in a busy state.
+12-28 10:52:03.199  6348  6367 D UiDevice: Retrieving nodes with selector: BySelector [DESC='^\QAmoxicillin at\E.*$'].
+12-28 10:52:03.757  6348  6367 D UiObject2: Clicking on (540, 1405).
+12-28 10:52:03.757  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f800681; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(95, 1316 - 985, 1495); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Amoxicillin at 9:51 AM; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:03.765  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.777  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.801  6348  6367 W GestureController: Gestures took longer than expected (44ms >> 16ms), device might be in a busy state.
+12-28 10:52:03.801  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E']].
+12-28 10:52:03.801  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QAlready marked as taken\E'].
+12-28 10:52:03.805  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E']].
+12-28 10:52:03.805  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QKeep it\E'].
+12-28 10:52:03.824  6348  6367 D UiObject2: Clicking on (540, 1964).
+12-28 10:52:03.824  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@3210b; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(466, 1938 - 615, 1991); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Keep it; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:03.839  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.847  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:03.864  6348  6367 W GestureController: Gestures took longer than expected (40ms >> 16ms), device might be in a busy state.
+12-28 10:52:03.864  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E']].
+12-28 10:52:03.864  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QCalendar\E'].
+12-28 10:52:04.461  6348  6367 D UiObject2: Clicking on (337, 2215).
+12-28 10:52:04.461  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@31dc6; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(268, 2193 - 407, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Calendar; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:04.465  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:04.475  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:04.495  6348  6367 W GestureController: Gestures took longer than expected (34ms >> 16ms), device might be in a busy state.
+12-28 10:52:04.495  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:04.495  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:05.144  1897  2000 D WificondControl: Scan result ready event
+12-28 10:52:05.247  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/12-calendar-dark.png
+12-28 10:52:05.272  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:05.275  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:05.276  7578  7578 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:05.280  7578  7578 D HostConnection: createUnique: call
+12-28 10:52:05.281  7578  7578 D HostConnection: HostConnection::get() New Host Connection established 0x7270ef1455a0, tid 7578
+12-28 10:52:05.284  7578  7578 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:05.285  7578  7578 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:05.285  7578  7578 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:05.299  7578  7578 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:05.299  7578  7578 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:05.398  3261  7587 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/12-calendar-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:05.384  3261  3261 W IntentService[M: type=1400 audit(0.0:221): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:05.443  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E']].
+12-28 10:52:05.443  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QHistory\E'].
+12-28 10:52:05.384  3261  3261 W IntentService[M: type=1400 audit(0.0:224): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:05.460  6348  6367 D UiObject2: Clicking on (781, 190).
+12-28 10:52:05.460  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@32203; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(712, 162 - 850, 218); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: History; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:05.464  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:05.464  1897  2370 I system_server: Starting a blocking GC Alloc
+12-28 10:52:05.475  1897  1994 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:05.475  1665  1665 I Zygote  : Process 5436 exited due to signal 9 (Killed)
+12-28 10:52:05.479  1897  2370 I system_server: Alloc young concurrent copying GC freed 5798(500KB) AllocSpace objects, 8(288KB) LOS objects, 27% free, 11MB/16MB, paused 23us total 14.418ms
+12-28 10:52:05.479  1897  1994 I system_server: Starting a blocking GC Alloc
+12-28 10:52:05.479  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:05.484  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:05.504  1897  1929 I libprocessgroup: Successfully killed process cgroup uid 10138 pid 5436 in 78ms
+12-28 10:52:05.513  6348  6367 W GestureController: Gestures took longer than expected (53ms >> 16ms), device might be in a busy state.
+12-28 10:52:05.513  6348  6367 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [DESC='^\QLate, \E.*$']].
+12-28 10:52:05.513  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='^\QLate, \E.*$'].
+12-28 10:52:06.283  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/17-history-dark.png
+12-28 10:52:06.307  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:06.318  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:06.318  7588  7588 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:06.322  7588  7588 D HostConnection: createUnique: call
+12-28 10:52:06.322  7588  7588 D HostConnection: HostConnection::get() New Host Connection established 0x7e89f16ee5a0, tid 7588
+12-28 10:52:06.327  7588  7588 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:06.327  7588  7588 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:06.327  7588  7588 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:06.342  7588  7588 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:06.342  7588  7588 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:06.447  3261  7597 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/17-history-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:06.463  3261  7597 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/17-history-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/17-history-dark.png
+12-28 10:52:06.465  3261  7597 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/17-history-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:06.484  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E']].
+12-28 10:52:06.484  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMonth\E'].
+12-28 10:52:06.434  3261  3261 W IntentService[M: type=1400 audit(0.0:229): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:06.454  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:06.454  3261  3261 W IntentService[M: type=1400 audit(0.0:231): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:06.454  3261  3261 W IntentService[M: type=1400 audit(0.0:232): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:06.514  6348  6367 D UiObject2: Clicking on (299, 190).
+12-28 10:52:06.514  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@336b8; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(239, 162 - 360, 218); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Month; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:06.541  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:06.555  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:06.580  6348  6367 W GestureController: Gestures took longer than expected (66ms >> 16ms), device might be in a busy state.
+12-28 10:52:06.582  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E']].
+12-28 10:52:06.582  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSun\E'].
+12-28 10:52:06.655  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QNext month\E']].
+12-28 10:52:06.655  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QNext month\E'].
+12-28 10:52:06.659  6348  6367 D UiObject2: Clicking on (964, 359).
+12-28 10:52:06.660  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@342b5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(935, 330 - 993, 388); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next month; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:06.673  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:06.681  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:06.706  6348  6367 W GestureController: Gestures took longer than expected (46ms >> 16ms), device might be in a busy state.
+12-28 10:52:07.907  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/13-next-month-dark.png
+12-28 10:52:07.931  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:07.940  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:07.942  7598  7598 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:07.946  7598  7598 D HostConnection: createUnique: call
+12-28 10:52:07.946  7598  7598 D HostConnection: HostConnection::get() New Host Connection established 0x76f1823525a0, tid 7598
+12-28 10:52:07.949  7598  7598 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:07.950  7598  7598 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:07.950  7598  7598 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:07.963  7598  7598 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:07.964  7598  7598 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:08.065  3261  7607 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/13-next-month-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:08.082  3261  7607 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/13-next-month-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/13-next-month-dark.png
+12-28 10:52:08.083  3261  7607 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/13-next-month-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:08.102  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E']].
+12-28 10:52:08.102  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QMedicines\E'].
+12-28 10:52:08.054  3261  3261 W IntentService[M: type=1400 audit(0.0:237): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:08.074  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:08.074  3261  3261 W IntentService[M: type=1400 audit(0.0:239): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:08.074  3261  3261 W IntentService[M: type=1400 audit(0.0:240): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:08.151  6348  6367 D UiObject2: Clicking on (743, 2215).
+12-28 10:52:08.151  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@31e80; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(667, 2193 - 819, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Medicines; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:08.165  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:08.174  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:08.190  6348  6367 W GestureController: Gestures took longer than expected (38ms >> 16ms), device might be in a busy state.
+12-28 10:52:08.190  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E']].
+12-28 10:52:08.190  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QPaused, no alarms\E'].
+12-28 10:52:08.495  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:52:08.495  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:52:08.498  1897  1926 E memtrack: Couldn't load memtrack module
+12-28 10:52:08.498  1897  1926 W android.os.Debug: failed to get memory consumption info: -1
+12-28 10:52:08.864  5949  6009 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-28 10:52:08.865  5949  5949 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-28 10:52:08.865  5949  5949 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-28 10:52:08.866  5949  5949 I Dialer  : VvmTaskReceiver - task received
+12-28 10:52:08.866  5949  5949 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-28 10:52:08.866  5949  5949 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-28 10:52:08.866  5949  5949 I Dialer  : RetryPolicy - retry #3 for com.android.voicemail.impl.ActivationTask@fce6942 queued, executing in 5000
+12-28 10:52:08.866  5949  5949 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@fce6942 added
+12-28 10:52:08.866  5949  5949 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-28 10:52:08.866  5949  5949 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-28 10:52:08.959  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/14-medicines-dark.png
+12-28 10:52:08.983  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:08.993  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:08.993  7608  7608 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:08.997  7608  7608 D HostConnection: createUnique: call
+12-28 10:52:08.997  7608  7608 D HostConnection: HostConnection::get() New Host Connection established 0x75c1d3e565a0, tid 7608
+12-28 10:52:09.001  7608  7608 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:09.001  7608  7608 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:09.001  7608  7608 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:09.016  7608  7608 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:09.016  7608  7608 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:09.118  3261  7617 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/14-medicines-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:09.135  3261  7617 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/14-medicines-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/14-medicines-dark.png
+12-28 10:52:09.136  3261  7617 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/14-medicines-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:09.155  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QEdit Amoxicillin\E']].
+12-28 10:52:09.155  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QEdit Amoxicillin\E'].
+12-28 10:52:09.104  3261  3261 W IntentService[M: type=1400 audit(0.0:245): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:09.114  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:09.114  3261  3261 W IntentService[M: type=1400 audit(0.0:247): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:09.114  3261  3261 W IntentService[M: type=1400 audit(0.0:248): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:09.185  6348  6367 D UiObject2: Clicking on (911, 566).
+12-28 10:52:09.185  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@6f804c60; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(838, 503 - 985, 629); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Edit Amoxicillin; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:09.200  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:09.211  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:09.223  6348  6367 W GestureController: Gestures took longer than expected (38ms >> 16ms), device might be in a busy state.
+12-28 10:52:09.223  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E']].
+12-28 10:52:09.223  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave changes\E'].
+12-28 10:52:09.999  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/15-edit-dark.png
+12-28 10:52:10.023  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:10.031  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:10.031  7618  7618 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:10.036  7618  7618 D HostConnection: createUnique: call
+12-28 10:52:10.037  7618  7618 D HostConnection: HostConnection::get() New Host Connection established 0x7c4f540875a0, tid 7618
+12-28 10:52:10.040  7618  7618 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:10.040  7618  7618 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:10.040  7618  7618 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:10.054  7618  7618 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:10.054  7618  7618 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:10.156  3261  7627 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/15-edit-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:10.144  3261  3261 W IntentService[M: type=1400 audit(0.0:253): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:10.183  3261  7627 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/15-edit-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/15-edit-dark.png
+12-28 10:52:10.184  3261  7627 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/15-edit-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:10.203  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:52:10.203  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:52:10.144  3261  3261 W IntentService[M: type=1400 audit(0.0:256): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:10.220  6348  6367 D UiObject2: Clicking on (227, 2337).
+12-28 10:52:10.245  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.246  2057  2057 I KeyButtonView: Back button event: ACTION_DOWN
+12-28 10:52:10.248  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.251  1683  6442 W audio_hw_generic: Not supplying enough data to HAL, expected position 1707367 , only wrote 1707363
+12-28 10:52:10.251  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:10.255  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.255  2057  2057 I KeyButtonView: Back button event: ACTION_UP
+12-28 10:52:10.256  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.283  6348  6367 W GestureController: Gestures took longer than expected (63ms >> 16ms), device might be in a busy state.
+12-28 10:52:10.283  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E']].
+12-28 10:52:10.283  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSettings\E'].
+12-28 10:52:10.760  6348  6367 D UiObject2: Clicking on (957, 2215).
+12-28 10:52:10.760  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@379af; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(895, 2193 - 1019, 2238); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Settings; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:10.765  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.794  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:10.810  6348  6367 W GestureController: Gestures took longer than expected (50ms >> 16ms), device might be in a busy state.
+12-28 10:52:10.810  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E']].
+12-28 10:52:10.810  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QTheme\E'].
+12-28 10:52:11.172  2470  7629 I Vision  : Requesting optional module download of ocr.
+12-28 10:52:11.172  2470  7629 I Vision  : Checking for download completion for 247748 -- ocr
+12-28 10:52:11.344  2470  7351 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+12-28 10:52:11.344  2470  7351 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-28 10:52:11.345  2470  7351 I ChmraDebugLogger: [52] null
+12-28 10:52:11.345  2470  7351 W ChimeraConfigService: Retry attempt was throttled.
+12-28 10:52:11.549  6348  6367 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/16-settings-dark.png
+12-28 10:52:11.573  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:11.584  1571  1571 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-28 10:52:11.584  7630  7630 W Gralloc3: mapper 3.x is not supported
+12-28 10:52:11.588  7630  7630 D HostConnection: createUnique: call
+12-28 10:52:11.588  7630  7630 D HostConnection: HostConnection::get() New Host Connection established 0x7bc14bb1a5a0, tid 7630
+12-28 10:52:11.592  7630  7630 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-28 10:52:11.592  7630  7630 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-28 10:52:11.593  7630  7630 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff605000 size 0x2000
+12-28 10:52:11.606  7630  7630 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+12-28 10:52:11.606  7630  7630 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec22000 size 0x9e5000
+12-28 10:52:11.710  3261  7639 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/16-settings-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:11.726  3261  7639 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/16-settings-dark.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/16-settings-dark.png
+12-28 10:52:11.747  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QLight\E']].
+12-28 10:52:11.747  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QLight\E'].
+12-28 10:52:11.749  3261  7639 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///data/local/tmp/shots/16-settings-dark.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+12-28 10:52:11.694  3261  3261 W IntentService[M: type=1400 audit(0.0:261): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:11.714  3261  3261 I chatty  : uid=10057(com.android.providers.media) android.process.media identical 1 line
+12-28 10:52:11.714  3261  3261 W IntentService[M: type=1400 audit(0.0:263): avc: denied { getattr } for path="/data/local/tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:11.755  6348  6367 D UiObject2: Clicking on (288, 595).
+12-28 10:52:11.756  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@37ae5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(79, 566 - 498, 625); packageName: com.krys006.medicationalarm; className: android.widget.TextView; text: Light; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:11.779  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:11.714  3261  3261 W IntentService[M: type=1400 audit(0.0:264): avc: denied { search } for name="tmp" dev="vdc" ino=65538 scontext=u:r:mediaprovider:s0:c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 b/77925342 app=com.android.providers.media
+12-28 10:52:11.798  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:11.811  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:11.812  6348  6367 W GestureController: Gestures took longer than expected (56ms >> 16ms), device might be in a busy state.
+12-28 10:52:11.812  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QAdd medicine\E']].
+12-28 10:52:11.812  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QAdd medicine\E'].
+12-28 10:52:11.832  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:11.836  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:52:11.836  1897  1921 I system_server: Starting a blocking GC Alloc
+12-28 10:52:11.839  1897  1922 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:11.844  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:11.865  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:11.866  1897  2000 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:11.866  1897  3013 I system_server: Waiting for a blocking GC Alloc
+12-28 10:52:11.871  1897  1921 I system_server: Clamp target GC heap from 17MB to 16MB
+12-28 10:52:11.871  1897  1921 I system_server: Alloc concurrent copying GC freed 14192(836KB) AllocSpace objects, 5(100KB) LOS objects, 29% free, 11MB/16MB, paused 22us total 34.702ms
+12-28 10:52:11.871  1897  1922 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 31.800ms
+12-28 10:52:11.871  1897  1922 I system_server: Starting a blocking GC Alloc
+12-28 10:52:11.871  1897  2000 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.169ms
+12-28 10:52:11.871  1897  2000 I system_server: Starting a blocking GC Alloc
+12-28 10:52:11.871  1897  3013 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.152ms
+12-28 10:52:11.871  1897  3013 I system_server: Starting a blocking GC Alloc
+12-28 10:52:11.915  6348  6367 D UiObject2: Clicking on (541, 2180).
+12-28 10:52:11.915  6348  6367 W UiObject2: Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@378f5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(507, 2146 - 575, 2214); packageName: com.krys006.medicationalarm; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Add medicine; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-28 10:52:11.954  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:11.963  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:11.982  6348  6367 W GestureController: Gestures took longer than expected (66ms >> 16ms), device might be in a busy state.
+12-28 10:52:11.982  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave and set alarms\E']].
+12-28 10:52:11.982  6348  6367 D UiDevice: Retrieving node with selector: BySelector [PKG='\Qcom.krys006.medicationalarm\E', TEXT='\QSave and set alarms\E'].
+12-28 10:52:12.030  6348  6367 D UiDevice: Waiting 15000ms for SearchCondition[findObject=BySelector [DESC='\QBack\E']].
+12-28 10:52:12.030  6348  6367 D UiDevice: Retrieving node with selector: BySelector [DESC='\QBack\E'].
+12-28 10:52:12.045  6348  6367 D UiObject2: Clicking on (227, 2337).
+12-28 10:52:12.048  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:12.057  1897  1994 V InputDispatcher: Asynchronous input event injection succeeded.
+12-28 10:52:12.078  2057  2057 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@95d4265
+12-28 10:52:12.079  2057  2057 D KeyguardClockSwitch: Updating clock: 1052
+12-28 10:52:12.080  6348  6367 D UiDevice: Pressing home button.
+12-28 10:52:12.087  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:12.087  1897  1919 I chatty  : uid=1000(system) android.ui identical 18 lines
+12-28 10:52:12.087  1897  1919 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:12.094  6348  6348 D LifecycleMonitor: Lifecycle status change: com.krys006.medicationalarm.MainActivity@540326d in: PAUSED
+12-28 10:52:12.094  2057  2312 D EGL_emulation: eglMakeCurrent: 0x7d3e3e035560: ver 3 0 (tinfo 0x7d3df3c84c40)
+12-28 10:52:12.095  2057  2057 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{d3845fe V.E...... ........ 0,0-1080,63} canPanelBeCollapsed(): false
+12-28 10:52:12.106  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.110  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.111  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.111  3131  3362 D EGL_emulation: eglMakeCurrent: 0xe993fba0: ver 3 0 (tinfo 0xc6024c30)
+12-28 10:52:12.126  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.152  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.154  1698  1723 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-28 10:52:12.171  2625  3184 D EGL_emulation: eglMakeCurrent: 0x7d3e4004aa40: ver 3 0 (tinfo 0x7d3e4000b0c0)
+12-28 10:52:12.203  3131  3131 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-28 10:52:12.208  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:12.208  1897  1922 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-28 10:52:12.208  1897  1922 W InputReader: Device has associated, but no associated display id.
+12-28 10:52:12.213  1698  1698 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-28 10:52:12.246  3131  3269 W SessionLifecycleManager: Handover failed. Creating new session controller.
+12-28 10:52:12.265  1737  1737 E Layer   : [Surface(name=AppWindowToken{ed5b2eb token=Token{7d7f63a ActivityRecord{f9d0965 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}})/@0x8c66ed9 - animation-leash#0] No local sync point found
+12-28 10:52:12.265  1737  1737 E Layer   : [Surface(name=AppWindowToken{1ddd418 token=Token{65bfb ActivityRecord{7cc598a u0 com.krys006.medicationalarm/.MainActivity t17}}})/@0x5a45951 - animation-leash#0] No local sync point found
+12-28 10:52:12.303  6348  6367 I TestRunner: finished: everyPageWorksInBothThemes(com.krys006.medicationalarm.PhoneTest)

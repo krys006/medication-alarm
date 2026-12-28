@@ -1,0 +1,150 @@
+12-28 10:53:02.135  4244  4258 I TestRunner: started: restartAndUpdateSetTheAlarmAgain(com.krys006.medicationalarm.PhoneTest)
+12-28 10:53:02.142  4244  4258 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+12-28 10:53:02.145  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=19
+12-28 10:53:02.145  1168  1168 I TopTaskTracker: onTaskRemoved: taskId=19
+12-28 10:53:02.159  4244  4258 D UiDevice: Executing shell command: pm grant com.krys006.medicationalarm android.permission.POST_NOTIFICATIONS
+12-28 10:53:02.159  4244  4258 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-28 10:53:02.210  4244  4258 D UiDevice: Executing shell command: appops set com.krys006.medicationalarm SYSTEM_ALERT_WINDOW allow
+12-28 10:53:02.227  4244  4258 D UiDevice: Executing shell command: cmd deviceidle whitelist +com.krys006.medicationalarm
+12-28 10:53:02.248  4244  4258 D UiDevice: Turning on screen.
+12-28 10:53:02.248  4244  4258 D UiDevice: Executing shell command: wm dismiss-keyguard
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.295  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.295  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.295  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.297   366   413 I netd    : tetherGetStats() -> {[]} <0.50ms>
+12-28 10:53:02.300  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.301  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.301   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.301  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.301  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.301  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.301  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.303  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.303  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.303  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.303  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.303  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.303   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:02.304  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.304  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.306  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.306  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.306  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.306  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.306  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.306  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.317  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.318  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.332  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.332  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.332  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.332  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.332  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.357   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.411  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.411  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.411  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.411  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.412  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.412  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.413  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.414  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.414  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.414  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.414  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.415  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.416  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.417  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.417  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.417  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.418  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.419  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.419  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.419  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.422  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.422  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.423  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.424  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.424  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.425  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.425  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.425  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.425  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.426  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.430   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:02.431   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.432   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.432   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.433  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.434  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.434  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.434  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.435  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.435  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.436  1511  1688 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 10:53:02.436  1511  1688 I AiAiEcho: EchoTargets:
+12-28 10:53:02.436  1511  1688 I AiAiEcho: Filtered by AiAi flag check:
+12-28 10:53:02.436  1511  1688 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.436  1511  1688 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 10:53:02.437  1511  1688 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 10:53:02.437  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 10:53:02.437  1511  1688 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 10:53:02.441   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:02.441   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-28 10:53:02.442  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: No text view can be set up
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 D SsBaseTemplateCard: Passed-in item info is null
+12-28 10:53:02.446  1168  1168 I SsBaseTemplateCard: Secondary card pane is null
+12-28 10:53:02.458  4244  4258 D UiDevice: Pressing home button.
+12-28 10:53:02.471  1168  1618 D EGL_emulation: app_time_stats: avg=116.44ms min=48.70ms max=226.05ms count=10
+12-28 10:53:02.486   919   919 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-28 10:53:02.494   564   587 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10179, packageName = null, attributionTag = null, token = android.os.Binder@4f9aead, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 10:53:02.495   919  1086 D KeyguardService: setOccluded(false)
+12-28 10:53:02.496   919  1086 D KeyguardViewMediator: setOccluded(false)
+12-28 10:53:02.497   919   919 D KeyguardViewMediator: handleSetOccluded(false)
+12-28 10:53:02.497   919   919 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-28 10:53:02.497   919   919 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-28 10:53:02.505  1168  1168 W SplitSelectStateCtor: Missing session instanceIds
+12-28 10:53:02.505  1168  1168 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 10:53:02.505  1168  1168 D OverviewCommandHelper: clearing pending commands - size: 0
+12-28 10:53:02.505  1168  1168 D StatsLog: LAUNCHER_ONRESUME
+12-28 10:53:02.509   564  1512 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-28 10:53:02.513  1168  1214 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 10:53:02.527  4244  4258 I TestRunner: finished: restartAndUpdateSetTheAlarmAgain(com.krys006.medicationalarm.PhoneTest)

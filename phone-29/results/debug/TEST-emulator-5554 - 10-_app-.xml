@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.krys006.medicationalarm.PhoneTest" tests="17" failures="0" errors="0" skipped="2" time="216.878" timestamp="2026-12-28T10:53:13" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 10" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="testAlarmRings" classname="com.krys006.medicationalarm.PhoneTest" time="16.162" />
+  <testcase name="snoozeAndTookItEarlier" classname="com.krys006.medicationalarm.PhoneTest" time="12.767" />
+  <testcase name="opensFullScreenByItselfWhileAnotherAppIsInUse" classname="com.krys006.medicationalarm.PhoneTest" time="19.27" />
+  <testcase name="backupFileCanBeSavedAndRestored" classname="com.krys006.medicationalarm.PhoneTest" time="12.984" />
+  <testcase name="alarmRingsOverTheLockScreenAndTakenStopsIt" classname="com.krys006.medicationalarm.PhoneTest" time="12.469" />
+  <testcase name="savedDataSurvivesClosingTheApp" classname="com.krys006.medicationalarm.PhoneTest" time="0.908" />
+  <testcase name="ringsAgainForANewNotificationWhenUnanswered" classname="com.krys006.medicationalarm.PhoneTest" time="12.278" />
+  <testcase name="twoMedicinesAreAskedOneAfterTheOther" classname="com.krys006.medicationalarm.PhoneTest" time="11.8" />
+  <testcase name="firstRunThenAddingAMedicineSetsARealAlarm" classname="com.krys006.medicationalarm.PhoneTest" time="15.521" />
+  <testcase name="aLateDoseMovesTheRealAlarmAndShowsInHistory" classname="com.krys006.medicationalarm.PhoneTest" time="10.969" />
+  <testcase name="everyPageWorksInBothThemes" classname="com.krys006.medicationalarm.PhoneTest" time="29.062" />
+  <testcase name="restartAndUpdateSetTheAlarmAgain" classname="com.krys006.medicationalarm.PhoneTest" time="1.433" />
+  <testcase name="withoutThatPermissionItStillRingsAsAPopUp" classname="com.krys006.medicationalarm.PhoneTest" time="21.894" />
+  <testcase name="remindsBeforeTheAlarmAndCanBeAnsweredThere" classname="com.krys006.medicationalarm.PhoneTest" time="19.831" />
+  <testcase name="skippingKeepsTheTimesAndRemembersWhy" classname="com.krys006.medicationalarm.PhoneTest" time="13.849" />
+  <testcase name="before" classname="com.krys006.medicationalarm.RestartSteps" time="0.006">
+    <skipped />
+  </testcase>
+  <testcase name="after" classname="com.krys006.medicationalarm.RestartSteps" time="0.001">
+    <skipped />
+  </testcase>
+</testsuite>
